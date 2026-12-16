@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>#UsaFiltro — Campaña de prevención del cáncer de piel | Observatorio del Cáncer</title>
+<script src="/assets/runtime.js"></script>
+<link rel="stylesheet" href="/assets/ds/tokens.css">
+<link rel="stylesheet" href="/assets/ds/bundle.css">
+<script src="/assets/ds/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#221b4a}a:hover{color:#9e5e2e}
+html{scroll-behavior:smooth}
+.uf{--font-sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--font-body:var(--font-sans);--font-display:var(--font-sans);font-family:var(--font-sans)}
+.uf h1,.uf h2,.uf h3,.uf h4{font-family:var(--font-sans);text-wrap:balance}
+.uf{--fs-h1:50px;--fs-h2:48px;--fs-h3:36px;--fs-h4:28px;--fs-bl:18px;--fs-b:16px;--fs-btn:16px;--fs-bs:14px}
+@media (max-width:768px){.uf{--fs-h1:36px;--fs-h2:28px;--fs-h3:24px;--fs-h4:20px;--fs-bs:15px}}
+.ufbtn{display:inline-flex}.ufbtn > a,.ufbtn > button{font-size:var(--fs-btn)!important;justify-content:center!important;align-items:center!important;text-align:center!important;gap:8px!important}
+.uf section{scroll-margin-top:92px}
+.sec{padding:112px 80px}
+.wrap{max-width:1280px;margin:0 auto}
+.g-hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center}
+.g-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
+.g-57{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+.g-75{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center}
+.g-prev{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.p-a{grid-column:span 7;grid-row:span 2}.p-b{grid-column:span 5}.p-c{grid-column:span 5}.p-d{grid-column:span 12}
+.g-foot{display:grid;grid-template-columns:minmax(0,2.4fr) repeat(3,minmax(0,1fr));gap:40px}
+.g-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.g-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.g-gal{display:flex;flex-wrap:wrap;gap:16px}
+.gi{flex:1 1 340px;height:260px}
+.collage{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(2,clamp(200px,24vw,360px));gap:0;border-radius:24px;overflow:hidden}
+.cg-big{grid-column:1;grid-row:1 / span 2}
+.collage.c4 .cg-sm:nth-child(2){grid-column:2 / span 2}
+.collage.c3{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.collage.c2{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:clamp(260px,32vw,480px)}
+.collage.c1{grid-template-columns:minmax(0,1fr);grid-template-rows:clamp(260px,40vw,560px)}
+.collage.c2 .cg-big,.collage.c1 .cg-big{grid-row:auto}
+.collage button img{transition:transform .3s ease}.collage button:hover img{transform:scale(1.03)}
+.nav-d{display:flex}.nav-m{display:none}
+.anchors{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.anchors::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap}
+.uf a.mainlink{transition:color .2s,background .2s}.uf a.mainlink:hover{color:var(--peach-700)}
+.uf a.chip:hover{background:rgba(255,255,255,.12);color:#fff}
+.tab:focus-visible,.letter:focus-visible,.gbtn:focus-visible,.fbtn:focus-visible{outline:3px solid #de9f6a;outline-offset:3px}
+@supports (animation-timeline: view()){
+.reveal{animation:uf-rise linear both;animation-timeline:view();animation-range:entry 0% entry 30%}
+@keyframes uf-rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+}
+@media (max-width:1080px){.uf .stat{padding:28px 24px 28px 0!important}}
+@media (max-width:640px){
+.uf .stat{padding:24px 0!important}
+.uf .pb-grid{grid-template-columns:minmax(0,1fr)!important}
+.uf .abc-panel{padding:24px!important}
+.uf .abc-panel p[aria-hidden]{width:112px!important;height:112px!important;font-size:64px!important}
+.uf .g-hero > div:last-child{padding-left:0!important}
+.uf .g-hero > div:last-child > div{left:12px!important;bottom:12px!important;width:44%!important}
+.uf footer .wrap{padding-left:20px!important;padding-right:20px!important}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.reveal{animation:none!important}}
+@media (max-width:1240px){.uf .nav-d{gap:20px!important}}
+@media (max-width:1080px){
+.sec{padding:80px 40px}
+.g-hero,.g-2,.g-57,.g-75{grid-template-columns:minmax(0,1fr);gap:40px}
+.g-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.p-a,.p-b,.p-c,.p-d{grid-column:span 12;grid-row:auto}
+.g-foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+.nav-d{display:none}.nav-m{display:flex}
+}
+@media (max-width:640px){
+.sec{padding:64px 20px}
+.g-4,.g-3,.g-foot{grid-template-columns:minmax(0,1fr)}
+.gi{flex-basis:100%;height:220px}
+.collage{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:240px 150px 150px;border-radius:16px}
+.cg-big{grid-column:1 / span 2;grid-row:1}
+.collage.c3{grid-template-rows:240px 150px}
+.collage.c4 .cg-sm:nth-child(2){grid-column:1 / span 2}
+.collage.c4{grid-template-rows:240px 150px 150px}
+.collage.c2,.collage.c1{grid-template-rows:240px}
+.collage.c2 .cg-big,.collage.c1 .cg-big{grid-column:auto}
+.collage.c1{grid-template-columns:minmax(0,1fr)}
+.cg-nav{width:44px!important;height:44px!important;top:120px!important}
+.lname{display:none!important}
+.letter{min-height:88px!important;padding:12px 4px!important}
+}
+</style>
+</helmet>
+<div class="uf" style="width: 100%; background: #ffffff; color: var(--ink-body); font-size: var(--fs-b); line-height: 1.65;">
+
+<!-- ================= HEADER INSTITUCIONAL ================= -->
+<header style="position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-default);">
+<div class="wrap" style="height: 76px; display: flex; align-items: center; gap: 24px; padding: 0 24px;">
+<a href="https://www.observatoriodelcancer.cl/" aria-label="Observatorio del Cáncer, ir al inicio" style="display: flex; align-items: center; flex-shrink: 0;">
+<img src="/assets/ds/logos/logo-horizontal-navy.png" alt="Observatorio del Cáncer" style="height: 36px; width: auto;">
+</a>
+<nav aria-label="Navegación principal" class="nav-d" style="margin-left: auto; align-items: center; gap: 32px;">
+<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Sobre cáncer</a>
+<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Nosotros</a>
+<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Iniciativas</a>
+<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Centro de comunicaciones</a>
+<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Mediciones</a>
+<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Blog</a>
+<a href="#" class="mainlink" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 24px; border: 1px solid var(--navy-200); border-radius: 999px; font-size: var(--fs-btn); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Contacto</a>
+</nav>
+<button type="button" class="nav-m" onClick="{{ toggleMenu }}" aria-expanded="{{ menuOpenStr }}" aria-label="Abrir menú" style="margin-left: auto; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border-default); background: #ffffff; color: var(--ink-heading); align-items: center; justify-content: center; cursor: pointer;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="{{ menuIcon }}" size="{{ n22 }}"></x-import>
+</button>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<nav aria-label="Navegación principal móvil" style="border-top: 1px solid var(--border-default); background: #ffffff; padding: 8px 24px 20px; display: flex; flex-direction: column;">
+<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Sobre cáncer</a>
+<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Nosotros</a>
+<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 600; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Iniciativas</a>
+<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Centro de comunicaciones</a>
+<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Mediciones</a>
+<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Blog</a>
+<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none;">Contacto</a>
+</nav>
+</sc-if>
+</header>
+
+<main>
+<!-- ================= 01 HERO ================= -->
+<section id="inicio" aria-labelledby="hero-title" style="background: #ffffff;">
+<div class="wrap sec g-hero" style="padding-top: 80px; padding-bottom: 96px;">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 20px; max-width: 600px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-500, #de9f6a)">Campaña de prevención del cáncer de piel</p>
+<h1 id="hero-title" style="margin: 0; font-size: var(--fs-h1); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-heading);">#UsaFiltro</h1>
+<p style="margin: 0; font-size: var(--fs-h4); line-height: 1.25; font-weight: 700; color: var(--peach-500, #de9f6a)">Cuida tu vida, protege tu piel.</p>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.7; color: var(--ink-body);">Infórmate sobre el cáncer de piel, conoce sus factores de riesgo y descubre cómo la protección solar y la detección temprana pueden ayudar a cuidar tu salud.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px;">
+<span class="ufbtn"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" size="lg" href="#prevencion">Aprende a prevenir<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></x-import></span>
+<span class="ufbtn"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="outline" size="lg" href="#abcde">Conoce las señales de alerta</x-import></span>
+</div>
+</div>
+<div class="reveal" style="position: relative; padding-left: 48px; padding-bottom: 0;">
+<img src="/assets/img/230594f0091feeaa15b264b708e756f8.jpg" alt="Especialista con guantes examina un lunar en el brazo de una persona usando un dermatoscopio" fetchpriority="high" style="display: block; width: 100%; aspect-ratio: 6 / 7; object-fit: cover; object-position: 52% 45%; border-radius: 24px; background: var(--peach-200);">
+<div style="position: absolute; left: 0; bottom: 24px; width: 46%; max-width: 240px; background: #ffffff; border-radius: 20px; padding: 20px; box-sizing: border-box; box-shadow: 0 12px 32px rgba(34,27,74,0.16);">
+<img src="/assets/img/022f49f73b3b67530abddf92d4c4adc1.png" alt="Logo de la campaña Usa Filtro: Cuida tu vida, protege tu piel" style="width: 100%; height: auto;">
+</div>
+</div>
+</div>
+</section>
+
+<!-- Navegación interna -->
+<nav aria-label="En esta página" style="position: relative; background: var(--navy-500);">
+<div class="wrap anchors" style="padding: 8px 24px; align-items: center;">
+<span style="flex-shrink: 0; padding-right: 12px; font-size: var(--fs-bs); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-400); white-space: nowrap;">En esta página</span>
+<a class="chip" href="#que-es" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">¿Qué es?</a>
+<a class="chip" href="#prevencion" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">Prevención</a>
+<a class="chip" href="#tipos" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">Tipos</a>
+<a class="chip" href="#datos" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">Datos</a>
+<a class="chip" href="#radiacion-uv" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">Radiación UV</a>
+<a class="chip" href="#abcde" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">Regla ABCDE</a>
+<a class="chip" href="#infancia" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">Infancia</a>
+<a class="chip" href="#factores" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">Factores de riesgo</a>
+<a class="chip" href="#chile" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">En Chile</a>
+<a class="chip" href="#en-terreno" style="padding: 10px 12px; border-radius: 8px; font-size: var(--fs-bs); font-weight: 500; color: rgba(255,255,255,0.88); text-decoration: none;">Galería</a>
+</div>
+</nav>
+
+<!-- ================= 02 ¿QUÉ ES? ================= -->
+<section id="que-es" aria-labelledby="que-es-title" class="sec" style="background: #ffffff;">
+<div class="wrap" style="display: flex; justify-content: center;">
+<div class="reveal" style="display: flex; flex-direction: column; align-items: center; gap: 24px; max-width: 800px; width: 100%; text-align: center;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-700);">Conocer para prevenir</p>
+<h2 id="que-es-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: var(--ink-heading);">¿Qué es el cáncer de piel?</h2>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.6; font-weight: 600; color: var(--ink-heading);">El cáncer de piel ocurre cuando las células cutáneas presentan alteraciones en su ADN y comienzan a multiplicarse sin control.</p>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.7;">Existen diferentes tipos de cáncer de piel. Identificar correctamente cada uno permite orientar el tratamiento y conocer su pronóstico.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--border-default); margin-top: 16px; width: 100%;">
+<a href="#tipos" style="padding: 20px 16px 4px; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px;">
+<span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-700);">01</span>
+<span style="font-size: var(--fs-b); font-weight: 600; line-height: 1.35; color: var(--ink-heading);">Carcinoma basocelular</span>
+</a>
+<a href="#tipos" style="padding: 20px 16px 4px; border-left: 1px solid var(--border-default); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px;">
+<span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-700);">02</span>
+<span style="font-size: var(--fs-b); font-weight: 600; line-height: 1.35; color: var(--ink-heading);">Carcinoma espinocelular</span>
+</a>
+<a href="#tipos" style="padding: 20px 16px 4px; border-left: 1px solid var(--border-default); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 4px;">
+<span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-700);">03</span>
+<span style="font-size: var(--fs-b); font-weight: 600; line-height: 1.35; color: var(--ink-heading);">Melanoma</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ================= 03 PREVENCIÓN ================= -->
+<section id="prevencion" aria-labelledby="prev-title" class="sec" style="background: var(--peach-100);">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="max-width: 640px; display: flex; flex-direction: column; gap: 16px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-700);">Prevención</p>
+<h2 id="prev-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: var(--ink-heading);">Cuatro hábitos que marcan la diferencia</h2>
+</div>
+<p style="margin: 0; max-width: 440px; font-size: var(--fs-bl); line-height: 1.7;">La protección frente a la radiación solar y la revisión periódica de la piel son fundamentales.</p>
+</div>
+<div class="g-prev">
+<article class="p-a reveal" style="position: relative; border-radius: 24px; overflow: hidden; min-height: 520px; display: flex; flex-direction: column; justify-content: flex-end; background-color: transparent; background-image: none;">
+<img style="position: absolute; inset: 0; display: block; width: 100%; min-width: 0; height: 100%; min-height: 0; object-fit: cover" src="/assets/img/22e5e743e54c707d03e32f6d47a669bc.webp">
+<img src="/assets/img/c7e0a34726f5411c9d4cd1b30f8db0e0.webp" width="5184" height="3456" style="max-width: 100%; height: auto; display: block; object-fit: cover; width: 5184px; aspect-ratio: 5184 / 3456"><div style="position: relative; margin: 24px; background: #ffffff; border-radius: 16px; padding: 24px 28px; max-width: 420px; display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-700);">01</span>
+<h3 style="margin: 0; font-size: var(--fs-h4); line-height: 1.25; font-weight: 700; color: var(--ink-heading);">Utiliza protector solar</h3>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.6;">Aplícalo en todas las zonas expuestas y vuelve a aplicarlo durante el día.</p>
+</div>
+</article>
+<article class="p-b pb-grid reveal" style="border-radius: 24px; overflow: hidden; background: #ffffff; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);">
+<img style="width: 100%; height: 100%; min-height: 248px; box-sizing: border-box; display: block; min-width: 0; object-fit: cover; object-position: 36.5863% 50%" src="/assets/img/470a21531269f3d30583bcdc90226802.webp">
+<div style="padding: 28px 24px; display: flex; flex-direction: column; gap: 8px; justify-content: center;">
+<span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-700);">02</span>
+<h3 style="margin: 0; font-size: var(--fs-h4); line-height: 1.25; font-weight: 700; color: var(--ink-heading);">Usa prendas que protejan del sol</h3>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.6;">Sombrero de ala ancha, lentes de sol y ropa que cubra la piel.</p>
+</div>
+</article>
+<article class="p-c reveal" style="border-radius: 24px; background: var(--navy-500); color: #ffffff; padding: 32px; display: flex; flex-direction: column; gap: 12px; justify-content: space-between; min-height: 248px; box-sizing: border-box;">
+<div style="width: 48px; height: 48px; border-radius: 999px; color: var(--peach-400); display: flex; align-items: center; justify-content: center; background-color: var(--ink-invert, #ffffff)">
+<img src="/assets/img/49943920b43ab68800e1ab929dc651fc.png" alt="" aria-hidden="true" style="width: 26px; height: 26px; display: block;">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">03</span>
+<h3 style="margin: 0; font-size: var(--fs-h4); line-height: 1.25; font-weight: 700; color: #ffffff;">Revisa periódicamente tu piel</h3>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.6; color: rgba(255,255,255,0.82);">Observa tus lunares y manchas, y fíjate en cualquier cambio. <a href="#abcde" style="color: var(--peach-400); font-weight: 600;">Usa la regla ABCDE</a>.</p>
+</div>
+</article>
+<article class="p-d reveal" style="border-radius: 24px; background: #ffffff; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: stretch;">
+<div style="padding: 40px; display: flex; flex-direction: column; gap: 10px; justify-content: center;">
+<span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-700);">04</span>
+<h3 style="margin: 0; font-size: var(--fs-h4); line-height: 1.25; font-weight: 700; color: var(--ink-heading);">Consulta con un especialista en dermatología</h3>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.6; max-width: 520px;">Ante una lesión nueva o un cambio en un lunar, un especialista puede evaluarla y orientarte.</p>
+</div>
+<img src="/assets/img/d7f19310b7b456e61816314701066c74.webp" width="6720" height="4480" style="display: block; width: 100%; height: 100%; min-height: 260px; object-fit: cover;">
+</article>
+</div>
+</div>
+</section>
+
+<!-- ================= 04 TIPOS ================= -->
+<section id="tipos" aria-labelledby="tipos-title" class="sec" style="background: #ffffff;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+<div class="reveal" style="max-width: 720px; display: flex; flex-direction: column; gap: 16px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-700);">Tipos de cáncer de piel</p>
+<h2 id="tipos-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: var(--ink-heading);">Tres tipos, tres formas de aparecer</h2>
+</div>
+<div role="tablist" aria-label="Tipos de cáncer de piel" style="display: flex; flex-wrap: wrap; gap: 0; border-bottom: 1px solid var(--border-default);">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3">
+<button type="button" role="tab" class="tab" aria-selected="{{ t.sel }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+</sc-for>
+</div>
+<sc-if value="{{ isBaso }}" hint-placeholder-val="{{ true }}">
+<div role="tabpanel" aria-label="Carcinoma basocelular" class="g-2" style="align-items: stretch; gap: 32px;">
+<img src="/assets/img/c47b471db61f49ec49635b4d1f1f44c3.webp" alt="Modelo anatómico de un corte de piel que muestra un carcinoma basocelular" style="width: 100%; height: auto; aspect-ratio: 577 / 373; border-radius: 24px; display: block; min-width: 0; object-fit: cover; object-position: 50% 53%">
+<div style="display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; min-width: 0;">
+<h3 style="margin: 0; font-size: var(--fs-h3); line-height: 1.15; font-weight: 700; color: var(--ink-heading);">Carcinoma basocelular</h3>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Qué es</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Se origina en las células basales de la epidermis.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Dónde aparece</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Suele afectar zonas que reciben exposición solar frecuente, como rostro, cuello, hombros y espalda.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Factores asociados</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Está asociado al daño acumulado por radiación ultravioleta.</p></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isEspino }}" hint-placeholder-val="{{ false }}">
+<div role="tabpanel" aria-label="Carcinoma espinocelular" class="g-2" style="align-items: stretch; gap: 32px;">
+<img src="/assets/img/b16caa2af1f61ed35f847c5b75451108.jpg" alt="Modelo anatómico de un corte de piel que muestra un carcinoma espinocelular en la epidermis" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 577 / 373; border-radius: 24px; display: block; min-width: 0; object-fit: cover; object-position: 50% 53%;">
+<div style="display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; min-width: 0;">
+<h3 style="margin: 0; font-size: var(--fs-h3); line-height: 1.15; font-weight: 700; color: var(--ink-heading);">Carcinoma espinocelular</h3>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Qué es</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Se desarrolla en las células escamosas de la piel.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Dónde aparece</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Puede aparecer en orejas, manos, rostro, cuello y cuero cabelludo.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Factores asociados</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Entre sus factores de riesgo se encuentran la exposición prolongada al sol y el bronceado artificial.</p></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isMela }}" hint-placeholder-val="{{ false }}">
+<div role="tabpanel" aria-label="Melanoma" class="g-2" style="align-items: stretch; gap: 32px;">
+<img src="/assets/img/d8a3bab16d2f615261c7f9cc2d7c0099.jpg" alt="Modelo anatómico de un corte de piel que muestra un melanoma pigmentado que se extiende hacia capas profundas" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 577 / 373; border-radius: 24px; display: block; min-width: 0; object-fit: cover; object-position: 50% 53%;">
+<div style="display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; min-width: 0;">
+<h3 style="margin: 0; font-size: var(--fs-h3); line-height: 1.15; font-weight: 700; color: var(--ink-heading);">Melanoma</h3>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Qué es</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Se origina en los melanocitos, responsables de producir melanina.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Dónde aparece</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Puede manifestarse como un lunar nuevo o como cambios en uno existente, incluso en zonas que no reciben exposición solar habitual.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--border-default);"><h4 style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--peach-700);">Factores asociados</h4><p style="margin: 0; font-size: var(--fs-b); line-height: 1.55;">Las quemaduras solares y las camas de bronceado aumentan el riesgo.</p></div>
+</div>
+</div>
+</sc-if>
+</div>
+</section>
+
+<!-- ================= 05 DATOS ================= -->
+<section id="datos" aria-labelledby="datos-title" class="sec" style="background: var(--navy-500); color: #ffffff;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-400); text-align: center">Datos destacados</p>
+<h2 id="datos-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: #ffffff; text-align: center">Lo que dicen las cifras</h2>
+</div>
+
+</div>
+<div class="g-4" style="gap: 0;">
+<div class="reveal stat" style="padding: 32px 28px 32px 0; border-top: 1px solid rgba(255,255,255,0.2); display: flex; flex-direction: column; gap: 12px;">
+<p style="margin: 0; line-height: 1.15; font-weight: 800; letter-spacing: -0.36px; color: var(--peach-400); font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; font-size: 36px">40%</p>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.55; color: rgba(255,255,255,0.86);">de incremento en mortalidad durante un período de diez años.</p>
+</div>
+<div class="reveal stat" style="padding: 32px 28px; border-top: 1px solid rgba(255,255,255,0.2); display: flex; flex-direction: column; gap: 12px;">
+<p style="margin: 0; font-size: 36px; line-height: 1; font-weight: 700; letter-spacing: -0.03em; color: #ffffff">9<span style="font-size: 0.42em; font-weight: 600; letter-spacing: 0;"> de cada </span>10</p>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.55; color: rgba(255,255,255,0.86);">casos asociados a exposición solar excesiva.</p>
+</div>
+<div class="reveal stat" style="padding: 32px 28px; border-top: 1px solid rgba(255,255,255,0.2); display: flex; flex-direction: column; gap: 12px;">
+<p style="margin: 0; font-size: 36px; line-height: 1; font-weight: 700; letter-spacing: -0.03em; color: var(--peach-400)">40%</p>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.55; color: rgba(255,255,255,0.86);">de reducción del riesgo de cáncer cutáneo no melanoma mediante fotoprotección habitual.</p>
+</div>
+<div class="reveal stat" style="padding: 32px 0 32px 28px; border-top: 1px solid rgba(255,255,255,0.2); display: flex; flex-direction: column; gap: 12px;">
+<p style="margin: 0; font-size: 36px; line-height: 1; font-weight: 700; letter-spacing: -0.03em; color: #ffffff">60%</p>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.55; color: rgba(255,255,255,0.86); max-width: 243px;">de incremento del riesgo relacionado con radiación solar.</p>
+</div>
+</div>
+
+<p style="margin: 0; font-size: var(--fs-bs); line-height: 1.5; color: rgba(255,255,255,0.7);">Fuente: Organización Mundial de la Salud, abril 2024.</p>
+</div>
+</section>
+
+<!-- ================= 06 RADIACIÓN UV ================= -->
+<section id="radiacion-uv" aria-labelledby="uv-title" class="sec" style="background: #ffffff;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 64px;">
+<div class="g-2" style="align-items: start;">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 20px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-700);">Radiación UV y cáncer de piel</p>
+<h2 id="uv-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: var(--ink-heading);">Lo que el sol hace en tu piel, aunque no lo veas</h2>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.7;">La radiación ultravioleta (UV) es parte de la luz solar. No se ve ni se siente, pero puede dañar las células de la piel. Se divide en tres tipos según su longitud de onda: UVA, UVB y UVC.</p>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.7;">En Chile pueden registrarse índices de radiación ultravioleta elevados, particularmente en el norte del país. Por eso la protección es importante a lo largo de todo el territorio.</p>
+</div>
+<!-- Explicación visual: penetración de la radiación -->
+<figure class="reveal" style="margin: 0; display: flex; flex-direction: column; gap: 16px;">
+<div role="img" aria-label="Esquema: la radiación UVC es absorbida por la capa de ozono; la UVB llega a la epidermis; la UVA penetra hasta la dermis." style="border-radius: 24px; overflow: hidden; border: 1px solid var(--border-default);">
+<div style="display: grid; grid-template-columns: 96px repeat(3, minmax(0, 1fr)); background: var(--peach-100);">
+<div style="padding: 16px; font-size: var(--fs-bs); font-weight: 600; color: var(--ink-body); display: flex; align-items: center;">Sol</div>
+<div style="padding: 16px 8px; text-align: center; font-size: var(--fs-bl); font-weight: 700; color: var(--ink-heading);">UVC</div>
+<div style="padding: 16px 8px; text-align: center; font-size: var(--fs-bl); font-weight: 700; color: var(--ink-heading);">UVB</div>
+<div style="padding: 16px 8px; text-align: center; font-size: var(--fs-bl); font-weight: 700; color: var(--ink-heading);">UVA</div>
+</div>
+<div style="display: grid; grid-template-columns: 96px repeat(3, minmax(0, 1fr)); background: #ffffff; border-top: 1px dashed var(--navy-200);">
+<div style="padding: 16px; font-size: var(--fs-bs); font-weight: 600; color: var(--ink-body); display: flex; align-items: center;">Capa de ozono</div>
+<div style="display: flex; justify-content: center; align-items: flex-start; height: 72px;"><div style="width: 6px; height: 40px; background: var(--peach-500); border-radius: 3px 3px 0 0;"></div></div>
+<div style="display: flex; justify-content: center; height: 72px;"><div style="width: 6px; height: 72px; background: var(--peach-500);"></div></div>
+<div style="display: flex; justify-content: center; height: 72px;"><div style="width: 6px; height: 72px; background: var(--navy-500);"></div></div>
+</div>
+<div style="display: grid; grid-template-columns: 96px repeat(3, minmax(0, 1fr)); background: var(--peach-200);">
+<div style="padding: 16px; font-size: var(--fs-bs); font-weight: 600; color: var(--ink-heading); display: flex; align-items: center;">Epidermis</div>
+<div style="padding: 0 8px; display: flex; align-items: center; justify-content: center; font-size: var(--fs-bs); color: var(--ink-heading); text-align: center;">No llega</div>
+<div style="display: flex; justify-content: center; height: 88px;"><div style="width: 6px; height: 60px; background: var(--peach-500); border-radius: 0 0 3px 3px;"></div></div>
+<div style="display: flex; justify-content: center; height: 88px;"><div style="width: 6px; height: 88px; background: var(--navy-500);"></div></div>
+</div>
+<div style="display: grid; grid-template-columns: 96px repeat(3, minmax(0, 1fr)); background: var(--peach-300);">
+<div style="padding: 16px; font-size: var(--fs-bs); font-weight: 600; color: var(--ink-heading); display: flex; align-items: center;">Dermis</div>
+<div></div>
+<div></div>
+<div style="display: flex; justify-content: center; height: 96px;"><div style="width: 6px; height: 64px; background: var(--navy-500); border-radius: 0 0 3px 3px;"></div></div>
+</div>
+</div>
+<figcaption class="g-3" style="gap: 16px; font-size: var(--fs-bs); line-height: 1.5;">
+<span><strong style="color: var(--ink-heading);">UVC:</strong> es absorbida por la capa de ozono y no llega a la superficie.</span>
+<span><strong style="color: var(--ink-heading);">UVB:</strong> alcanza la capa superficial de la piel y causa quemaduras.</span>
+<span><strong style="color: var(--ink-heading);">UVA:</strong> penetra más profundo y se asocia al envejecimiento cutáneo.</span>
+</figcaption>
+</figure>
+</div>
+<div class="g-2" style="gap: 24px; align-items: stretch;">
+<article class="reveal" style="background: var(--navy-50); border-radius: 24px; padding: 40px; display: flex; flex-direction: column; gap: 14px;">
+<div style="width: 48px; height: 48px; border-radius: 999px; background: #ffffff; color: var(--navy-500); display: flex; align-items: center; justify-content: center;">
+<img src="/assets/img/c807c384b32dad09db685077f1817eb0.png" alt="" aria-hidden="true" style="width: 26px; height: 26px; display: block;">
+</div>
+<h3 style="margin: 0; font-size: var(--fs-h4); line-height: 1.3; font-weight: 700; color: var(--ink-heading);">Alteraciones del ADN celular</h3>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.65;">La exposición a la radiación UV puede alterar el ADN de las células de la piel. Con el tiempo, este daño puede favorecer el desarrollo de cáncer.</p>
+</article>
+<article class="reveal" style="background: var(--peach-100); border-radius: 24px; padding: 40px; display: flex; flex-direction: column; gap: 14px;">
+<div style="width: 48px; height: 48px; border-radius: 999px; background: #ffffff; color: var(--peach-700); display: flex; align-items: center; justify-content: center;">
+<img src="/assets/img/c807c384b32dad09db685077f1817eb0.png" alt="" aria-hidden="true" style="width: 26px; height: 26px; display: block;">
+</div>
+<h3 style="margin: 0; font-size: var(--fs-h4); line-height: 1.3; font-weight: 700; color: var(--ink-heading);">Envejecimiento prematuro de la piel</h3>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.65;">La exposición acumulada acelera el envejecimiento cutáneo y favorece la aparición de manchas y arrugas.</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ================= 07 ABCDE ================= -->
+<section id="abcde" aria-labelledby="abcde-title" class="sec" style="background: var(--navy-50);">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-700);">Regla ABCDE del melanoma</p>
+<h2 id="abcde-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: var(--ink-heading);">Conoce tu piel. Identifica los cambios.</h2>
+</div>
+<p style="margin: 0; max-width: 440px; font-size: var(--fs-b); line-height: 1.65;">Cinco señales de alerta para observar tus lunares. Es una herramienta de alerta, no un método de diagnóstico.</p>
+</div>
+<div role="tablist" aria-label="Señales de la regla ABCDE" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px;">
+<sc-for list="{{ letters }}" as="l" hint-placeholder-count="5">
+<button type="button" role="tab" class="letter" aria-selected="{{ l.sel }}" aria-label="{{ l.aria }}" onClick="{{ l.pick }}" style="{{ l.style }}">
+<span style="display: block; font-size: clamp(40px, 6vw, 80px); line-height: 1; font-weight: 800;">{{ l.letter }}</span>
+</button>
+</sc-for>
+</div>
+<div class="abc-panel" style="background: #ffffff; border-radius: 24px; padding: 40px; display: flex; align-items: center;">
+<sc-if value="{{ isA }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap; width: 100%;"><p aria-hidden="true" style="margin: 0; flex-shrink: 0; width: 160px; height: 160px; border-radius: 24px; background: var(--navy-500); color: var(--peach-400); display: flex; align-items: center; justify-content: center; font-size: 96px; line-height: 1; font-weight: 800;">A</p><div style="display: flex; flex-direction: column; gap: 12px; flex: 1 1 320px; min-width: 0;"><h3 style="margin: 0; font-size: var(--fs-h3); font-weight: 700; color: var(--ink-heading);">Asimetría</h3><p style="margin: 0; font-size: var(--fs-bl); line-height: 1.65;">Diferencias entre las dos mitades de un lunar.</p></div></div>
+</sc-if>
+<sc-if value="{{ isB }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap; width: 100%;"><p aria-hidden="true" style="margin: 0; flex-shrink: 0; width: 160px; height: 160px; border-radius: 24px; background: var(--navy-500); color: var(--peach-400); display: flex; align-items: center; justify-content: center; font-size: 96px; line-height: 1; font-weight: 800;">B</p><div style="display: flex; flex-direction: column; gap: 12px; flex: 1 1 320px; min-width: 0;"><h3 style="margin: 0; font-size: var(--fs-h3); font-weight: 700; color: var(--ink-heading);">Bordes</h3><p style="margin: 0; font-size: var(--fs-bl); line-height: 1.65;">Contornos irregulares o mal definidos.</p></div></div>
+</sc-if>
+<sc-if value="{{ isC }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap; width: 100%;"><p aria-hidden="true" style="margin: 0; flex-shrink: 0; width: 160px; height: 160px; border-radius: 24px; background: var(--navy-500); color: var(--peach-400); display: flex; align-items: center; justify-content: center; font-size: 96px; line-height: 1; font-weight: 800;">C</p><div style="display: flex; flex-direction: column; gap: 12px; flex: 1 1 320px; min-width: 0;"><h3 style="margin: 0; font-size: var(--fs-h3); font-weight: 700; color: var(--ink-heading);">Color</h3><p style="margin: 0; font-size: var(--fs-bl); line-height: 1.65;">Variaciones de tonalidad dentro de una misma lesión.</p></div></div>
+</sc-if>
+<sc-if value="{{ isD }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap; width: 100%;"><p aria-hidden="true" style="margin: 0; flex-shrink: 0; width: 160px; height: 160px; border-radius: 24px; background: var(--navy-500); color: var(--peach-400); display: flex; align-items: center; justify-content: center; font-size: 96px; line-height: 1; font-weight: 800;">D</p><div style="display: flex; flex-direction: column; gap: 12px; flex: 1 1 320px; min-width: 0;"><h3 style="margin: 0; font-size: var(--fs-h3); font-weight: 700; color: var(--ink-heading);">Diámetro</h3><p style="margin: 0; font-size: var(--fs-bl); line-height: 1.65;">Lunares de tamaño creciente o que presentan dimensiones llamativas.</p></div></div>
+</sc-if>
+<sc-if value="{{ isE }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap; width: 100%;"><p aria-hidden="true" style="margin: 0; flex-shrink: 0; width: 160px; height: 160px; border-radius: 24px; background: var(--navy-500); color: var(--peach-400); display: flex; align-items: center; justify-content: center; font-size: 96px; line-height: 1; font-weight: 800;">E</p><div style="display: flex; flex-direction: column; gap: 12px; flex: 1 1 320px; min-width: 0;"><h3 style="margin: 0; font-size: var(--fs-h3); font-weight: 700; color: var(--ink-heading);">Evolución</h3><p style="margin: 0; font-size: var(--fs-bl); line-height: 1.65;">Cambios en tamaño, forma, color, relieve o síntomas de una lesión.</p></div></div>
+</sc-if>
+</div>
+<div class="reveal" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; background: var(--navy-500); color: #ffffff; border-radius: 24px; padding: 32px 40px;">
+<div style="display: flex; gap: 16px; align-items: flex-start; max-width: 720px;">
+<div style="color: var(--peach-400); flex-shrink: 0; padding-top: 2px;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="stethoscope" size="{{ n28 }}"></x-import></div>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.6; color: #ffffff;">Si notas alguno de estos cambios, consulta con un especialista en dermatología. Solo una evaluación profesional puede confirmar un diagnóstico.</p>
+</div>
+<span class="ufbtn"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="accent" size="md" href="#prevencion">Ver recomendaciones</x-import></span>
+</div>
+</div>
+</section>
+
+<!-- ================= 08 INFANCIA ================= -->
+<section id="infancia" aria-labelledby="infancia-title" class="sec" style="background: #ffffff;">
+<div class="wrap g-75">
+<img class="reveal" style="width: 100%; aspect-ratio: 7 / 6; border-radius: 24px; display: block; min-width: 0; object-fit: cover" src="/assets/img/fcb15e23f7dc76a3338a4abd3c2abdfd.webp">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 20px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-700);">Protección infantil</p>
+<h2 id="infancia-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.15; font-weight: 800; color: var(--ink-heading);">La importancia de proteger la piel desde la infancia</h2>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.7;">Las quemaduras solares durante los primeros años de vida pueden aumentar el riesgo futuro de cáncer cutáneo.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column;">
+<li style="display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-top: 1px solid var(--border-default);"><span style="color: var(--peach-700); flex-shrink: 0;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="umbrella" size="{{ n22 }}"></x-import></span><span style="font-size: var(--fs-b); line-height: 1.55;"><strong style="color: var(--ink-heading);">Sombra:</strong> prioriza los espacios con sombra durante las horas de mayor radiación.</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-top: 1px solid var(--border-default);"><span style="color: var(--peach-700); flex-shrink: 0;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="shirt" size="{{ n22 }}"></x-import></span><span style="font-size: var(--fs-b); line-height: 1.55;"><strong style="color: var(--ink-heading);">Vestimenta adecuada:</strong> gorro, ropa que cubra la piel y lentes de sol.</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-top: 1px solid var(--border-default);"><span style="color: var(--peach-700); flex-shrink: 0;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="shield-check" size="{{ n22 }}"></x-import></span><span style="font-size: var(--fs-b); line-height: 1.55;"><strong style="color: var(--ink-heading);">Fotoprotección según la edad:</strong> usa medidas apropiadas para cada etapa.</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);"><span style="color: var(--peach-700); flex-shrink: 0;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="baby" size="{{ n22 }}"></x-import></span><span style="font-size: var(--fs-b); line-height: 1.55;"><strong style="color: var(--ink-heading);">Recién nacidos:</strong> evita su exposición directa al sol.</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- ================= 09 FACTORES DE RIESGO ================= -->
+<section id="factores" aria-labelledby="factores-title" class="sec" style="background: var(--peach-100);">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 720px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-700);">Factores de riesgo</p>
+<h2 id="factores-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: var(--ink-heading);">¿Qué aumenta el riesgo?</h2>
+</div>
+<div class="g-4" style="align-items: start;">
+<article class="reveal" style="background: var(--navy-500); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px; justify-content: flex-start; box-sizing: border-box;">
+<div style="color: var(--peach-400);"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="sun" size="{{ n32 }}"></x-import></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">01</span><h3 style="margin: 0; font-size: var(--fs-bl); line-height: 1.45; font-weight: 600; color: #ffffff;">Exposición frecuente o intensa al sol.</h3></div>
+</article>
+<article class="reveal" style="background: var(--navy-500); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px; justify-content: flex-start; box-sizing: border-box;">
+<div style="color: var(--peach-400);"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="scan-face" size="{{ n32 }}"></x-import></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">02</span><h3 style="margin: 0; font-size: var(--fs-bl); line-height: 1.45; font-weight: 600; color: #ffffff;">Características cutáneas asociadas a mayor sensibilidad solar.</h3></div>
+</article>
+<article class="reveal" style="background: var(--navy-500); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px; justify-content: flex-start; box-sizing: border-box;">
+<div style="color: var(--peach-400);"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="lamp" size="{{ n32 }}"></x-import></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">03</span><h3 style="margin: 0; font-size: var(--fs-bl); line-height: 1.45; font-weight: 600; color: #ffffff;">Uso de dispositivos de bronceado artificial.</h3></div>
+</article>
+<article class="reveal" style="background: var(--navy-500); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px; justify-content: flex-start; box-sizing: border-box;">
+<div style="color: var(--peach-400);"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="shield-plus" size="{{ n32 }}"></x-import></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">04</span><h3 style="margin: 0; font-size: var(--fs-bl); line-height: 1.45; font-weight: 600; color: #ffffff;">Inmunosupresión y determinadas condiciones médicas.</h3></div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ================= 10 CHILE ================= -->
+<section id="chile" aria-labelledby="chile-title" class="sec" style="background: var(--navy-500); color: #ffffff;">
+<div class="wrap g-57">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 20px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-400);">El cáncer de piel en Chile</p>
+<h2 id="chile-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: #ffffff;">Un país largo, con exposiciones distintas</h2>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.7; color: rgba(255,255,255,0.82);">La geografía de Chile hace que la exposición a la radiación ultravioleta varíe entre regiones y estaciones. Conocer ese contexto ayuda a cuidarse donde sea que vivas.</p>
+<div role="note" style="margin-top: 12px; border: 1px dashed rgba(255,195,145,0.6); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-400);">Cifra pendiente de verificación</p>
+<p style="margin: 0; font-size: var(--fs-h3); line-height: 1.1; font-weight: 700; color: #ffffff;">~17.000</p>
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.55; color: rgba(255,255,255,0.82);">casos nuevos durante 2020, según la página original. No publicar sin confirmar la fuente.</p>
+</div>
+</div>
+<ol class="reveal" style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column;">
+<li style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 28px 0; border-top: 1px solid rgba(255,255,255,0.2);"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">01</span><div style="display: flex; flex-direction: column; gap: 6px;"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 600; color: #ffffff;">Diferencias territoriales</h3><p style="margin: 0; font-size: var(--fs-b); line-height: 1.6; color: rgba(255,255,255,0.8);">La exposición solar no es igual a lo largo del país: cambia según la latitud, la altitud y la época del año.</p></div></li>
+<li style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 28px 0; border-top: 1px solid rgba(255,255,255,0.2);"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">02</span><div style="display: flex; flex-direction: column; gap: 6px;"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 600; color: #ffffff;">Norte y centro del país</h3><p style="margin: 0; font-size: var(--fs-b); line-height: 1.6; color: rgba(255,255,255,0.8);">En estas regiones pueden registrarse índices de radiación UV elevados, por lo que la protección diaria es clave.</p></div></li>
+<li style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 28px 0; border-top: 1px solid rgba(255,255,255,0.2);"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">03</span><div style="display: flex; flex-direction: column; gap: 6px;"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 600; color: #ffffff;">Verano en la zona centro-sur</h3><p style="margin: 0; font-size: var(--fs-b); line-height: 1.6; color: rgba(255,255,255,0.8);">Durante el verano la exposición aumenta y conviene reforzar las medidas de protección.</p></div></li>
+<li style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 28px 0; border-top: 1px solid rgba(255,255,255,0.2);"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">04</span><div style="display: flex; flex-direction: column; gap: 6px;"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 600; color: #ffffff;">Hábitos de protección solar</h3><p style="margin: 0; font-size: var(--fs-b); line-height: 1.6; color: rgba(255,255,255,0.8);">Incorporar la fotoprotección a la rutina es una de las formas más concretas de prevenir.</p></div></li>
+<li style="display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding: 28px 0; border-top: 1px solid rgba(255,255,255,0.2); border-bottom: 1px solid rgba(255,255,255,0.2);"><span style="font-size: var(--fs-bs); font-weight: 600; color: var(--peach-400);">05</span><div style="display: flex; flex-direction: column; gap: 6px;"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 600; color: #ffffff;">Cánceres cutáneos frecuentes y melanoma</h3><p style="margin: 0; font-size: var(--fs-b); line-height: 1.6; color: rgba(255,255,255,0.8);">Los carcinomas basocelular y espinocelular son los más frecuentes; el melanoma es menos común, pero requiere especial atención por su capacidad de diseminarse.</p></div></li>
+</ol>
+</div>
+</section>
+
+<!-- ================= 11 GALERÍA ================= -->
+<section id="en-terreno" aria-labelledby="terreno-title" class="sec" style="background: #ffffff;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<p style="margin: 0; font-size: var(--fs-bs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--peach-700);">Activaciones</p>
+<h2 id="terreno-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.12; font-weight: 800; color: var(--ink-heading);">Galería</h2>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.6;">Acercamos la prevención a las personas.</p>
+</div>
+</div>
+<div class="reveal" style="display: flex; flex-direction: column; gap: 32px;">
+<div role="tablist" aria-label="Activaciones" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;">
+<sc-for list="{{ groupTabs }}" as="t" hint-placeholder-count="2">
+<button type="button" role="tab" class="fbtn" aria-selected="{{ t.sel }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+</sc-for>
+</div>
+<div style="position: relative;">
+<div class="{{ g.collageCls }}">
+<sc-for list="{{ g.tiles }}" as="p" hint-placeholder-count="5">
+<button type="button" class="{{ p.cls }}" onClick="{{ p.open }}" aria-label="{{ p.aria }}" style="position: relative; padding: 0; border: 0; overflow: hidden; background: var(--navy-50); cursor: zoom-in; display: block; width: 100%; height: 100%; font-family: inherit;">
+<sc-if value="{{ p.hasSrc }}" hint-placeholder-val="{{ false }}">
+<img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
+</sc-if>
+<sc-if value="{{ p.noSrc }}" hint-placeholder-val="{{ true }}">
+<span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--navy-400); font-size: var(--fs-bs); font-weight: 500; padding: 12px; text-align: center; border: 1px solid #ffffff;">{{ p.placeholder }}</span>
+</sc-if>
+</button>
+</sc-for>
+</div>
+<sc-if value="{{ g.hasMore }}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{ g.prev }}" aria-label="{{ g.prevLabel }}" class="cg-nav" style="width: 56px; height: 56px; border-radius: 999px; border: 0; background: #ffffff; color: var(--navy-500); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 20px rgba(10,8,22,0.25); position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; left: 16px;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg></button>
+<button type="button" onClick="{{ g.next }}" aria-label="{{ g.nextLabel }}" class="cg-nav" style="width: 56px; height: 56px; border-radius: 999px; border: 0; background: #ffffff; color: var(--navy-500); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 20px rgba(10,8,22,0.25); position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; right: 16px;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></button>
+</sc-if>
+</div>
+</div>
+</div>
+<sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="{{ lb.aria }}" style="position: fixed; inset: 0; z-index: 60; background: rgba(10,8,22,0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; gap: 16px;">
+<button type="button" onClick="{{ closeLb }}" aria-label="Cerrar imagen" style="position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; border-radius: 999px; border: 0; background: rgba(255,255,255,0.12); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="x" size="{{ n24 }}"></x-import></button>
+<div style="position: relative; width: min(1100px, 100%); aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: var(--navy-700);">
+<sc-if value="{{ lb.hasSrc }}" hint-placeholder-val="{{ false }}"><img src="{{ lb.src }}" alt="{{ lb.alt }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;"></sc-if>
+<sc-if value="{{ lb.noSrc }}" hint-placeholder-val="{{ true }}"><span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.7); font-size: var(--fs-b);">{{ lb.placeholder }}</span></sc-if>
+</div>
+<div style="display: flex; align-items: center; gap: 16px; color: #ffffff;">
+<button type="button" onClick="{{ prevLb }}" aria-label="Imagen anterior" style="width: 48px; height: 48px; border-radius: 999px; border: 0; background: rgba(255,255,255,0.12); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="chevron-left" size="{{ n24 }}"></x-import></button>
+<p style="margin: 0; font-size: var(--fs-bs); min-width: 220px; text-align: center; color: rgba(255,255,255,0.86);">{{ lb.tag }} · {{ lb.pos }}</p>
+<button type="button" onClick="{{ nextLb }}" aria-label="Imagen siguiente" style="width: 48px; height: 48px; border-radius: 999px; border: 0; background: rgba(255,255,255,0.12); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="chevron-right" size="{{ n24 }}"></x-import></button>
+</div>
+</div>
+</sc-if>
+</section>
+
+<!-- ================= 12 CIERRE ================= -->
+<section id="cierre" aria-labelledby="cierre-title" class="sec" style="background: var(--peach-100);">
+<div class="wrap reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px; align-items: center;">
+<div style="display: flex; flex-direction: column; gap: 20px; max-width: 640px;">
+<h2 id="cierre-title" style="margin: 0; font-size: var(--fs-h2); line-height: 1.08; font-weight: 800; letter-spacing: -0.01em; color: var(--ink-heading);">Cuidar tu piel también es prevenir.</h2>
+<p style="margin: 0; font-size: var(--fs-bl); line-height: 1.7;">Incorpora la protección solar a tu rutina, conoce tu piel y consulta ante cualquier cambio que llame tu atención.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px;">
+<span class="ufbtn"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" size="lg" on-click="{{ share }}">Comparte esta campaña<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></x-import></span>
+<span class="ufbtn"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="outline" size="lg" href="#prevencion">Volver a las recomendaciones</x-import></span>
+</div>
+</div>
+<div style="display: flex; justify-content: center;">
+<div style="background: #ffffff; border-radius: 24px; padding: 40px; width: 100%; max-width: 460px; box-sizing: border-box; display: flex; align-items: center; justify-content: center;">
+<img src="/assets/img/d471649505277fae6c10f48ce6e1ee86.png" alt="Logo de la campaña Usa Filtro, versión invierno: Cuida tu vida, protege tu piel" loading="lazy" style="width: 100%; max-width: 360px; height: auto;">
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<!-- ================= FOOTER INSTITUCIONAL ================= -->
+<footer style="background: var(--navy-500); color: #ffffff;">
+<div class="wrap" style="padding: 64px 24px 40px; display: flex; flex-direction: column; gap: 40px;">
+<div class="g-foot">
+<div style="display: flex; flex-direction: column; gap: 40px;">
+<img src="/assets/ds/logos/logo-horizontal-white.png" alt="Observatorio del Cáncer" loading="lazy" style="height: 44px; width: auto; align-self: flex-start;">
+<p style="margin: 0; font-size: var(--fs-b); line-height: 1.5; color: #ffffff; max-width: 320px;">Información sobre prevención, datos y acceso a tratamiento del cáncer en Chile.</p>
+<div style="display: flex; gap: 16px; flex-wrap: wrap; padding-left: 7px;">
+<a href="#" aria-label="Instagram" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/55806dee8bb75da4045171bcc8cf5f7a.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="#" aria-label="LinkedIn" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/d9b0d554b8f6b0087b242fe7b01f96ed.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="#" aria-label="Facebook" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/9673e6c0c27bc4f56f4071612deaee5f.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="#" aria-label="YouTube" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/15d542369de24a8a1ceecadebac43f8c.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="#" aria-label="Spotify" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/7fae7ad3faa7435caad835f8ebe6f463.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+</div>
+</div>
+<nav aria-label="Institucional" style="display: flex; flex-direction: column; gap: 14px;">
+<p style="margin: 0 0 8px; font-size: var(--fs-bl); font-weight: 700; color: var(--peach-500);">INSTITUCIONAL</p>
+<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Quiénes somos</a>
+<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Equipo y consejo asesor</a>
+<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Alianzas y colaboración</a>
+<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Transparencia</a>
+</nav>
+<nav aria-label="Sobre cáncer" style="display: flex; flex-direction: column; gap: 14px;">
+<p style="margin: 0 0 8px; font-size: var(--fs-bl); font-weight: 700; color: var(--peach-500);">SOBRE CÁNCER</p>
+<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Atlas del cáncer</a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<p style="margin: 0 0 8px; font-size: var(--fs-bl); font-weight: 700; color: var(--peach-500);">CONTACTO</p>
+<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none; display: flex; align-items: center; gap: 14px;"><img src="/assets/img/e31566090b4803bc4d10db179fd3c2ce.png" alt="" aria-hidden="true" style="width: 30px; height: 30px; display: block;">Teléfono</a>
+<a href="mailto:contacto@observatoriodelcancer.cl" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">contacto@observatoriodelcancer.cl</a>
+<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Formulario de consultas</a>
+<span style="font-size: var(--fs-b); color: #ffffff;">Santiago, Chile</span>
+</div>
+</div>
+<div style="border-top: 1px solid rgba(255,255,255,0.3); padding-top: 32px; display: flex; flex-direction: column; gap: 32px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 52px;">
+<p style="margin: 0; font-size: var(--fs-b); color: var(--navy-200);">© 2026 Observatorio del Cáncer. Todos los derechos reservados.</p>
+<nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: 12px 52px;">
+<a href="#" style="font-size: var(--fs-b); color: var(--navy-200); text-decoration: none;">Aviso legal</a>
+<a href="#" style="font-size: var(--fs-b); color: var(--navy-200); text-decoration: none;">Política de privacidad</a>
+<a href="#" style="font-size: var(--fs-b); color: var(--navy-200); text-decoration: none;">Política de cookies</a>
+</nav>
+</div>
+<p style="margin: 0; max-width: 760px; font-size: var(--fs-bs); line-height: 1.65; color: var(--navy-300);">El contenido de este portal tiene fines informativos y educativos, y no reemplaza la consulta con un profesional de la salud ni constituye asesoría legal.</p>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":11500}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'baso', letter: 'A', group: '', page: {}, lbYear: '', lb: -1, menu: false };
+  }
+  renderVals() {
+    var s = this.state;
+    var self = this;
+    var n = { n18: 18, n20: 20, n22: 22, n24: 24, n28: 28, n32: 32 };
+
+    // ---- Contenido: tipos de cáncer (pestañas)
+    var tabDefs = [
+      { id: 'baso', label: 'Carcinoma basocelular' },
+      { id: 'espino', label: 'Carcinoma espinocelular' },
+      { id: 'mela', label: 'Melanoma' }
+    ];
+    var tabs = tabDefs.map(function (t) {
+      var on = s.tab === t.id;
+      return {
+        label: t.label,
+        sel: on ? 'true' : 'false',
+        pick: function () { self.setState({ tab: t.id }); },
+        style: 'min-height: 56px; padding: 14px 24px; margin-bottom: -1px; border: 0; border-bottom: 3px solid ' + (on ? '#221b4a' : 'transparent') + '; background: transparent; text-align: center; font-family: inherit; font-size: var(--fs-btn); font-weight: ' + (on ? '700' : '500') + '; color: ' + (on ? '#221b4a' : '#6e6a85') + '; cursor: pointer;'
+      };
+    });
+
+    // ---- Contenido: regla ABCDE
+    var letterDefs = [
+      { k: 'A', name: 'Asimetría' }, { k: 'B', name: 'Bordes' }, { k: 'C', name: 'Color' },
+      { k: 'D', name: 'Diámetro' }, { k: 'E', name: 'Evolución' }
+    ];
+    var letters = letterDefs.map(function (l) {
+      var on = s.letter === l.k;
+      return {
+        letter: l.k, name: l.name, aria: l.k + ', ' + l.name,
+        sel: on ? 'true' : 'false',
+        pick: function () { self.setState({ letter: l.k }); },
+        style: 'min-height: 112px; padding: 16px 12px; display: flex; align-items: center; justify-content: center; border-radius: 20px; border: 2px solid ' + (on ? '#221b4a' : '#c8c4de') + '; background: ' + (on ? '#221b4a' : '#ffffff') + '; color: ' + (on ? '#ffc391' : '#221b4a') + '; font-family: inherit; cursor: pointer; text-align: center; transition: background 200ms, color 200ms;'
+      };
+    });
+
+    // ---- Contenido: galería de activaciones (agregar nuevas activaciones aquí)
+    // src vacío = mostrar marcador hasta cargar la fotografía original.
+    // Agregar fotos: un objeto por foto, con su año y lugar. Cada año + lugar forma una pestaña y su collage.
+    // src vacío = marcador hasta cargar la foto original.
+    var photos = [
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/2b5064c1c386f7b1ab434030cebef813.jpg', alt: 'Stand de #UsaFiltro en una estación del Metro de Santiago con reposeras, quitasol y público conversando, 2025' },
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/37529d7896f527d1fbddec2b8ec274e9.jpg', alt: 'Pantalla del Metro de Santiago con el aviso de #UsaFiltro: «¿Sabías que el cáncer de piel se puede prevenir?», 2025' },
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/8c1636304aab74ee3c630b740d13c1a9.jpg', alt: 'Joven aplica protector solar en el brazo de otra persona durante la activación #UsaFiltro en el Metro, 2025' },
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/d85fe2eadf4a2e3e052c47ca0d72b83b.jpg', alt: 'Mujer recibe material de la campaña en la mesa de #UsaFiltro en el Metro de Santiago, 2025' },
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/dce3f793d28d5f662af2085f73ba20b7.jpg', alt: 'Voluntaria de #UsaFiltro conversa con pasajeros del Metro de Santiago frente al stand, 2025' },
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/8e4bcf84f1329ffdeb90c5e5dd46439f.jpg', alt: 'Jóvenes miran los protectores solares y regalos en la mesa de #UsaFiltro en el Metro, 2025' },
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/e6a8c6b2ec5f8cf84d35b5ebb2ffbe73.jpg', alt: 'Pasajera junto a la ruleta de premios del Observatorio del Cáncer en el Metro de Santiago, 2025' },
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/c5fd8b3034f565bfb2167a18d9b700a7.jpg', alt: 'Mujer gira la ruleta de premios de #UsaFiltro en el Metro de Santiago, 2025' },
+      { year: '2025', place: 'Metro de Santiago', src: '/assets/img/a5c926cc9f70c472c3056bb26dce1ac5.jpg', alt: 'Joven gira la ruleta de premios junto a una voluntaria de #UsaFiltro en el Metro, 2025' },
+      { year: '2025', place: 'Municipalidad de Ñuñoa', src: '/assets/img/0a1b68f49b9c40c0de1b14f102274f22.jpg', alt: 'Dos mujeres sonríen junto al panel de la campaña Usa Filtro del Observatorio del Cáncer en Ñuñoa, 2025' },
+      { year: '2025', place: 'Municipalidad de Ñuñoa', src: '/assets/img/fa1238343b07dac217c6d4b292567a0c.jpg', alt: 'Stand de #UsaFiltro en una plaza de Ñuñoa con ruleta de premios, reposera y personas participando, 2025' },
+      { year: '2025', place: 'Municipalidad de Ñuñoa', src: '/assets/img/7d1c4775de741cfe87f87c4cab00e731.jpg', alt: 'Personas conversan en la mesa informativa junto al letrero «El cáncer de piel se puede prevenir», Ñuñoa, 2025' },
+      { year: '2025', place: 'Municipalidad de Ñuñoa', src: '/assets/img/72b1ef09d7472c8d89b35604e0e4cfb2.jpg', alt: 'Vista general de la activación #UsaFiltro en Ñuñoa con el público frente al stand, 2025' }
+    ];
+    var counters = {};
+    photos = photos.map(function (p) {
+      var key = p.year + ' · ' + p.place;
+      counters[key] = (counters[key] || 0) + 1;
+      var num = counters[key];
+      return Object.assign({}, p, {
+        key: key, tag: key,
+        alt: p.alt || 'Activación #UsaFiltro en ' + p.place + ', ' + p.year + ' (fotografía ' + num + ')',
+        placeholder: 'Foto ' + num + ' · ' + p.place,
+        hasSrc: !!p.src, noSrc: !p.src
+      });
+    });
+    var byYear = {}, order = [];
+    photos.forEach(function (p) { if (!byYear[p.key]) { byYear[p.key] = []; order.push(p); } byYear[p.key].push(p); });
+    order.sort(function (a, b) { return b.year - a.year; });
+    var keys = order.map(function (p) { return p.key; });
+    var cur = keys.indexOf(s.group) >= 0 ? s.group : keys[0];
+    var groupTabs = keys.map(function (k) {
+      var on = k === cur;
+      return {
+        label: k, sel: on ? 'true' : 'false',
+        pick: function () { self.setState({ group: k, lb: -1 }); },
+        style: 'min-height: 44px; padding: 10px 20px; border-radius: 999px; border: 1px solid ' + (on ? '#221b4a' : '#c8c4de') + '; background: ' + (on ? '#221b4a' : '#ffffff') + '; color: ' + (on ? '#ffffff' : '#221b4a') + '; display: inline-flex; align-items: center; justify-content: center; text-align: center; font-family: inherit; font-size: var(--fs-btn); font-weight: 600; cursor: pointer;'
+      };
+    });
+    var g = (function (gk) {
+      var list = byYear[gk] || [], len = list.length, off = (s.page[gk] || 0) % Math.max(len, 1);
+      var count = Math.min(len, 5), tiles = [];
+      for (var k = 0; k < count; k++) {
+        (function (i, kk) {
+          tiles.push(Object.assign({}, list[i], { cls: kk === 0 ? 'cg-big' : 'cg-sm', aria: 'Ampliar: ' + list[i].alt,
+            open: function () { self.setState({ lbYear: gk, lb: i }); } }));
+        })(len > 5 ? (off + k) % len : k, k);
+      }
+      var setOff = function (d) { var pg = Object.assign({}, s.page); pg[gk] = ((off + d) % len + len) % len; self.setState({ page: pg }); };
+      return {
+        tiles: tiles, collageCls: 'collage c' + count, hasMore: len > 5,
+        next: function () { setOff(5); }, prev: function () { setOff(-5); },
+        nextLabel: 'Ver más fotos de ' + gk, prevLabel: 'Ver fotos anteriores de ' + gk
+      };
+    })(cur);
+    var lbList = byYear[s.lbYear] || [];
+    var lbItem = s.lb >= 0 && s.lb < lbList.length ? lbList[s.lb] : null;
+    var lb = lbItem ? Object.assign({}, lbItem, {
+      aria: 'Imagen ampliada: ' + lbItem.alt,
+      pos: (s.lb + 1) + ' de ' + lbList.length
+    }) : { aria: '', pos: '', tag: '', hasSrc: false, noSrc: true, placeholder: '' };
+
+    return Object.assign({}, n, {
+      tabs: tabs,
+      isBaso: s.tab === 'baso', isEspino: s.tab === 'espino', isMela: s.tab === 'mela',
+      letters: letters,
+      isA: s.letter === 'A', isB: s.letter === 'B', isC: s.letter === 'C', isD: s.letter === 'D', isE: s.letter === 'E',
+      groupTabs: groupTabs, g: g,
+      lightboxOpen: !!lbItem, lb: lb,
+      closeLb: function () { self.setState({ lb: -1 }); },
+      prevLb: function () { self.setState({ lb: (s.lb - 1 + lbList.length) % lbList.length }); },
+      nextLb: function () { self.setState({ lb: (s.lb + 1) % lbList.length }); },
+      menuOpen: s.menu, menuOpenStr: s.menu ? 'true' : 'false', menuIcon: s.menu ? 'x' : 'menu',
+      toggleMenu: function () { self.setState({ menu: !s.menu }); },
+      share: function () {
+        try {
+          if (navigator.share) { navigator.share({ title: '#UsaFiltro — Observatorio del Cáncer', url: 'https://www.observatoriodelcancer.cl/usa-filtro' }); }
+          else if (navigator.clipboard) { navigator.clipboard.writeText('https://www.observatoriodelcancer.cl/usa-filtro'); }
+        } catch (e) {}
+      }
+    });
+  }
+}
+</script>
+</body>
+</html>

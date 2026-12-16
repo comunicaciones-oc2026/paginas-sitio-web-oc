@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CONVERGENCIA – Consensos en Cáncer de Mama</title>
+<script src="/assets/runtime.js"></script>
+<link rel="stylesheet" href="/assets/ds/tokens.css">
+<link rel="stylesheet" href="/assets/ds/bundle.css">
+<script src="/assets/ds/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#221b4a}a:hover{color:#1e183f}
+.convergencia{--fs-h1:50px;--fs-h2:48px;--fs-h3:36px;--fs-h4:28px;--fs-body-lg:18px;--fs-body:16px;--fs-btn:16px;--fs-small:14px;font-family:"Manrope",var(--font-sans),sans-serif}
+@media (max-width:767px){.convergencia{--fs-h1:36px;--fs-h2:28px;--fs-h3:24px;--fs-h4:20px;--fs-body-lg:18px;--fs-body:16px;--fs-btn:16px;--fs-small:15px}}
+.convergencia .odc-btn a,.convergencia .odc-btn button{font-size:var(--fs-btn) !important;padding:14px 32px !important;gap:0 !important;line-height:1.2 !important}
+/* Responsive: tablet (≤1199px / ≤1023px) y móvil (≤767px) */
+@media (max-width:1199px){
+.convergencia .cv-w{width:auto !important;max-width:100% !important}
+.convergencia .cv-auto-h{height:auto !important}
+.convergencia .cv-static{position:static !important;left:auto !important;top:auto !important;width:auto !important;max-width:100% !important}
+.convergencia .cv-hero-media{flex:1 1 100% !important;width:100% !important;min-height:400px !important}
+.convergencia .cv-hero-logo{position:static !important;width:min(320px,70%) !important;max-width:320px !important}
+}
+@media (max-width:1023px){
+.convergencia .cv-mainnav{order:3;flex:1 1 100%;justify-content:center !important}
+.convergencia .cv-steps{min-width:0 !important}
+.convergencia .cv-steps > li > span:first-child{width:56px !important;height:56px !important;font-size:20px !important}
+.convergencia .cv-steps > li[aria-hidden]{top:28px !important}
+.convergencia .cv-steps > li > span:last-child{font-size:15px !important}
+}
+@media (max-width:767px){
+.convergencia header{position:relative !important}
+.convergencia .cv-header{padding-top:16px !important;padding-bottom:12px !important;gap:12px !important}
+.convergencia .cv-header > a > img{height:44px !important}
+.convergencia .cv-contact{padding:0 20px !important}
+.convergencia .cv-mainnav{flex-wrap:nowrap !important;overflow-x:auto;justify-content:flex-start !important;margin:0 -24px !important;padding:0 16px !important;width:calc(100% + 48px)}
+.convergencia .cv-mainnav a{white-space:nowrap;padding:10px 8px !important}
+.convergencia .cv-subnav{flex-wrap:nowrap !important;overflow-x:auto;justify-content:flex-start !important;width:100%;gap:0 24px !important}
+.convergencia .cv-subnav a{white-space:nowrap}
+.convergencia .cv-hero-media{min-height:280px !important}
+.convergencia .cv-steps{grid-template-columns:1fr !important;gap:20px !important}
+.convergencia .cv-steps > li{flex-direction:row !important;text-align:left !important}
+.convergencia .cv-steps > li > span:first-child{flex:none}
+.convergencia .cv-steps > li[aria-hidden]{top:28px !important;bottom:28px;left:27px !important;right:auto !important;width:2px !important;height:auto !important}
+.convergencia .cv-grid-1{grid-template-columns:1fr !important}
+}
+
+</style>
+</helmet>
+<div class="theme-mama convergencia" style="width: 100%; background: var(--surface-page); font-family: var(--font-sans); color: var(--ink-body);">
+
+<!-- ============ HEADER SITIO ODC ============ -->
+<header style="position: sticky; top: 0; z-index: 10; background: var(--surface-page);">
+<div class="cv-header" style="max-width: 1440px; margin: 0 auto; padding: var(--space-6) clamp(24px, 4.6vw, 66px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-8);">
+<a href="https://www.observatoriodelcancer.cl" style="display: flex; align-items: center; text-decoration: none;">
+<img src="/assets/ds/logos/logo-horizontal-navy.png" alt="Observatorio del Cáncer" style="height: 56px; width: auto;">
+</a>
+<nav class="cv-mainnav" aria-label="Menú principal" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-1) var(--space-4);">
+<a href="https://www.observatoriodelcancer.cl/base-sobrecancer" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Sobre cáncer</a>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Nosotros</a>
+<a href="https://www.observatoriodelcancer.cl/iniciativas" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Iniciativas</a>
+<a href="https://www.observatoriodelcancer.cl/centrodecomunicacionesencancer" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Centro de comunicaciones</a>
+<a href="https://www.observatoriodelcancer.cl/mediciones" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Mediciones</a>
+<a href="https://www.observatoriodelcancer.cl/blog" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Blog</a>
+</nav>
+<a class="cv-contact" href="https://www.observatoriodelcancer.cl/contacto1" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 var(--space-10); border: 1px solid #c4c4c4; border-radius: var(--radius-full); color: var(--ink-heading); text-decoration: none; font-size: var(--fs-btn); font-weight: 400;">Contacto</a>
+</div>
+</header>
+
+<!-- ============ SUBMENÚ CONVERGENCIA ============ -->
+<div style="background: var(--surface-inverse);">
+<div style="max-width: var(--container); margin: 0 auto; padding: 0 clamp(24px, 5.5vw, 80px); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 var(--space-8);">
+
+<nav class="cv-subnav" aria-label="Submenú CONVERGENCIA" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 var(--space-8); font-size: var(--fs-small); font-weight: 600;">
+<a href="#proyecto" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0;">El proyecto</a>
+<a href="#sesion" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0;">Sesión fundacional</a>
+<a href="#evidencia" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0;">Evidencia</a>
+<a href="#mesas" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0;">Mesas de trabajo</a>
+<a href="#agenda" hidden="" style="display: none; color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0;">Agenda 2027</a>
+<a href="#blog" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0;">Blog</a>
+<a href="#alianzas" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0;">Alianzas</a>
+</nav>
+</div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section id="inicio" style="background: var(--surface-page); display: flex; flex-wrap: wrap; align-items: stretch; min-height: 468px;">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; align-items: center; justify-content: flex-start;">
+<div style="width: 100%; box-sizing: border-box; padding: var(--space-12) clamp(24px, 4.5vw, 64px) var(--space-12) calc(max(0px, (100vw - var(--container)) / 2) + clamp(24px, 5.5vw, 80px)); display: flex; flex-direction: column; gap: var(--space-4);">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="320px,20px">Una iniciativa del Observatorio del Cáncer</x-import>
+<h1 style="margin: 0; color: var(--ink-heading); font-size: var(--fs-h1); font-weight: 800; line-height: 1.1; letter-spacing: var(--tracking-tight);">CONVERGENCIA<span style="display: block; font-weight: 400; letter-spacing: 0;">Consensos en Cáncer de Mama</span></h1>
+<p class="cv-w" style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-heading); max-width: 760px; width: 681px">Articula evidencia científica y sanitaria, inteligencia social, innovación y experiencia de las mujeres en cuatro mesas de trabajo multisectorial permanentes. Construimos consensos para contribuir a políticas públicas y a una respuesta más oportuna, equitativa e integral frente al cáncer de mama en Chile.</p>
+<div style="display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-2);">
+<span class="odc-btn" style="display: inline-flex;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" size="lg" href="#proyecto" hint-size="230px,52px">Conoce el proyecto →</x-import></span>
+</div>
+</div>
+</div>
+<div class="cv-hero-media" style="flex: 0 1 555px; min-width: 0; min-height: 468px; position: relative; overflow: hidden; background: var(--navy-300); width: 555px">
+<img src="/assets/img/5e2cb7188bef2b201b2a735f75cddfc6.jpg" alt="Mesas de trabajo de la sesión fundacional de CONVERGENCIA en Google Chile" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center;">
+<div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: -54px; width: 32%; background: rgba(255,255,255,0.45); pointer-events: none"></div>
+<div class="cv-w" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 0px; right: 0; background: rgba(34,27,74,0.62); pointer-events: none; width: 943px"></div>
+<div class="cv-w" style="position: absolute; top: 0; bottom: 0; left: 0px; right: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; width: 680px">
+<img class="cv-hero-logo" src="/assets/img/e8011a2e5b15033836665bba509a1a2f.png" alt="CONVERGENCIA: Consensos en Cáncer de Mama" style="width: 340px; max-width: 340px; height: auto; position: absolute; left: 101px; top: 93px; margin: 0px">
+</div>
+</div>
+</section>
+
+<!-- ============ SECCIÓN 1: LA EVIDENCIA ============ -->
+<section id="evidencia" style="background: var(--surface-page);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-24) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; align-items: center; gap: var(--space-10);">
+<div style="display: flex; flex-direction: column; align-items: center; gap: var(--space-4); max-width: 860px; margin: 0 auto; text-align: center;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="140px,20px">La evidencia</x-import>
+<h2 style="margin: 0; font-size: var(--fs-h2); font-weight: 800; line-height: var(--leading-tight); color: var(--ink-heading);">Conocer las brechas es el primer paso para transformarlas</h2>
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); font-style: normal; color: var(--ink-body)">La magnitud de la enfermedad, las brechas de prevención y detección precoz, como también los desafíos de acceso y continuidad de la atención requieren una respuesta integral con visión de país.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-3);">
+<span class="odc-btn" style="display: inline-flex;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" href="/convergencia/brechas" hint-size="210px,44px">Explora las brechas →</x-import></span>
+<span class="odc-btn" style="display: inline-flex; width: 206px"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="soft" href="/convergencia/evidencia" hint-size="210px,44px">Conoce la evidencia →</x-import></span>
+</div>
+</div>
+</section>
+
+<!-- ============ SECCIÓN 2: SESIÓN FUNDACIONAL ============ -->
+<section id="sesion" style="background: var(--surface-inverse);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-24) clamp(24px, 5.5vw, 80px); display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-16);">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-5);">
+<p style="margin: 0; font-size: var(--role-eyebrow-size); font-weight: 700; letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--peach-400, #ffc391)">Sesión fundacional de CONVERGENCIA</p>
+<h2 style="margin: 0; font-size: 36px; font-weight: 800; line-height: 1.15; color: var(--ink-invert); font-style: normal; letter-spacing: -0.36px; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Una agenda de evidencia y consensos para reducir las brechas e inequidades del cáncer de mama en Chile.</h2>
+<div style="display: inline-flex; align-self: flex-start; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-4); border-radius: var(--radius-full); background: rgba(255,255,255,0.1); color: var(--ink-invert); font-size: var(--fs-small); font-weight: 600;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="calendar" size="16" hint-size="16px,16px"></x-import>
+<span>23 de octubre de 2026 · Oficinas de Google Chile</span>
+</div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--navy-100);">En las oficinas de Google Chile, el Observatorio del Cáncer dio inicio a CONVERGENCIA: Consensos en Cáncer de Mama, una plataforma permanente de articulación, evidencia e incidencia en políticas públicas.</p>
+<div style="display: flex; margin-top: var(--space-2);">
+<span class="odc-btn" style="display: inline-flex;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="accent" href="/convergencia/sesion-fundacional" hint-size="290px,44px">Conoce nuestra sesión fundacional →</x-import></span>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4);">
+<img style="grid-column: 1 / -1; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--radius-card); display: block; min-width: 0; object-fit: cover" src="/assets/img/adb57dc36bd5fdb99aa16bb05eb7f58d.webp">
+<img style="width: 100%; aspect-ratio: 4 / 3; border-radius: var(--radius-card); display: block; min-width: 0; object-fit: cover" src="/assets/img/e2603f9eaf46f4129369ac2a91ac4c57.webp">
+<img style="width: 100%; aspect-ratio: 4 / 3; border-radius: var(--radius-card); display: block; min-width: 0; object-fit: cover" src="/assets/img/288322188c84afe802b8cf8141b3e76b.webp">
+</div>
+</div>
+</section>
+
+<!-- ============ SECCIÓN 3: EL PROYECTO ============ -->
+
+
+
+<section id="proyecto" style="background: var(--surface-page);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-24) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; gap: var(--space-16);">
+<div style="display: flex; flex-direction: column; gap: var(--space-8);">
+<div style="display: flex; flex-direction: column; gap: var(--space-3);">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="180px,20px">Ejes transversales</x-import>
+<h2 style="margin: 0; font-size: var(--fs-h3); font-weight: 800; line-height: var(--leading-tight); color: var(--ink-heading);">Seis principios guían todo nuestro trabajo</h2>
+</div>
+<div class="cv-grid-1" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-6);">
+<div style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-3);">
+<span style="display: flex; width: 64px; height: 64px; border-radius: var(--radius-full); color: var(--pink-600); align-items: center; justify-content: center; background-color: var(--peach-100, #fff6ef)"><img src="/assets/img/c64b9e28b474b5b2857ac1fab8af35b5.png" alt="" style="width: 34px; height: 34px; display: block;"></span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; color: var(--ink-heading); line-height: 1.15; letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Equidad</h3>
+</div>
+<div style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-3);">
+<span style="display: flex; width: 64px; height: 64px; border-radius: var(--radius-full); color: var(--pink-600); align-items: center; justify-content: center; background-color: var(--peach-100, #fff6ef)"><img src="/assets/img/e855a1e8edbdccec112758629edbf420.png" alt="" style="width: 34px; height: 34px; display: block;"></span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; color: var(--ink-heading); line-height: 1.15; letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Enfoque de género</h3>
+</div>
+<div style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-3);">
+<span style="display: flex; width: 64px; height: 64px; border-radius: var(--radius-full); color: var(--pink-600); align-items: center; justify-content: center; background-color: var(--peach-100, #fff6ef)"><img src="/assets/img/e8aed89b9ce4d044ee20a4975662011e.png" alt="" style="width: 34px; height: 34px; display: block;"></span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; color: var(--ink-heading); line-height: 1.15; letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Acceso</h3>
+</div>
+<div style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-3);">
+<span style="display: flex; width: 64px; height: 64px; border-radius: var(--radius-full); color: var(--pink-600); align-items: center; justify-content: center; background-color: var(--peach-100, #fff6ef)"><img src="/assets/img/6fa021c5570ff7ac38155d327124a5d6.png" alt="" style="width: 34px; height: 34px; display: block;"></span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; color: var(--ink-heading); line-height: 1.15; letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Innovación</h3>
+</div>
+<div style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-3);">
+<span style="display: flex; width: 64px; height: 64px; border-radius: var(--radius-full); color: var(--pink-600); align-items: center; justify-content: center; background-color: var(--peach-100, #fff6ef)"><img src="/assets/img/37e21f297b9693653f4c633348f48f24.png" alt="" style="width: 34px; height: 34px; display: block;"></span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; color: var(--ink-heading); line-height: 1.15; letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Continuidad del cuidado</h3>
+</div>
+<div style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-3);">
+<span style="display: flex; width: 64px; height: 64px; border-radius: var(--radius-full); color: var(--pink-600); align-items: center; justify-content: center; background-color: var(--peach-100, #fff6ef)"><img src="/assets/img/3ae8320c660262a827e80139725dc92f.png" alt="" style="width: 34px; height: 34px; display: block;"></span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; color: var(--ink-heading); line-height: 1.15; letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Evidencia e incidencia</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============ SECCIÓN 4: CUATRO MESAS ============ -->
+<section id="mesas" style="background: var(--surface-canvas);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-24) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; gap: var(--space-12);">
+<div style="display: flex; flex-direction: column; gap: var(--space-4); max-width: 860px;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="320px,20px">Cuatro mesas, una trayectoria</x-import>
+<h2 style="margin: 0; font-size: 36px; font-weight: 800; line-height: 1.15; color: var(--ink-heading); letter-spacing: -0.36px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Distintas dimensiones de una misma trayectoria</h2>
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); font-style: normal; color: var(--ink-body)">La experiencia de una mujer con cáncer de mama no comienza con el diagnóstico ni termina con la última sesión de tratamiento. Por ello, CONVERGENCIA organiza su trabajo en cuatro mesas de trabajo especializadas que abordan distintas dimensiones de una misma trayectoria, identificando sus interdependencias y construyendo una agenda común para respuestas integradas.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: var(--space-6);">
+<article style="background: var(--surface-card); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--space-10); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body-lg);">1</span><span style="font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--ink-body);">Mesa de trabajo 1</span></div>
+<div style="display: flex; flex-direction: column; gap: var(--space-1);"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; color: var(--ink-heading);">Llegar a tiempo</h3><p style="margin: 0; font-size: var(--fs-small); font-weight: 700; color: var(--peach-500, #de9f6a)">Prevención y detección precoz</p></div>
+<p style="margin: 0; padding: var(--space-4); border-radius: var(--radius-md); background: var(--accent-soft); font-size: var(--fs-body); line-height: var(--leading-normal); font-style: italic; font-weight: 600; color: var(--ink-heading);"><span style="font-style: normal">¿Cómo garantizar que las oportunidades de llegar a tiempo no dependan del lugar donde vive una mujer ni de sus circunstancias personales?</span></p>
+</article>
+<article style="background: var(--surface-card); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--space-10); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body-lg);">2</span><span style="font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--ink-body);">Mesa de trabajo 2</span></div>
+<div style="display: flex; flex-direction: column; gap: var(--space-1);"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; color: var(--ink-heading);">Que la revolución científica llegue a todas</h3><p style="margin: 0; font-size: var(--fs-small); font-weight: 700; color: var(--peach-500, #de9f6a)">Diagnóstico y tratamiento de precisión con equidad</p></div>
+<p style="margin: 0; padding: var(--space-4); border-radius: var(--radius-md); background: var(--accent-soft); font-size: var(--fs-body); line-height: var(--leading-normal); font-style: italic; font-weight: 600; color: var(--ink-heading);"><span style="font-style: normal">¿Cómo garantizar que los avances científicos se traduzcan en oportunidades reales de diagnóstico y tratamiento para todas las mujeres que los necesitan?</span></p>
+</article>
+<article style="background: var(--surface-card); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--space-10); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body-lg);">3</span><span style="font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--ink-body);">Mesa de trabajo 3</span></div>
+<div style="display: flex; flex-direction: column; gap: var(--space-1);"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; color: var(--ink-heading);">Vivir el cáncer</h3><p style="margin: 0; font-size: var(--fs-small); font-weight: 700; color: var(--peach-500, #de9f6a)">Continuidad, calidad de vida y reinserción sociolaboral</p></div>
+<p style="margin: 0; padding: var(--space-4); border-radius: var(--radius-md); background: var(--accent-soft); font-size: var(--fs-body); line-height: var(--leading-normal); font-style: italic; font-weight: 600; color: var(--ink-heading);"><span style="font-style: normal">¿Qué significa vivir con cáncer de mama en una sociedad y un sistema sanitario que aún concentran gran parte de su respuesta en el tratamiento biomédico de la enfermedad?</span></p>
+</article>
+<article style="background: var(--surface-card); border-radius: var(--radius-card); box-shadow: var(--shadow-card); padding: var(--space-10); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body-lg);">4</span><span style="font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--ink-body);">Mesa de trabajo 4</span></div>
+<div style="display: flex; flex-direction: column; gap: var(--space-1);"><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; color: var(--ink-heading);">Políticas públicas</h3><p style="margin: 0; font-size: var(--fs-small); font-weight: 700; color: var(--peach-500, #de9f6a)">Ley Nacional del Cáncer y Registro Nacional</p></div>
+<p style="margin: 0; padding: var(--space-4); border-radius: var(--radius-md); background: var(--accent-soft); font-size: var(--fs-body); line-height: var(--leading-normal); font-style: italic; font-weight: 600; color: var(--ink-heading);"><span style="font-style: normal">¿Cómo fortalecer la capacidad institucional del país para garantizar una respuesta integral, coordinada y evaluable frente al cáncer?</span></p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ============ SECCIÓN 5: CÓMO TRABAJAMOS ============ -->
+<section id="metodologia" style="background: var(--surface-page);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-24) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; gap: var(--space-12);">
+<div style="display: flex; flex-direction: column; align-items: center; gap: var(--space-6); max-width: 860px; margin: 0 auto; text-align: center;">
+<div style="display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="180px,20px">Cómo trabajamos</x-import>
+<h2 style="margin: 0; font-size: 36px; font-weight: 800; line-height: 1.15; color: var(--ink-heading); letter-spacing: -0.36px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">De la evidencia a la decisión país</h2>
+</div>
+<p style="margin: 0; text-align: center; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">CONVERGENCIA cuenta con una metodología orientada a transformar el conocimiento y la deliberación técnica en propuestas que contribuyan a la formulación de políticas públicas. Las cuatro mesas trabajan de manera autónoma y colaborativa, con presidencias especializadas, apoyo de secretarías técnicas, evidencia común y una perspectiva transversal de género y equidad.</p>
+</div>
+
+<div style="overflow-x: auto; padding-bottom: var(--space-2);">
+<ol class="cv-steps" aria-label="Los siete componentes de la metodología" style="list-style: none; margin: 0; padding: 0; min-width: 900px; position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-4);">
+<li aria-hidden="true" style="position: absolute; top: 36px; left: 7%; right: 7%; height: 2px; background: var(--accent-muted);"></li>
+<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;"><span style="display: flex; width: 72px; height: 72px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-size: var(--fs-h4); font-weight: 800; line-height: 1;">01</span><span style="font-size: var(--fs-body-lg); font-weight: 700; line-height: var(--leading-snug); color: var(--ink-heading);">Evidencia</span></li>
+<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;"><span style="display: flex; width: 72px; height: 72px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-size: var(--fs-h4); font-weight: 800; line-height: 1;">02</span><span style="font-size: var(--fs-body-lg); font-weight: 700; line-height: var(--leading-snug); color: var(--ink-heading);">Nudo crítico</span></li>
+<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;"><span style="display: flex; width: 72px; height: 72px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-size: var(--fs-h4); font-weight: 800; line-height: 1;">03</span><span style="font-size: var(--fs-body-lg); font-weight: 700; line-height: var(--leading-snug); color: var(--ink-heading);">Brecha de equidad</span></li>
+<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;"><span style="display: flex; width: 72px; height: 72px; border-radius: var(--radius-full); background: var(--accent); color: var(--accent-contrast); align-items: center; justify-content: center; font-size: var(--fs-h4); font-weight: 800; line-height: 1;">04</span><span style="font-size: var(--fs-body-lg); font-weight: 700; line-height: var(--leading-snug); color: var(--ink-heading);">Decisión país</span></li>
+<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;"><span style="display: flex; width: 72px; height: 72px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-size: var(--fs-h4); font-weight: 800; line-height: 1;">05</span><span style="font-size: var(--fs-body-lg); font-weight: 700; line-height: var(--leading-snug); color: var(--ink-heading);">Actores para avanzar</span></li>
+<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;"><span style="display: flex; width: 72px; height: 72px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-size: var(--fs-h4); font-weight: 800; line-height: 1;">06</span><span style="font-size: var(--fs-body-lg); font-weight: 700; line-height: var(--leading-snug); color: var(--ink-heading);">Plazos</span></li>
+<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center;"><span style="display: flex; width: 72px; height: 72px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-size: var(--fs-h4); font-weight: 800; line-height: 1;">07</span><span style="font-size: var(--fs-body-lg); font-weight: 700; line-height: var(--leading-snug); color: var(--ink-heading);">Indicador</span></li>
+</ol>
+</div>
+</div>
+</section>
+
+<!-- ============ SECCIÓN 6: BLOG ============ -->
+<section id="blog" style="background: var(--accent-soft);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-20) clamp(24px, 5.5vw, 80px); display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-8) var(--space-16);">
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-4);">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="140px,20px">Blog</x-import>
+<h2 style="margin: 0; font-size: 36px; font-weight: 800; line-height: 1.15; color: var(--ink-heading); letter-spacing: -0.36px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Voces de CONVERGENCIA</h2>
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">Un espacio editorial para ampliar la conversación pública sobre el cáncer de mama. A través de columnas de opinión, entrevistas, estudios y análisis, <strong style="color: var(--ink-heading);">Voces de CONVERGENCIA</strong> es una invitación a explorar nuevas perspectivas, enriquecer el debate y contribuir a que la evidencia científica, las políticas públicas y la experiencia de las mujeres sean parte fundamental de las decisiones que afectan su salud y calidad de vida.</p>
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3);">
+<span class="odc-btn" style="display: inline-flex;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" href="#" hint-size="220px,44px">Explora nuestro blog →</x-import></span>
+<span class="odc-btn" style="display: inline-flex;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="outline" href="/convergencia/suscripcion" hint-size="320px,44px">Suscríbete a las novedades de CONVERGENCIA</x-import></span>
+</div>
+</div>
+</section>
+
+<!-- ============ SECCIÓN 7: ALIANZAS ============ -->
+<section class="cv-auto-h" id="alianzas" style="background: var(--surface-page); height: 1472px">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-24) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; gap: var(--space-12);">
+<div style="display: flex; flex-direction: column; align-items: center; gap: var(--space-4); max-width: 960px; width: 100%; margin: 0 auto; text-align: center;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="200px,20px">Nuestras alianzas</x-import>
+<h2 class="cv-w" style="margin: 0; font-size: 24px; font-weight: 800; line-height: 1.15; color: var(--ink-heading); font-style: normal; text-align: center; width: 913px; letter-spacing: 0px; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Transformar la realidad del cáncer de mama en Chile es una tarea colectiva que requiere sumar voluntades, conocimientos y capacidades desde todos los sectores de la sociedad.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--space-6);">
+<article style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="height: 64px; display: flex; align-items: center;"><img src="/assets/img/e25f2da74380fc0ada07053d2b0e0097.png" alt="Roche Chile" style="height: 60px; width: auto; display: block;"></div>
+<h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 700; color: var(--ink-heading);">Roche Chile</h3>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Institución colaboradora que nos acompaña desde las primeras etapas, apoyando el desarrollo de una iniciativa multisectorial orientada a identificar brechas, articular conocimiento y explorar las oportunidades que ofrecen la ciencia y la innovación para avanzar hacia una atención más oportuna, integral y equitativa del cáncer de mama.</p>
+</article>
+<article style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="height: 64px; display: flex; align-items: center;"><img src="/assets/img/1594f7268e24ac3bb1caccab3db8840a.png" alt="Universidad Finis Terrae" style="height: 52px; width: auto; display: block;"></div>
+<h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 700; color: var(--ink-heading);">Centro de Políticas Públicas en Salud de la Universidad Finis Terrae</h3>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Aliado estratégico del Observatorio del Cáncer que aporta capacidades académicas y técnicas especializadas al desarrollo de CONVERGENCIA, acompañando el trabajo metodológico y las secretarías técnicas de las cuatro mesas de trabajo.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Esta colaboración permite articular el conocimiento académico, la experiencia multidisciplinaria de los integrantes de las mesas y las herramientas de análisis de políticas públicas, fortaleciendo el proceso de construcción de consensos y su traducción en propuestas concretas, fundamentadas y orientadas a la acción.</p>
+</article>
+<article style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="height: 64px; display: flex; align-items: center;"><img src="/assets/img/afe744de12f0bb0c7e5d8ab7ef3004ed.png" alt="Monitor Social" style="width: 200px; height: auto; display: block;"></div>
+<h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 700; color: var(--ink-heading);">Monitor Social</h3>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Aliado estratégico de CONVERGENCIA en el ámbito de la inteligencia social y el análisis de ecosistemas digitales. Su trabajo integra metodologías de las ciencias sociales computacionales, inteligencia artificial y análisis de datos para generar conocimiento sobre las conversaciones, tendencias, actores y preocupaciones ciudadanas en torno al cáncer de mama, contribuyendo a comprender las percepciones sociales, identificar necesidades y enriquecer el análisis de los desafíos que aborda CONVERGENCIA.</p>
+</article>
+<article style="border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="height: 64px; display: flex; align-items: center;"><img src="/assets/img/3078e4e57602a39b2e70e7ba6194926a.png" alt="Google" style="height: 44px; width: auto; display: block;"></div>
+<h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 700; color: var(--ink-heading);">Google Chile</h3>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Institución anfitriona de la sesión fundacional de CONVERGENCIA, realizada en octubre de 2026. Su colaboración permitió reunir a autoridades, líderes y referentes de distintos ámbitos de la sociedad en un entorno vinculado al conocimiento, la tecnología y la innovación, favoreciendo el diálogo multisectorial que dio inicio al trabajo de las cuatro mesas.</p>
+</article>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: var(--space-4); padding: var(--space-8); border-radius: var(--radius-card); background: var(--surface-muted);">
+<p class="cv-w" style="margin: 0; max-width: 760px; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); font-style: normal; color: var(--ink-heading); width: 692px">Ampliar las capacidades colectivas es también ampliar las posibilidades de transformar la realidad del cáncer de mama.</p>
+<span class="odc-btn" style="display: inline-flex;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=comunicaciones@observatoriodelcancer.cl" hint-size="170px,46px">Escríbenos →</x-import></span>
+</div>
+</div>
+</section>
+
+<!-- ============ SECCIÓN 8: CIERRE ============ -->
+<section class="cv-auto-h" id="cierre" style="background: var(--surface-page); height: 249px">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-24) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; gap: var(--space-16); position: relative">
+<blockquote style="margin: 0; max-width: 980px; display: flex; flex-direction: column; gap: var(--space-6);">
+<span aria-hidden="true" style="display: block; width: 64px; height: 6px; border-radius: var(--radius-full); background: var(--accent);"></span>
+
+</blockquote>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--space-8); padding-top: var(--space-10); border-top: 1px solid rgba(255,255,255,0.16);">
+<div style="display: flex; flex-direction: column; gap: var(--space-2);">
+
+
+</div>
+</div>
+<p class="cv-w cv-static" style="margin: 0px; font-size: 24px; font-weight: 800; font-style: italic; line-height: 1.15; color: var(--ink-heading); letter-spacing: 0px; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif; text-align: center; position: absolute; left: 150px; top: 123px; width: 980px">Una política pública se vuelve realmente justa cuando deja de depender de cuánta capacidad individual tenga una mujer para compensar las fallas del sistema.</p></div>
+</section>
+
+<!-- ============ FOOTER SITIO ODC ============ -->
+<footer style="background: var(--surface-inverse); border-top: 32px solid var(--surface-page);">
+<div style="max-width: 1440px; margin: 0 auto; padding: var(--space-16) clamp(24px, 7.5vw, 108px) var(--space-12); display: flex; flex-direction: column; gap: var(--space-10);">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-10) var(--space-16);">
+<div style="flex: 1 1 280px; max-width: 360px; display: flex; flex-direction: column; gap: var(--space-6);">
+<a href="https://www.observatoriodelcancer.cl" style="display: inline-flex; align-self: flex-start;"><img src="/assets/ds/logos/logo-horizontal-white.png" alt="Observatorio del Cáncer" style="height: 50px; width: auto;"></a>
+<p style="margin: var(--space-4) 0 0; font-size: var(--fs-small); line-height: 1.5; color: #ffffff; max-width: 260px;">Información sobre prevención, datos y acceso a tratamiento del cáncer en Chile.</p>
+<div style="display: flex; gap: var(--space-3);">
+<a href="https://www.instagram.com/observatoriodelcancer/" target="_blank" rel="noopener" aria-label="Instagram" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/54ab8c121c81a46e466143fc5720f6ec.png" alt="" style="width: 28px; height: 28px;"></a>
+<a href="https://www.linkedin.com/company/observatorio-del-c%C3%A1ncer/" target="_blank" rel="noopener" aria-label="LinkedIn" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/b04a6f3e4bd6cbe7635599862b5cc3e4.png" alt="" style="width: 28px; height: 28px;"></a>
+<a href="https://www.facebook.com/observatoriodelcancer/" target="_blank" rel="noopener" aria-label="Facebook" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/decd0b0798827491ea1c7195dd2caf7d.png" alt="" style="width: 28px; height: 28px;"></a>
+<a href="https://www.youtube.com/@observatoriodelcancer" target="_blank" rel="noopener" aria-label="YouTube" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/d634e94d4f33f674a76735205a3e155a.png" alt="" style="width: 28px; height: 28px;"></a>
+<a href="https://open.spotify.com/show/2mK0H8lXlchiZ3tMxQDGEA" target="_blank" rel="noopener" aria-label="Spotify" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/036c91da2d40efd6fe89efcc073f7777.png" alt="" style="width: 28px; height: 28px;"></a>
+</div>
+</div>
+<div style="flex: 2 1 560px; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-8);">
+<div style="display: flex; flex-direction: column;">
+<h2 style="margin: 0 0 var(--space-2); font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: #de9f6a;">Institucional</h2>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Quiénes somos</a>
+<a href="https://www.observatoriodelcancer.cl/gobernanza" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Equipo y consejo asesor</a>
+<a href="https://www.observatoriodelcancer.cl/alianzas" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Alianzas y colaboración</a>
+<a href="https://www.observatoriodelcancer.cl/memorias" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Transparencia</a>
+</div>
+<div style="display: flex; flex-direction: column;">
+<h2 style="margin: 0 0 var(--space-2); font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: #de9f6a;">Sobre cáncer</h2>
+<a href="https://atlas.observatoriodelcancer.cl/" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Atlas del cáncer</a>
+</div>
+<div style="display: flex; flex-direction: column;">
+<h2 style="margin: 0 0 var(--space-2); font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: #de9f6a;">Contacto</h2>
+<a href="https://wa.me/message/2U4ZQN5ROZ6SG1" style="display: flex; align-items: center; gap: var(--space-2); color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;"><img src="/assets/img/f569b06c473847a89b9c8c7087b92c21.png" alt="" style="width: 22px; height: 22px;">Teléfono</a>
+<a href="mailto:contacto@observatoriodelcancer.cl" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">contacto@observatoriodelcancer.cl</a>
+<a href="https://observatoriodelcancer.cl/registro" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Formulario de consultas</a>
+<span style="color: #ffffff; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Santiago, Chile</span>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-3) var(--space-8);">
+<p style="margin: 0; font-size: var(--fs-small); color: #a39cc6;">© 2026 Observatorio del Cáncer. Todos los derechos reservados.</p>
+<nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-10);">
+<a href="#" style="color: #a39cc6; text-decoration: none; font-size: var(--fs-small);">Aviso legal</a>
+<a href="#" style="color: #a39cc6; text-decoration: none; font-size: var(--fs-small);">Política de privacidad</a>
+<a href="#" style="color: #a39cc6; text-decoration: none; font-size: var(--fs-small);">Política de cookies</a>
+</nav>
+</div>
+<p style="margin: 0; max-width: 620px; font-size: var(--fs-small); line-height: 1.6; color: #a39cc6;">El contenido de este portal tiene fines informativos y educativos, y no reemplaza la consulta con un profesional de la salud ni constituye asesoría legal.</p>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

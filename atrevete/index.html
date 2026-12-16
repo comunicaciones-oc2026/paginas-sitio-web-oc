@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<title>Atrévete: detección temprana del cáncer de próstata en Chile</title>
+<script src="/assets/runtime.js"></script>
+<link rel="stylesheet" href="/assets/ds/tokens.css">
+<link rel="stylesheet" href="/assets/ds/bundle.css">
+<script src="/assets/ds/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap">
+<style>
+html:root{--font-sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--font-body:var(--font-sans);--atv-blue:#00538D;--atv-sky:#1D98D0;--atv-gold:#D68B33;--navy:#221B4A}
+body{margin:0;font-family:var(--font-sans);color:#4F4A68;background:#fff}
+a{color:inherit}a:hover{opacity:.8}
+*{box-sizing:border-box}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding-left:80px;padding-right:80px}
+.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px;line-height:1.2;vertical-align:middle;white-space:nowrap}
+.t-o{background:#E8F1F8;color:#00538D}.t-p{background:#FBEFE2;color:#8A4F12}.t-v{background:#FDE8EE;color:#A12E52}.t-r{background:#EEEAF6;color:#4A3F7A}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.nav a{text-decoration:none}
+.anchor a{text-decoration:none;white-space:nowrap}
+.anchor a:hover{color:#FFC391;opacity:1}
+.g-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:72px;align-items:center}
+.g-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-what{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:stretch}
+.g-early{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start}
+.g-exams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:stretch}
+.g-check{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start}
+.g-video{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:32px;align-items:start}
+.g-contact{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0;align-items:stretch}
+.g-foot{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:48px}
+.mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:104px;gap:12px}
+.mi{position:relative;display:block;padding:0;margin:0;border:0;border-radius:14px;overflow:hidden;background:#E9E7F1;cursor:zoom-in}
+.mi img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.4,0,.2,1)}
+.mi:hover img{transform:scale(1.04)}
+.mi .zoom{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:999px;background:rgba(255,255,255,.92);color:#221B4A;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s}
+.mi:hover .zoom,.mi:focus-visible .zoom{opacity:1}
+.btn-plain{font-family:inherit;background:none;border:0;padding:0;cursor:pointer;color:inherit}
+.acc{display:inline-flex;align-items:center;gap:10px;font-family:inherit;font-size:15px;font-weight:600;color:#221B4A;background:#fff;border:1px solid #C8C4DE;border-radius:999px;padding:12px 20px;cursor:pointer;transition:background .2s}
+.acc:hover{background:#F3F2F8}
+.acc[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.chev{transition:transform .3s cubic-bezier(.4,0,.2,1)}
+.node{font-family:inherit;cursor:pointer;border:2px solid #221B4A;background:#fff;color:#221B4A;transition:background .2s,color .2s,transform .2s}
+.node:hover{transform:scale(1.05)}
+.node[aria-pressed="true"]{background:#221B4A;color:#fff}
+.bar{font-family:inherit;cursor:pointer;border:0;text-align:center;display:flex;align-items:center;justify-content:center;transition:filter .2s,box-shadow .2s}
+.bar:hover{filter:brightness(1.06)}
+.bar[aria-pressed="true"]{box-shadow:0 0 0 3px #fff,0 0 0 5px #221B4A}
+.tl-mobile{display:none}
+.tl-li{font-family:inherit;width:100%;text-align:left;cursor:pointer;background:#fff;border:1px solid #E5E5E7;border-radius:16px;padding:16px 18px;display:flex;gap:16px;align-items:center}
+.tl-li[aria-pressed="true"]{border-color:#221B4A;box-shadow:inset 0 0 0 1px #221B4A}
+.ep{font-family:inherit;width:100%;text-align:left;cursor:pointer;background:transparent;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px;display:flex;gap:14px;align-items:center;color:#fff;transition:background .2s,border-color .2s}
+.ep:hover{background:rgba(255,255,255,.06)}
+.ep[aria-pressed="true"]{background:rgba(255,255,255,.1);border-color:#D68B33}
+.play{transition:transform .3s cubic-bezier(.4,0,.2,1)}
+.feat:hover .play{transform:scale(1.08)}
+.lb-btn{font-family:inherit;width:48px;height:48px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.lb-btn:hover{background:rgba(255,255,255,.18)}
+.foot a{text-decoration:none}
+.skip{top:-80px}.skip:focus{top:16px}
+.an-l{font-family:Manrope,sans-serif;font-size:14px;font-weight:600;fill:#221B4A}
+.an-s{font-family:Manrope,sans-serif;font-size:12px;fill:#6E6A85}
+.an-ld{fill:none;stroke:#6F6499;stroke-width:1.2}
+.an-pub{fill:#E6E4F1;stroke:#A39CC6;stroke-width:1.5}
+.an-rec{fill:#F4E9E4;stroke:#C9AFA6;stroke-width:1.5}
+.an-bla{fill:#E3EEF7;stroke:#00538D;stroke-width:2}
+.an-ves{fill:none;stroke:#D9A66B;stroke-width:12;stroke-linecap:round}
+.an-pro{fill:#D68B33}
+.an-ure{fill:none;stroke:#221B4A;stroke-width:5;stroke-linecap:round}
+:where(button,a,[tabindex]):focus-visible{outline:3px solid #D68B33;outline-offset:3px;border-radius:8px}
+.t-h1{font-size:50px}.t-h2{font-size:48px}.t-h3{font-size:36px}.t-h4{font-size:28px}.t-bl{font-size:18px}.t-b{font-size:16px}.t-btn{font-size:16px}.t-bs{font-size:14px}
+.eyebrow{font-size:14px !important}
+.acc{font-size:16px !important}
+.dsbtn a,.dsbtn button{font-size:16px !important;justify-content:center !important;text-align:center !important}
+.acc{justify-content:center;text-align:center}
+@media (max-width:768px){.t-h1{font-size:36px}.t-h2{font-size:28px}.t-h3{font-size:24px}.t-h4{font-size:20px}.t-bl{font-size:18px}.t-b{font-size:16px}.t-btn{font-size:16px}.t-bs{font-size:15px}.eyebrow{font-size:15px !important}}
+.ftr a{color:#ffffff;text-decoration:none;font-size:16px}
+.ftr a:hover{opacity:.8}
+.ftr a:focus-visible{outline:2px solid #DE9F6A;outline-offset:3px;border-radius:4px}
+.ftr-grid{display:grid;grid-template-columns:2.4fr 1fr 1fr 1fr;gap:40px}
+.ftr-col{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.ftr-tt{margin:0;font-size:18px;font-weight:700;text-transform:uppercase;color:#FFC391;letter-spacing:.04em}
+.ftr-soc{width:44px;height:44px;display:flex !important;align-items:center;justify-content:center;margin:-7px}
+.ftr-soc img{width:30px;height:30px;display:block}
+.ftr-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 52px}
+.ftr-legal{display:flex;flex-wrap:wrap;gap:16px 52px}
+.ftr-legal a{color:#C8C4DE !important}
+.ftr-disc{font-size:14px}
+@media (max-width:1080px){.ftr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.ftr-grid{grid-template-columns:minmax(0,1fr)}.ftr-bottom{flex-direction:column;align-items:flex-start}.ftr-legal{flex-direction:column;gap:14px}.ftr-disc{font-size:15px}}
+.act-tab{font-family:inherit;min-height:44px;padding:10px 20px;border-radius:999px;font-size:16px;font-weight:600;text-align:center;cursor:pointer;background:#ffffff;color:#221B4A;border:1px solid #C8C4DE}
+.act-tab[aria-selected="true"]{background:#221B4A;color:#ffffff;border-color:#221B4A}
+.cg{display:grid;gap:0;border-radius:24px;overflow:hidden}
+.cg-5,.cg-4{grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,clamp(200px,24vw,360px))}
+.cg-5 .p1,.cg-4 .p1,.cg-3 .p1{grid-column:1;grid-row:1 / 3}
+.cg-4 .p2{grid-column:2 / 4;grid-row:1}
+.cg-3{grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,clamp(200px,24vw,360px))}
+.cg-2{grid-template-columns:1fr 1fr;grid-template-rows:clamp(260px,32vw,480px)}
+.cg-1{grid-template-columns:1fr;grid-template-rows:clamp(260px,40vw,560px)}
+.ci{position:relative;display:block;padding:0;margin:0;border:0;border-radius:0;overflow:hidden;background:#F3F2F8;cursor:zoom-in;min-width:0;min-height:0}
+.ci img{width:100%;height:100%;object-fit:cover;display:block}
+.ci-ph{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#F3F2F8;color:#4A3F7A;font-family:inherit;font-size:15px;font-weight:500;text-align:center;padding:16px}
+.act-arrow{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:999px;border:0;background:#ffffff;color:#221B4A;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 20px rgba(10,8,22,.25);z-index:2}
+.act-prev{left:16px}.act-next{right:16px}
+.alb-btn{font-family:inherit;width:48px;height:48px;border-radius:999px;border:0;background:rgba(255,255,255,.12);color:#ffffff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.alb-btn:hover{background:rgba(255,255,255,.2)}
+.act-sec :focus-visible,.act-sec:focus-visible{outline:3px solid #DE9F6A !important;outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){.ci img{transition:transform 300ms cubic-bezier(.4,0,.2,1)}.ci:hover img{transform:scale(1.03)}.act-tab{transition:background .2s,color .2s,border-color .2s}}
+@media (max-width:768px){.act-wrap{padding-left:50px !important;padding-right:50px !important}}
+@media (max-width:640px){
+.cg{grid-template-columns:1fr 1fr !important;grid-template-rows:240px !important;grid-auto-rows:150px;border-radius:16px}
+.cg .ci{grid-column:auto !important;grid-row:auto !important}
+.cg .p1{grid-column:1 / 3 !important}
+.cg-4 .p2{grid-column:1 / 3 !important}
+.cg-2 .p1{grid-column:auto !important}
+.cg-1{grid-template-columns:1fr !important}
+.cg-1 .p1{grid-column:auto !important}
+.act-arrow{width:44px;height:44px;top:120px}
+}
+@keyframes rv{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes heroin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.hero-in{animation:heroin .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-in.d2{animation-delay:.12s}.hero-in.d3{animation-delay:.24s}.hero-in.d4{animation-delay:.36s}
+@supports (animation-timeline: view()){.reveal{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}
+}
+@media (max-width:1100px){
+.g-hero,.g-what,.g-early,.g-check{grid-template-columns:minmax(0,1fr);gap:48px}
+.g-video{grid-template-columns:minmax(0,1fr)}
+.g-foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:980px){.tl-desktop{display:none}.tl-mobile{display:flex}}
+@media (max-width:820px){
+.g-exams,.g-contact{grid-template-columns:minmax(0,1fr)}
+.g-stats{grid-template-columns:minmax(0,1fr)}
+.stat{border-left:0 !important;border-top:1px solid rgba(255,255,255,.16);padding:32px 0 !important}
+.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}
+.mosaic .mi{grid-column:span 1 !important;grid-row:span 1 !important}
+.mosaic .mi:first-child{grid-column:span 2 !important;grid-row:span 2 !important}
+.mosaic .mi:last-child:nth-child(even){grid-column:span 2 !important}
+.nav{display:none !important}
+}
+@media (max-width:768px){.wrap{padding-left:50px !important;padding-right:50px !important}}
+@media (max-width:560px){
+aside[aria-labelledby="suscripcion-title"]{padding:32px 24px !important;border-radius:24px !important}
+.g-foot{grid-template-columns:minmax(0,1fr)}
+.big{font-size:64px !important}
+.sec{padding-top:72px !important;padding-bottom:72px !important}
+}
+</style>
+</helmet>
+<div style="width: 100%; min-width: 0; background: #ffffff; font-family: var(--font-sans); color: #4F4A68; overflow-x: clip;">
+
+<a href="#contenido" class="t-bs btn-plain skip" style="position: absolute; left: 16px; padding: 10px 16px; background: #221B4A; color: #fff; border-radius: 999px; z-index: 50;">Ir al contenido principal</a>
+
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}">
+<div style="background: #F3F2F8; border-bottom: 1px solid #E6E4F1;">
+
+</div>
+</sc-if>
+
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #F0F0F2;">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px;">
+<a href="https://www.observatoriodelcancer.cl/" aria-label="Observatorio del Cáncer, ir a la portada" style="display: flex; align-items: center;">
+<img src="/assets/ds/logos/logo-horizontal-navy.png" alt="Observatorio del Cáncer" style="height: 38px; width: auto;">
+</a>
+<nav aria-label="Navegación principal" class="t-bs nav" style="display: flex; align-items: center; gap: 28px; font-weight: 500; color: #221B4A;">
+<a href="https://www.observatoriodelcancer.cl/base-sobrecancer">Sobre cáncer</a>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros">Nosotros</a>
+<a href="https://www.observatoriodelcancer.cl/iniciativas">Iniciativas</a>
+<a href="https://www.observatoriodelcancer.cl/centrodecomunicacionesencancer">Centro de comunicaciones</a>
+<a href="https://www.observatoriodelcancer.cl/mediciones">Mediciones</a>
+<a href="https://www.observatoriodelcancer.cl/blog">Blog</a>
+<a href="https://www.observatoriodelcancer.cl/contacto1" style="border: 1px solid #C8C4DE; border-radius: 999px; padding: 9px 18px;">Contacto</a>
+</nav>
+</div>
+</header>
+
+<main id="contenido">
+
+<!-- 01 HERO -->
+<section aria-labelledby="hero-title" style="position: relative; padding-top: 72px; padding-bottom: 56px;">
+<div class="wrap g-hero">
+<div style="display: flex; flex-direction: column; gap: 28px; min-width: 0;">
+<div class="hero-in" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;"><span class="eyebrow" style="color: #DE9F6A">Campaña de detección temprana</span></div>
+<h1 id="hero-title" class="t-h1 hero-in d2" style="margin: 0; line-height: 1.05; font-weight: 800; letter-spacing: -0.045em; color: #221B4A;">Atrévete</h1>
+<div class="hero-in d3" style="display: flex; flex-direction: column; gap: 10px;">
+<p class="t-h4" style="margin: 0; line-height: 1.15; font-weight: 800; color: #DE9F6A; letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Hablemos del cáncer de próstata.</p>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div class="hero-in d3" style="display: flex; flex-direction: column; gap: 10px; max-width: 520px;">
+<p class="t-bl" style="margin: 0; line-height: 1.65; color: #4F4A68;">Una campaña que busca promover la conversación sobre el cáncer de próstata, acercar información sobre sus factores de riesgo y destacar la importancia de la detección oportuna y la consulta médica.</p>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div class="hero-in d4 dsbtn" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding-top: 4px;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" size="lg" href="#examenes">Conoce los exámenes →</x-import>
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="outline" size="lg" href="#chequeo">¿Cuándo debo consultar?</x-import>
+</div>
+</div>
+<div class="hero-in d2" style="position: relative; min-width: 0;">
+<div style="position: relative; width: 100%; aspect-ratio: 4 / 4.6; border-radius: 24px; overflow: hidden; background: #E9E7F1;">
+<img src="/assets/img/dedc18a834261aea7f59749e799ed761.webp" alt="Hombre con camisa azul que lleva en el bolsillo un lazo celeste, símbolo de la lucha contra el cáncer de próstata, junto a un bigote de fieltro." style="width: 100%; height: 100%; object-fit: cover; object-position: 92% 50%;">
+</div>
+<div style="position: absolute; left: -32px; bottom: 36px; background: #ffffff; border-radius: 20px; padding: 18px 22px; box-shadow: 0 10px 30px -12px rgba(34,27,74,0.35); width: 230px;">
+<img src="/assets/img/1994476222dbabbf64294082d44fa640.webp" alt="Logo de la campaña #Atrévete contra el cáncer de próstata" style="width: 100%; height: auto;">
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Navegación interna -->
+<nav aria-label="Secciones de esta página" class="anchor" style="border-bottom: 1px solid rgba(255,255,255,0.12); background: #221B4A;">
+<div class="t-bs wrap" style="display: flex; align-items: center; gap: 28px; overflow-x: auto; padding-top: 18px; padding-bottom: 18px; font-weight: 500; color: #E6E4F1;">
+<span class="t-bs eyebrow" style="color: #FFC391;">En esta página</span>
+<a href="#cifras">Cifras</a>
+<a href="#que-es">¿Qué es?</a>
+<a href="#deteccion">Detección temprana</a>
+<a href="#examenes">Exámenes</a>
+<a href="#chequeo">¿Cuándo consultar?</a>
+<a href="#videos">Podcast y videos</a>
+<a href="#galeria">Galería</a>
+</div>
+</nav>
+
+<!-- 02 CIFRAS -->
+<section id="cifras" aria-labelledby="cifras-title" class="sec" style="background: #221B4A; color: #ffffff; padding-top: 112px; padding-bottom: 104px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 64px;">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 680px;">
+<span class="eyebrow" style="color: #FFC391;">En Chile, cada año</span>
+<h2 class="t-h2" id="cifras-title" style="margin: 0; line-height: 1.08; font-weight: 700; color: #ffffff; letter-spacing: -0.02em;">El cáncer de próstata en Chile</h2>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<p class="t-b" style="margin: 0; max-width: 360px; line-height: 1.6; color: #C8C4DE;">Cifras que muestran por qué es importante hablar del tema y consultar a tiempo.</p>
+</div>
+<div class="g-stats reveal">
+<div class="stat" style="padding: 8px 32px 8px 0; display: flex; flex-direction: column; gap: 18px;">
+<p class="big" style="margin: 0; font-size: 80px; line-height: 0.95; font-weight: 800; letter-spacing: -0.04em; color: #ffffff;">8.758</p>
+<p class="t-bl" style="margin: 0; line-height: 1.5; color: #E6E4F1; max-width: 280px;">Hombres son diagnosticados con cáncer de próstata</p>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div class="stat" style="padding: 8px 32px; border-left: 1px solid rgba(255,255,255,0.16); display: flex; flex-direction: column; gap: 18px;">
+<p class="big" style="margin: 0; font-size: 80px; line-height: 0.95; font-weight: 800; letter-spacing: -0.04em; color: #ffffff;">2.605</p>
+<p class="t-bl" style="margin: 0; line-height: 1.5; color: #E6E4F1; max-width: 280px;">Hombres mueren por esta patología</p>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div class="stat" style="padding: 8px 0 8px 32px; border-left: 1px solid rgba(255,255,255,0.16); display: flex; flex-direction: column; gap: 18px;">
+<p class="big" style="margin: 0; font-size: 80px; line-height: 0.95; font-weight: 800; letter-spacing: -0.04em; color: #ffffff;">1<span style="font-size: 0.42em; letter-spacing: 0px; color: rgb(29, 152, 208); margin: 0px 10px">de cada</span>8</p>
+<div aria-hidden="true" style="display: flex; gap: 6px; color: #6F6499;">
+<svg class="i" viewBox="0 0 24 24" style="width: 30px; height: 30px; color: #D68B33;"><circle cx="12" cy="6.5" r="3.5"></circle><path d="M5 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3"></path></svg>
+<svg class="i" viewBox="0 0 24 24" style="width: 30px; height: 30px;"><circle cx="12" cy="6.5" r="3.5"></circle><path d="M5 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3"></path></svg>
+<svg class="i" viewBox="0 0 24 24" style="width: 30px; height: 30px;"><circle cx="12" cy="6.5" r="3.5"></circle><path d="M5 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3"></path></svg>
+<svg class="i" viewBox="0 0 24 24" style="width: 30px; height: 30px;"><circle cx="12" cy="6.5" r="3.5"></circle><path d="M5 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3"></path></svg>
+<svg class="i" viewBox="0 0 24 24" style="width: 30px; height: 30px;"><circle cx="12" cy="6.5" r="3.5"></circle><path d="M5 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3"></path></svg>
+<svg class="i" viewBox="0 0 24 24" style="width: 30px; height: 30px;"><circle cx="12" cy="6.5" r="3.5"></circle><path d="M5 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3"></path></svg>
+</div>
+<p class="t-bl" style="margin: 0; line-height: 1.5; color: #E6E4F1; max-width: 300px;">hombres desarrollará cáncer de próstata en el transcurso de su vida (estimación)</p>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+</div>
+<div class="t-bs" style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.16); color: #C8C4DE;">
+<p style="margin: 0;"><strong style="color: rgb(255, 255, 255); font-weight: 600">Fuente:</strong>&nbsp;Globocan</p>
+<p style="margin: 0;"><strong style="color: rgb(255, 255, 255); font-weight: 600">Año de referencia:</strong> 2024</p>
+
+</div>
+</div>
+</section>
+
+<!-- 03 QUÉ ES -->
+<section id="que-es" aria-labelledby="que-es-title" class="sec" style="padding-top: 120px; padding-bottom: 120px;">
+<div class="wrap g-what">
+<figure class="reveal" style="margin: 0; background: #F3F2F8; border-radius: 24px; padding: 16px 16px 20px; display: flex; flex-direction: column; gap: 16px;">
+<img src="/assets/img/fdbd4d174493ad4d219e7410e9cebbd3.webp" alt="Modelo anatómico de la pelvis masculina en corte lateral; un puntero señala la próstata, destacada en morado bajo la vejiga y por delante del recto." loading="lazy" style="width: 100%; flex: 1 1 0; min-height: 320px; height: 0; object-fit: cover; object-position: 50% 48%; border-radius: 16px; display: block; background: #E6E4F1;">
+<figcaption class="t-bs" style="display: flex; flex-direction: column; gap: 8px; line-height: 1.5; color: #6E6A85;">
+<span>Modelo anatómico, vista lateral. La próstata (en morado) se ubica bajo la vejiga y por delante del recto.</span>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</figcaption>
+</figure>
+<div class="reveal" style="display: flex; flex-direction: column; justify-content: center; gap: 28px; min-width: 0;">
+<span class="eyebrow" style="color: #D68B33;">Conocer para cuidarse</span>
+<h2 class="t-h2" id="que-es-title" style="margin: 0; line-height: 1.05; font-weight: 700; color: #221B4A; letter-spacing: -0.025em;">¿Qué es el cáncer de próstata?</h2>
+<p class="t-h4" style="margin: 0; line-height: 1.15; font-weight: 800; color: var(--ink-body, #6e6a85); letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">El cáncer de próstata se origina cuando las células de la próstata comienzan a crecer fuera de control.</p>
+<p class="t-bl" style="margin: 0; line-height: 1.7; color: #4F4A68; max-width: 620px;">La próstata es una glándula que sólo tienen los hombres y que produce el líquido seminal que nutre y transporta el esperma.</p>
+
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+</div>
+</section>
+
+<!-- 04 DETECCIÓN TEMPRANA -->
+<section id="deteccion" aria-labelledby="deteccion-title" class="sec" style="background: #F3F4F6; padding-top: 120px; padding-bottom: 120px;">
+<div class="wrap g-early">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 14px; min-width: 0;">
+<img src="/assets/img/48f44cc8a1e11c8805cc15049a02dd1b.webp" alt="En una consulta médica, una profesional de la salud apoya su mano sobre las manos de un paciente adulto mayor." loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 24px; object-fit: cover; object-position: 45% 62%; background: #E6E4F1; display: block;">
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div class="reveal" style="display: flex; flex-direction: column; gap: 32px; min-width: 0; padding-top: 16px;">
+<span class="eyebrow" style="color: #D68B33;">Detección temprana</span>
+<h2 class="t-h2" id="deteccion-title" style="margin: 0; line-height: 1.05; font-weight: 700; color: #221B4A; letter-spacing: -0.025em;">¿Por qué es importante la detección temprana?</h2>
+<blockquote style="margin: 0; padding: 0 0 0 28px; border-left: 4px solid #D68B33;">
+<p class="t-h4" style="margin: 0; line-height: 1.15; font-weight: 800; color: #00538D; letter-spacing: 0px; font-size: 24px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Detectar de manera temprana la enfermedad entrega mejores opciones de tratamiento y de sobrevida.</p>
+</blockquote>
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<p class="t-bl" style="margin: 0; line-height: 1.7; color: #4F4A68;">Por ello, los especialistas recomiendan controlarse a partir de los 40 años, debido a que es una enfermedad que en sus etapas iniciales no presenta síntomas.</p>
+<p class="t-bl" style="margin: 0; line-height: 1.7; color: #4F4A68;">Al no presentar síntomas, sólo puede detectar precozmente a través de los controles del nivel plasmático de antígeno prostático específico y por la palpación de la próstata buscando alguna zona de aumento de consistencia, o asimetría que pudieran indicar la presencia de un tumor.</p>
+</div>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+</div>
+<div class="wrap reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; max-width: 1040px; margin-top: 64px;">
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border-radius: 16px; padding: 20px;">
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px; color: #00538D;"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+<p class="t-b" style="margin: 0; line-height: 1.5; color: #221B4A; font-weight: 500;">En sus etapas iniciales, la enfermedad puede no presentar síntomas.</p>
+</div>
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #ffffff; border-radius: 16px; padding: 20px;">
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px; color: #00538D;"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></svg>
+<p class="t-b" style="margin: 0; line-height: 1.5; color: #221B4A; font-weight: 500;">Consultar a tiempo permite conversar con tu médico sobre tu riesgo individual.</p>
+</div>
+</div>
+</section>
+
+<!-- 05 EXÁMENES -->
+<section id="examenes" aria-labelledby="examenes-title" class="sec" style="padding-top: 120px; padding-bottom: 120px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px;">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 18px; max-width: 860px;">
+<span class="eyebrow" style="color: #D68B33;">Exámenes de detección</span>
+<h2 class="t-h2" id="examenes-title" style="margin: 0; line-height: 1.08; font-weight: 700; color: #221B4A; letter-spacing: -0.025em;">¿Qué exámenes debo realizarme para detectar precozmente el cáncer de próstata?</h2>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div class="g-exams">
+<article class="reveal" aria-labelledby="psa-title" style="background: #EAF4FA; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column;">
+<div style="padding: 40px; display: flex; flex-direction: column; gap: 20px;">
+<div style="display: flex; align-items: center; gap: 14px;">
+<span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 999px; background: #00538D; color: #ffffff; display: flex; align-items: center; justify-content: center;"><svg class="i" viewBox="0 0 24 24" style="width: 24px; height: 24px;"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"></path></svg></span>
+<span class="t-bs eyebrow" style="color: #00538D;">Examen A · Examen de sangre</span>
+</div>
+<h3 class="t-h3" id="psa-title" style="margin: 0; line-height: 1.15; font-weight: 700; color: #221B4A;">Prueba de antígeno prostático específico (PSA)</h3>
+<p class="t-bl" style="margin: 0; line-height: 1.65; color: #221B4A;">Es un examen de sangre que no requieren ninguna preparación especial.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;">
+<li class="t-bs" style=" font-weight: 500; color: #00538D; background: #ffffff; border-radius: 999px; padding: 6px 14px;">Examen de sangre</li>
+<li class="t-bs" style=" font-weight: 500; color: #00538D; background: #ffffff; border-radius: 999px; padding: 6px 14px;">Sin preparación especial</li>
+<li class="t-bs" style=" font-weight: 500; color: #00538D; background: #ffffff; border-radius: 999px; padding: 6px 14px;">Resultados interpretados por tu médico</li>
+</ul>
+<div>
+<button type="button" class="acc" aria-expanded="{{aOpen}}" aria-controls="psa-detalle" onClick="{{toggleA}}">{{aLabel}}<svg class="i chev" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px;"><path d="m6 9 6 6 6-6"></path></svg></button>
+</div>
+<sc-if value="{{aOpen}}" hint-placeholder-val="{{ false }}">
+<div id="psa-detalle" style="display: flex; flex-direction: column; gap: 14px; padding-top: 8px; border-top: 1px solid #C3DCEC;">
+<p class="t-b" style="margin: 0; line-height: 1.7; color: #4F4A68;">Esta prueba mide el nivel del PSA en la sangre, sustancia que produce la próstata.</p>
+<p class="t-b" style="margin: 0; line-height: 1.7; color: #4F4A68;">Los niveles del PSA en la sangre pueden ser más elevados en los hombres que tienen cáncer de próstata.</p>
+<p class="t-b" style="margin: 0; line-height: 1.7; color: #4F4A68;">Debido a que muchos factores pueden afectar los niveles del antígeno, su médico es la persona más indicada para interpretar los resultados de la prueba del antígeno.</p>
+</div>
+</sc-if>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+</article>
+<article class="reveal" aria-labelledby="tacto-title" style="background: #FBF1E6; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column;">
+<div style="padding: 40px; display: flex; flex-direction: column; gap: 20px;">
+<div style="display: flex; align-items: center; gap: 14px;">
+<span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 999px; background: #D68B33; color: #221B4A; display: flex; align-items: center; justify-content: center;"><svg class="i" viewBox="0 0 24 24" style="width: 24px; height: 24px;"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></svg></span>
+<span class="t-bs eyebrow" style="color: #8A4F12;">Examen B · Exploración en consulta</span>
+</div>
+<h3 class="t-h3" id="tacto-title" style="margin: 0; line-height: 1.15; font-weight: 700; color: #221B4A;">Tacto rectal</h3>
+<p class="t-bl" style="margin: 0; line-height: 1.65; color: #221B4A;">Es una exploración simple y sencilla para la que no se necesita ningún tipo de tecnología específica.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px;">
+<li class="t-bs" style=" font-weight: 500; color: #7B4420; background: #ffffff; border-radius: 999px; padding: 6px 14px;">En la misma consulta</li>
+<li class="t-bs" style=" font-weight: 500; color: #7B4420; background: #ffffff; border-radius: 999px; padding: 6px 14px;">Corta duración</li>
+<li class="t-bs" style=" font-weight: 500; color: #7B4420; background: #ffffff; border-radius: 999px; padding: 6px 14px;">Puede ser incómodo, no es doloroso</li>
+</ul>
+<div>
+<button type="button" class="acc" aria-expanded="{{bOpen}}" aria-controls="tacto-detalle" onClick="{{toggleB}}">{{bLabel}}<svg class="i chev" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px;"><path d="m6 9 6 6 6-6"></path></svg></button>
+</div>
+<sc-if value="{{bOpen}}" hint-placeholder-val="{{ false }}">
+<div id="tacto-detalle" style="display: flex; flex-direction: column; gap: 14px; padding-top: 8px; border-top: 1px solid #EBCFAE;">
+<p class="t-b" style="margin: 0; line-height: 1.7; color: #4F4A68;">Se lleva a cabo en la misma consulta del médico.</p>
+<p class="t-b" style="margin: 0; line-height: 1.7; color: #4F4A68;">Consiste en la introducción de un dedo del explorador, protegido por un guante y lubricado, a través del ano.</p>
+<p class="t-b" style="margin: 0; line-height: 1.7; color: #4F4A68;">Permite palpar la superficie de la próstata situada en la parte anterior del recto.</p>
+<p class="t-b" style="margin: 0; line-height: 1.7; color: #4F4A68;">Se trata de una maniobra que puede resultar algo desagradable o incómoda, pero no es en absoluto dolorosa.</p>
+<p class="t-b" style="margin: 0; line-height: 1.7; color: #4F4A68;">Es una prueba de corta duración, que permite obtener una valiosa información clínica al médico</p>
+</div>
+</sc-if>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- 06 CHEQUEO -->
+<section id="chequeo" aria-labelledby="chequeo-title" class="sec" style="background: #F3F2F8; padding-top: 120px; padding-bottom: 120px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px;">
+<div class="g-check reveal">
+<div style="display: flex; flex-direction: column; gap: 18px;">
+<span class="eyebrow" style="color: #D68B33;">Chequeo médico</span>
+<h2 class="t-h2" id="chequeo-title" style="margin: 0; line-height: 1.08; font-weight: 700; color: #221B4A; letter-spacing: -0.025em;">¿Cuándo debo realizarme el chequeo médico?</h2>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px; padding-top: 8px;">
+<p class="t-bl" style="margin: 0; line-height: 1.7; color: #221B4A;">El llamado es realizar la consulta médica para una evaluación de riesgo basal a los 40 años.</p>
+<p class="t-bl" style="margin: 0; line-height: 1.7; color: #4F4A68;">Si el antígeno está bajo aún y todo el examen está normal, hacer una segunda evaluación a los 45 años, si sigue normal, volver a repetirla a los 50 y desde esa edad seguir con chequeos o controles anuales.</p>
+<p class="t-bl" style="margin: 0; line-height: 1.7; color: #4F4A68;">Pero si la persona tiene antecedentes familiares, la recomendación es realizar controles anuales desde los 45 años.</p>
+</div>
+</div>
+
+<div class="reveal" style="background: #ffffff; border-radius: 24px; padding: 48px; display: flex; flex-direction: column; gap: 36px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center;">
+<h3 class="t-h4" style="margin: 0; font-weight: 700; color: #221B4A;">Línea de tiempo de controles</h3>
+<p class="t-bs" style="margin: 0; color: #6E6A85;">Selecciona una etapa para ver el detalle.</p>
+</div>
+
+<div class="tl-desktop" style="position: relative; height: 300px;">
+<p class="t-bs" style="position: absolute; left: 0; top: 0; margin: 0; font-weight: 600; color: #221B4A; text-transform: uppercase; letter-spacing: .06em;">Sin antecedentes familiares (con resultados normales)</p>
+<div aria-hidden="true" style="position: absolute; left: 4%; width: 56%; top: 76px; height: 3px; background: #C8C4DE;"></div>
+<button type="button" class="node" aria-pressed="{{p0}}" onClick="{{s0}}" style="position: absolute; left: 4%; top: 46px; transform: translateX(-50%); width: 64px; height: 64px; border-radius: 999px; font-size: 20px; font-weight: 700;" aria-label="40 años: evaluación de riesgo basal">40</button>
+<button type="button" class="node" aria-pressed="{{p1}}" onClick="{{s1}}" style="position: absolute; left: 32%; top: 46px; transform: translateX(-50%); width: 64px; height: 64px; border-radius: 999px; font-size: 20px; font-weight: 700;" aria-label="45 años: segunda evaluación">45</button>
+<button type="button" class="node" aria-pressed="{{p2}}" onClick="{{s2}}" style="position: absolute; left: 60%; top: 46px; transform: translateX(-50%); width: 64px; height: 64px; border-radius: 999px; font-size: 20px; font-weight: 700;" aria-label="50 años: nueva evaluación">50</button>
+<button type="button" class="t-btn bar" aria-pressed="{{p3}}" onClick="{{s3}}" style="position: absolute; left: calc(60% + 40px); right: 0; top: 54px; height: 48px; border-radius: 999px; background: #1D98D0; color: #221B4A; font-weight: 600; padding: 0 24px;">Controles anuales desde los 50</button>
+<p class="t-bs" style="position: absolute; left: 4%; top: 122px; margin: 0; transform: translateX(-50%); color: #6E6A85; white-space: nowrap;">Basal</p>
+<p class="t-bs" style="position: absolute; left: 32%; top: 122px; margin: 0; transform: translateX(-50%); color: #6E6A85; white-space: nowrap;">2.ª evaluación</p>
+<p class="t-bs" style="position: absolute; left: 60%; top: 122px; margin: 0; transform: translateX(-50%); color: #6E6A85; white-space: nowrap;">3.ª evaluación</p>
+<p class="t-bs" style="position: absolute; left: 0; top: 164px; margin: 0; font-weight: 600; color: #221B4A; text-transform: uppercase; letter-spacing: .06em;">Con antecedentes familiares</p>
+<button type="button" class="t-btn bar" aria-pressed="{{p4}}" onClick="{{s4}}" style="position: absolute; left: 32%; right: 0; top: 196px; height: 48px; border-radius: 999px; color: #221B4A; font-weight: 600; padding: 0 24px; background-color: var(--peach-400, #ffc391)">Controles anuales desde los 45</button>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 272px; border-top: 1px dashed #C8C4DE;"></div>
+<p class="t-bs" aria-hidden="true" style="position: absolute; left: 4%; top: 280px; margin: 0; transform: translateX(-50%); font-weight: 600; color: #221B4A;">40 años</p>
+<p class="t-bs" aria-hidden="true" style="position: absolute; left: 32%; top: 280px; margin: 0; transform: translateX(-50%); font-weight: 600; color: #221B4A;">45 años</p>
+<p class="t-bs" aria-hidden="true" style="position: absolute; left: 60%; top: 280px; margin: 0; transform: translateX(-50%); font-weight: 600; color: #221B4A;">50 años</p>
+<p class="t-bs" aria-hidden="true" style="position: absolute; right: 0; top: 280px; margin: 0; font-weight: 600; color: #221B4A;">En adelante</p>
+</div>
+
+<div class="tl-mobile" style="flex-direction: column; gap: 10px;">
+<sc-for list="{{steps}}" as="st" hint-placeholder-count="5">
+<button type="button" class="tl-li" aria-pressed="{{st.pressed}}" onClick="{{st.pick}}">
+<span style="flex: none; width: 56px; font-size: 18px; font-weight: 700; color: #221B4A;">{{st.short}}</span>
+<span class="t-b" style=" font-weight: 500; color: #221B4A;">{{st.title}}</span>
+</button>
+</sc-for>
+</div>
+
+<div aria-live="polite" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; align-items: start; background: #221B4A; color: #ffffff; border-radius: 20px; padding: 36px 40px;">
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<span class="t-bs eyebrow" style="color: #FFC391;">{{cur.track}}</span>
+<p style="margin: 0; font-size: 44px; line-height: 1; font-weight: 800; letter-spacing: -0.03em;">{{cur.age}}</p>
+<p class="t-bl" style="margin: 0; font-weight: 600; color: #E6E4F1;">{{cur.title}}</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px;">
+<p class="t-bl" style="margin: 0; line-height: 1.6; color: #ffffff;">«{{cur.text}}»</p>
+
+</div>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; border: 1px solid #F3C6D3; background: #FFF6F9; border-radius: 16px; padding: 18px 20px;">
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px; color: #A12E52; margin-top: 2px;"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<p class="t-b" style="margin: 0; line-height: 1.6; color: #221B4A;"><strong style="font-weight: 600;">Estas edades no son una recomendación universal.</strong> La línea de tiempo resume la información de la campaña y no reemplaza la evaluación individual de riesgo. Conversa con un profesional de la salud sobre cuándo y cómo controlarte.</p>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 07 AUDIOVISUAL -->
+<section id="videos" aria-labelledby="videos-title" class="sec" style="background: #221B4A; color: #ffffff; padding-top: 120px; padding-bottom: 120px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 720px;">
+<span class="eyebrow" style="color: #FFC391;">PODCAST</span>
+<h2 class="t-h2" id="videos-title" style="margin: 0; line-height: 1.08; font-weight: 700; color: #ffffff; letter-spacing: -0.025em;">No Te Prospongas</h2>
+<p class="t-bl" style="margin: 0; line-height: 1.65; color: #C8C4DE;">Un podcast del Observatorio del Cáncer que busca abrir conversaciones sobre la salud prostática, entregar información basada en evidencia, derribar mitos en torno al cáncer de próstata y promover la importancia de consultar oportunamente.</p>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<a class="t-btn" href="https://www.youtube.com/playlist?list=PLnKLEvv5-P_4-Pn7G5we4vVaS907bIYcx" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: #ffffff; text-decoration: none; border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 12px 20px;">Ver más en YouTube<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px;"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg></a>
+</div>
+<figure class="reveal" style="margin: 0; border-radius: 24px; overflow: hidden; background: #2C6BA6;">
+<img src="/assets/img/e971b1e6d5b4bb6848f15bd0bb62bab6.webp" alt="Banner del podcast No Te Prospongas: «¡Porque nunca hablar de próstata había sido tan entretenido!». Aparecen Rossy Rossy, Adriano Castillo y Javiera del Real." loading="lazy" style="width: 100%; height: auto; aspect-ratio: 4 / 1; object-fit: cover;">
+</figure>
+<div class="g-video reveal">
+<div style="display: flex; flex-direction: column; gap: 18px; min-width: 0;">
+<a class="feat" href="{{feat.url}}" target="_blank" rel="noopener" aria-label="Reproducir en YouTube: {{feat.title}}" style="position: relative; display: block; border-radius: 20px; overflow: hidden; aspect-ratio: 16 / 9; background: #221B4A;">
+<img src="{{feat.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+<span aria-hidden="true" style="position: absolute; inset: 0; background: rgba(34,27,74,0.18);"></span>
+<span class="play" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; margin: -44px 0 0 -44px; width: 88px; height: 88px; border-radius: 999px; background: #ffffff; color: #221B4A; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 30px rgba(0,0,0,0.3);"><svg viewBox="0 0 24 24" style="width: 34px; height: 34px; margin-left: 4px; fill: currentColor;"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg></span>
+<span class="t-bs" style="position: absolute; right: 16px; bottom: 16px; background: rgba(34,27,74,0.85); color: #ffffff; font-weight: 600; border-radius: 8px; padding: 4px 10px;">{{feat.dur}}</span>
+</a>
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<p class="t-bs" style="margin: 0; font-weight: 600; color: #FFC391; text-transform: uppercase; letter-spacing: .08em;">{{feat.ep}}</p>
+<h3 class="t-h4" style="margin: 0; line-height: 1.25; font-weight: 700; color: #ffffff;">{{feat.title}}</h3>
+<p class="t-b" style="margin: 0; color: #C8C4DE;">{{feat.people}}</p>
+</div>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; min-width: 0;">
+<p class="t-bs" style="margin: 0 0 4px; font-weight: 600; color: #ffffff;">Episodios · 3</p>
+<sc-for list="{{eps}}" as="e" hint-placeholder-count="3">
+<button type="button" class="ep" aria-pressed="{{e.pressed}}" onClick="{{e.pick}}">
+<span style="position: relative; flex: none; width: 120px; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #221B4A;"><img src="{{e.img}}" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;"></span>
+<span style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+<span class="t-bs" style=" line-height: 1.35; font-weight: 600; color: #ffffff;">{{e.short}}</span>
+<span class="t-bs" style=" color: #C8C4DE;">{{e.dur}} · {{e.guest}}</span>
+</span>
+</button>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 08 GALERÍA -->
+<section id="galeria" aria-labelledby="galeria-title" class="sec" style="padding-top: 120px; padding-bottom: 120px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px;">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<span class="eyebrow" style="color: #D68B33;">GALERÍA FOTOGRÁFICA</span>
+<h2 class="t-h2" id="galeria-title" style="margin: 0; line-height: 1.08; font-weight: 700; color: #221B4A; letter-spacing: -0.025em;">#Atrévete en acción</h2>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<p class="t-b" style="margin: 0; max-width: 380px; line-height: 1.6; color: #6E6A85; width: 457px">Registros de actividades de la campaña. Selecciona una fotografía para ampliarla; usa las flechas del teclado para recorrerlas.</p>
+</div>
+<div class="reveal" style="display: flex; flex-direction: column; gap: 24px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; border-top: 1px solid #E5E5E7; padding-top: 20px;">
+<h3 class="t-h3" style="margin: 0; line-height: 1.1; font-weight: 700; color: #221B4A; letter-spacing: -0.02em;">2024</h3>
+
+</div>
+<div style="display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<h4 class="t-h4" style="margin: 0; line-height: 1.2; font-weight: 700; color: #221B4A;">Antofagasta</h4>
+<div class="mosaic">
+<button type="button" class="mi" onClick="{{o0}}" aria-label="Ampliar fotografía 1 de 21" style="grid-column: span 6; grid-row: span 4;"><img src="/assets/img/bccea3b91bb4ccb0f35fe85a3d3000f1.webp" alt="Vista aérea del paseo peatonal de Antofagasta con el módulo de atención de Clínica MEDS y personas haciendo fila." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o1}}" aria-label="Ampliar fotografía 2 de 21" style="grid-column: span 6; grid-row: span 4;"><img src="/assets/img/f35a9dba0cffc0c2ebb4c88ffebd266f.webp" alt="Un médico de Clínica MEDS conversa con un vecino en el paseo peatonal de Antofagasta, frente a la Municipalidad." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o2}}" aria-label="Ampliar fotografía 3 de 21" style="grid-column: span 3; grid-row: span 3;"><img src="/assets/img/a95c9a503f8e9ebdd533ef83d692f4e8.webp" alt="Fila de personas frente al módulo de atención de la campaña en el centro de Antofagasta." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o3}}" aria-label="Ampliar fotografía 4 de 21" style="grid-column: span 3; grid-row: span 3;"><img src="/assets/img/b4289e9dddd0eacb5d49c2b3569f939b.webp" alt="Toma de muestra de sangre para el examen de antígeno prostático durante la jornada en Antofagasta." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o4}}" aria-label="Ampliar fotografía 5 de 21" style="grid-column: span 3; grid-row: span 3;"><img src="/assets/img/e8d818b800d2532f52c1f303af89ccc8.webp" alt="Hombre con polera rosada sonríe sosteniendo un cartel de #Atrévete en Antofagasta." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o5}}" aria-label="Ampliar fotografía 6 de 21" style="grid-column: span 3; grid-row: span 3;"><img src="/assets/img/6fba397491386145d88b17c8c17b3f0b.webp" alt="Personas reunidas en la vía pública durante una jornada de la campaña." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<h4 class="t-h4" style="margin: 0; line-height: 1.2; font-weight: 700; color: #221B4A;">Concepción</h4>
+<div class="mosaic">
+<button type="button" class="mi" onClick="{{o6}}" aria-label="Ampliar fotografía 7 de 21" style="grid-column: span 7; grid-row: span 4;"><img src="/assets/img/0ff1cbf43ca0413e2ad4e2e005df6a7d.webp" alt="Asistentes al conversatorio «Mitos y barreras en el cáncer de próstata» en Concepción posan con un cartel de #Atrévete." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o7}}" aria-label="Ampliar fotografía 8 de 21" style="grid-column: span 5; grid-row: span 2;"><img src="/assets/img/ff61ba8fab59fc3cfa962774b541af64.webp" alt="Presentación sobre iniciativas de salud masculina a nivel mundial en el conversatorio de Concepción." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o8}}" aria-label="Ampliar fotografía 9 de 21" style="grid-column: span 5; grid-row: span 2;"><img src="/assets/img/7dca648f0dd71cf198a615dbe80c521b.webp" alt="Bienvenida al conversatorio «Mitos y barreras en el cáncer de próstata» en Concepción." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<h4 class="t-h4" style="margin: 0; line-height: 1.2; font-weight: 700; color: #221B4A;">Municipalidad de La Florida</h4>
+<div class="mosaic">
+<button type="button" class="mi" onClick="{{o9}}" aria-label="Ampliar fotografía 10 de 21" style="grid-column: span 6; grid-row: span 4;"><img src="/assets/img/1e3b96b17659dec2d98d0cf01e57a393.webp" alt="Hombre con sombrero sonríe sosteniendo un cartel de #Atrévete durante la jornada en La Florida." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o10}}" aria-label="Ampliar fotografía 11 de 21" style="grid-column: span 6; grid-row: span 2;"><img src="/assets/img/3d16bf3cf587378c38d2f9bef0bacdc4.webp" alt="Hombres leen el folleto informativo de la campaña mientras esperan en la fila en La Florida." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o11}}" aria-label="Ampliar fotografía 12 de 21" style="grid-column: span 3; grid-row: span 2;"><img src="/assets/img/2b56259765784394b607196d480cde75.webp" alt="Una profesional de Clínica MEDS saluda a las personas que esperan en la fila durante la jornada en La Florida." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o12}}" aria-label="Ampliar fotografía 13 de 21" style="grid-column: span 3; grid-row: span 2;"><img src="/assets/img/07cf81c5a22158c34803c7c98ef1662e.webp" alt="Autoridades y equipo sostienen un cartel de la campaña #Atrévete al aire libre." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+</div>
+</div>
+</div>
+</div>
+<div class="reveal" style="display: flex; flex-direction: column; gap: 24px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; border-top: 1px solid #E5E5E7; padding-top: 20px;">
+<h3 class="t-h3" style="margin: 0; line-height: 1.1; font-weight: 700; color: #221B4A; letter-spacing: -0.02em;">2023</h3>
+</div>
+<div class="mosaic">
+<button type="button" class="mi" onClick="{{o13}}" aria-label="Ampliar fotografía 14 de 21" style="grid-column: span 4; grid-row: span 4;"><img src="/assets/img/e5b5ba5b8998afe6bd2ec1a326356604.webp" alt="Pieza gráfica de #Atrévete con los futbolistas Gabriel Suazo, Gary Medel, Diego Valdés y Víctor Dávila." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o14}}" aria-label="Ampliar fotografía 15 de 21" style="grid-column: span 4; grid-row: span 4;"><img src="/assets/img/7f1a2adaa2b6b6de0d42ab1c82daedc3.webp" alt="Personas se acercan a un módulo de la campaña #Atrévete en un día de lluvia." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o15}}" aria-label="Ampliar fotografía 16 de 21" style="grid-column: span 4; grid-row: span 4;"><img src="/assets/img/59af91e1f9c9e874f3fffe4ccdf791be.webp" alt="Hombre frente a un lienzo de la campaña que dice «Hazte el Antígeno Prostático»." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+</div>
+</div>
+<div class="reveal" style="display: flex; flex-direction: column; gap: 24px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; border-top: 1px solid #E5E5E7; padding-top: 20px;">
+<h3 class="t-h3" style="margin: 0; line-height: 1.1; font-weight: 700; color: #221B4A; letter-spacing: -0.02em;">2022</h3>
+
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+<div class="mosaic">
+<button type="button" class="mi" onClick="{{o16}}" aria-label="Ampliar fotografía 17 de 21" style="grid-column: span 6; grid-row: span 4;"><img src="/assets/img/c44d530f4ce273e1fc06d35abe1224e6.webp" alt="Futbolistas salen a la cancha con poleras de #Atrévete en un partido del Campeonato PlanVital." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o17}}" aria-label="Ampliar fotografía 18 de 21" style="grid-column: span 3; grid-row: span 2;"><img src="/assets/img/50c0620bc5dc729355783e858eb1115b.webp" alt="Futbolistas con poleras de #Atrévete se saludan antes de un partido." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o18}}" aria-label="Ampliar fotografía 19 de 21" style="grid-column: span 3; grid-row: span 2;"><img src="/assets/img/0958e25518f6859e1578372297be3b79.webp" alt="Árbitros saludan a jugadores que visten poleras de #Atrévete." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o19}}" aria-label="Ampliar fotografía 20 de 21" style="grid-column: span 3; grid-row: span 2;"><img src="/assets/img/7425b3d9bedabc0ccd59901beba7e46e.webp" alt="Jugadores muestran la polera con el lazo azul y el mensaje #Atrévete." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+<button type="button" class="mi" onClick="{{o20}}" aria-label="Ampliar fotografía 21 de 21" style="grid-column: span 3; grid-row: span 2;"><img src="/assets/img/f76b177b382d4302c5820fb2ed319998.webp" alt="Equipos y cuerpo arbitral formados en la cancha antes de un partido." loading="lazy"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
+</div>
+</div>
+<aside class="reveal" aria-labelledby="suscripcion-title" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px 48px; background: #FFF9F5; border: 1px solid #DE9F6A; border-radius: 32px; padding: 56px 72px;">
+<div style="display: flex; flex-direction: column; gap: 12px; flex: 1 1 420px; max-width: 640px;">
+<h3 id="suscripcion-title" class="t-h4" style="margin: 0; line-height: 1.2; font-weight: 700; color: #221B4A;">¿Quieres estar al tanto de nuestras actividades?</h3>
+<p class="t-bl" style="margin: 0; line-height: 1.65; color: #4F4A68;">Suscríbete y recibe información sobre nuestros próximos encuentros, iniciativas y contenidos para seguir de cerca la conversación sobre el cáncer en Chile.</p>
+</div>
+<div class="dsbtn" style="flex: none;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" size="lg" href="https://www.observatoriodelcancer.cl/registro">Suscríbete →</x-import>
+</div>
+</aside>
+<sc-if value="{{marks}}" hint-placeholder-val="{{ true }}"></sc-if>
+</div>
+</section>
+
+
+<!-- 09 CONTACTO -->
+
+
+</main>
+
+<!-- 10 FOOTER -->
+<footer class="ftr" style="width: 100%; background: #221B4A; color: #ffffff; font-family: var(--font-sans);">
+<div class="ftr-in" style="max-width: 1280px; margin: 0 auto; padding: 64px 24px 40px;">
+<div class="ftr-grid">
+<div style="display: flex; flex-direction: column; gap: 40px;">
+<img src="/assets/ds/logos/logo-horizontal-white.png" alt="Observatorio del Cáncer" style="height: 44px; width: auto; align-self: flex-start;">
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #ffffff; max-width: 320px;">Información sobre prevención, datos y acceso a tratamiento del cáncer en Chile.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center;">
+<a class="ftr-soc" href="https://www.instagram.com/observatoriodelcancer/" target="_blank" rel="noopener" aria-label="Instagram"><img src="/assets/img/0d0888887f6275b552396536715f5b34.png" alt="" aria-hidden="true" width="30" height="30"></a>
+<a class="ftr-soc" href="https://www.linkedin.com/company/observatorio-del-c%C3%A1ncer/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="/assets/img/23ccad202971da0d12fc53abf6bb7505.png" alt="" aria-hidden="true" width="30" height="30"></a>
+<a class="ftr-soc" href="https://www.facebook.com/observatoriodelcancer/" target="_blank" rel="noopener" aria-label="Facebook"><img src="/assets/img/98af9864c41b313f505dfce4513d9fce.png" alt="" aria-hidden="true" width="30" height="30"></a>
+<a class="ftr-soc" href="https://www.youtube.com/@observatoriodelcancer" target="_blank" rel="noopener" aria-label="YouTube"><img src="/assets/img/bfc25abfc1ad6047bd3c481b570cdab0.png" alt="" aria-hidden="true" width="30" height="30"></a>
+<a class="ftr-soc" href="https://open.spotify.com/show/2mK0H8lXlchiZ3tMxQDGEA" target="_blank" rel="noopener" aria-label="Spotify"><img src="/assets/img/95aa8f69adf27d158ef44622adfdb967.png" alt="" aria-hidden="true" width="30" height="30"></a>
+</div>
+</div>
+<nav aria-label="Institucional" class="ftr-col">
+<p class="ftr-tt">Institucional</p>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros">Quiénes somos</a>
+<a href="https://www.observatoriodelcancer.cl/gobernanza">Equipo y consejo asesor</a>
+<a href="https://www.observatoriodelcancer.cl/alianzas">Alianzas y colaboración</a>
+<a href="https://www.observatoriodelcancer.cl/memorias">Transparencia</a>
+</nav>
+<nav aria-label="Sobre cáncer" class="ftr-col">
+<p class="ftr-tt">Sobre cáncer</p>
+<a href="https://atlas.observatoriodelcancer.cl/" target="_blank" rel="noopener">Atlas del cáncer</a>
+</nav>
+<div class="ftr-col">
+<p class="ftr-tt">Contacto</p>
+<a href="https://wa.me/message/2U4ZQN5ROZ6SG1" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 14px;"><img src="/assets/img/20ca81e2a8dc417e85b9dc850bd2eb62.png" alt="" aria-hidden="true" width="30" height="30" style="display: block;">Teléfono</a>
+<a href="mailto:contacto@observatoriodelcancer.cl">contacto@observatoriodelcancer.cl</a>
+<a href="https://www.observatoriodelcancer.cl/registro">Formulario de consultas</a>
+<p style="margin: 0; font-size: 16px; color: #ffffff;">Santiago, Chile</p>
+</div>
+</div>
+<div style="height: 1px; background: rgba(255,255,255,0.3); margin-top: 40px; margin-bottom: 32px;"></div>
+<div class="ftr-bottom">
+<p style="margin: 0; font-size: 16px; color: #C8C4DE;">© 2026 Observatorio del Cáncer. Todos los derechos reservados.</p>
+<nav aria-label="Legal" class="ftr-legal">
+<a href="#aviso-legal">Aviso legal</a>
+<a href="#politica-de-privacidad">Política de privacidad</a>
+<a href="#politica-de-cookies">Política de cookies</a>
+</nav>
+</div>
+<p class="ftr-disc" style="margin: 32px 0 0; line-height: 1.65; color: #A39CC6; max-width: 760px;">El contenido de este portal tiene fines informativos y educativos, y no reemplaza la consulta con un profesional de la salud ni constituye asesoría legal.</p>
+</div>
+</footer>
+
+<sc-if value="{{lbOpen}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Galería ampliada" onKeyDown="{{lbKey}}" style="position: fixed; inset: 0; z-index: 100; background: rgba(34,27,74,0.96); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 32px;">
+<div style="position: absolute; top: 20px; right: 20px;">
+<button type="button" class="lb-btn" ref="{{closeRef}}" onClick="{{lbClose}}" aria-label="Cerrar galería"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px;"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+</div>
+<div style="display: flex; align-items: center; gap: 20px; width: 100%; max-width: 1200px; justify-content: center;">
+<button type="button" class="lb-btn" onClick="{{lbPrev}}" aria-label="Fotografía anterior"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px;"><path d="m15 18-6-6 6-6"></path></svg></button>
+<img src="{{lb.src}}" alt="{{lb.alt}}" style="max-width: min(1000px, 78vw); max-height: 76vh; width: auto; height: auto; border-radius: 12px; object-fit: contain;">
+<button type="button" class="lb-btn" onClick="{{lbNext}}" aria-label="Fotografía siguiente"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px;"><path d="m9 18 6-6-6-6"></path></svg></button>
+</div>
+<p class="t-bs" style="margin: 0; color: #E6E4F1; text-align: center; max-width: 760px;">{{lb.alt}} <span style="color: #A39CC6;">· {{lb.pos}}</span></p>
+</div>
+</sc-if>
+
+</div>
+<helmet><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap"></helmet></x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showMarks":{"editor":"boolean","default":true,"section":"Revisión"},"$preview":{"width":1440,"height":10800}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { aOpen: false, bOpen: false, step: 0, ep: 0, lb: -1, act: 0, apage: 0, alb: -1 };
+    this._albClose = null;
+    this._albOpener = null;
+    this._close = null;
+    this._opener = null;
+  }
+  componentDidUpdate(prevProps, prevState) {
+    if (this.state.lb >= 0 && prevState.lb < 0 && this._close) {
+      try { this._close.focus(); } catch (e) {}
+    }
+    if (this.state.lb < 0 && prevState.lb >= 0 && this._opener) {
+      try { this._opener.focus(); } catch (e) {}
+    }
+    if (this.state.alb >= 0 && prevState.alb < 0 && this._albClose) {
+      try { this._albClose.focus(); } catch (e) {}
+    }
+    if (this.state.alb < 0 && prevState.alb >= 0 && this._albOpener) {
+      try { this._albOpener.focus(); } catch (e) {}
+    }
+  }
+  renderVals() {
+    const self = this;
+    const photos = [
+      ['bccea3b91bb4ccb0f35fe85a3d3000f1', 'Vista aérea del paseo peatonal de Antofagasta con el módulo de atención de Clínica MEDS y personas haciendo fila.'],
+      ['f35a9dba0cffc0c2ebb4c88ffebd266f', 'Un médico de Clínica MEDS conversa con un vecino en el paseo peatonal de Antofagasta, frente a la Municipalidad.'],
+      ['a95c9a503f8e9ebdd533ef83d692f4e8', 'Fila de personas frente al módulo de atención de la campaña en el centro de Antofagasta.'],
+      ['b4289e9dddd0eacb5d49c2b3569f939b', 'Toma de muestra de sangre para el examen de antígeno prostático durante la jornada en Antofagasta.'],
+      ['e8d818b800d2532f52c1f303af89ccc8', 'Hombre con polera rosada sonríe sosteniendo un cartel de #Atrévete en Antofagasta.'],
+      ['6fba397491386145d88b17c8c17b3f0b', 'Personas reunidas en la vía pública durante una jornada de la campaña.'],
+      ['0ff1cbf43ca0413e2ad4e2e005df6a7d', 'Asistentes al conversatorio «Mitos y barreras en el cáncer de próstata» en Concepción posan con un cartel de #Atrévete.'],
+      ['ff61ba8fab59fc3cfa962774b541af64', 'Presentación sobre iniciativas de salud masculina a nivel mundial en el conversatorio de Concepción.'],
+      ['7dca648f0dd71cf198a615dbe80c521b', 'Bienvenida al conversatorio «Mitos y barreras en el cáncer de próstata» en Concepción.'],
+      ['1e3b96b17659dec2d98d0cf01e57a393', 'Hombre con sombrero sonríe sosteniendo un cartel de #Atrévete durante la jornada en La Florida.'],
+      ['3d16bf3cf587378c38d2f9bef0bacdc4', 'Hombres leen el folleto informativo de la campaña mientras esperan en la fila en La Florida.'],
+      ['2b56259765784394b607196d480cde75', 'Una profesional de Clínica MEDS saluda a las personas que esperan en la fila durante la jornada en La Florida.'],
+      ['07cf81c5a22158c34803c7c98ef1662e', 'Autoridades y equipo sostienen un cartel de la campaña #Atrévete al aire libre.'],
+      ['e5b5ba5b8998afe6bd2ec1a326356604', 'Pieza gráfica de #Atrévete con los futbolistas Gabriel Suazo, Gary Medel, Diego Valdés y Víctor Dávila.'],
+      ['7f1a2adaa2b6b6de0d42ab1c82daedc3', 'Personas se acercan a un módulo de la campaña #Atrévete en un día de lluvia.'],
+      ['59af91e1f9c9e874f3fffe4ccdf791be', 'Hombre frente a un lienzo de la campaña que dice «Hazte el Antígeno Prostático».'],
+      ['c44d530f4ce273e1fc06d35abe1224e6', 'Futbolistas salen a la cancha con poleras de #Atrévete en un partido del Campeonato PlanVital.'],
+      ['50c0620bc5dc729355783e858eb1115b', 'Futbolistas con poleras de #Atrévete se saludan antes de un partido.'],
+      ['0958e25518f6859e1578372297be3b79', 'Árbitros saludan a jugadores que visten poleras de #Atrévete.'],
+      ['7425b3d9bedabc0ccd59901beba7e46e', 'Jugadores muestran la polera con el lazo azul y el mensaje #Atrévete.'],
+      ['f76b177b382d4302c5820fb2ed319998', 'Equipos y cuerpo arbitral formados en la cancha antes de un partido.']
+    ];
+    const n = photos.length;
+    const open = (i) => () => {
+      try { self._opener = document.activeElement; } catch (e) {}
+      self.setState({ lb: i });
+    };
+    const go = (d) => () => self.setState({ lb: (self.state.lb + d + n) % n });
+    const steps = [
+      { short: '40', age: '40 años', track: 'Evaluación inicial', title: 'Evaluación de riesgo basal', text: 'El llamado es realizar la consulta médica para una evaluación de riesgo basal a los 40 años.' },
+      { short: '45', age: '45 años', track: 'Sin antecedentes familiares', title: 'Segunda evaluación', text: 'Si el antígeno está bajo aún y todo el examen está normal, hacer una segunda evaluación a los 45 años…' },
+      { short: '50', age: '50 años', track: 'Sin antecedentes familiares', title: 'Nueva evaluación', text: '…si sigue normal, volver a repetirla a los 50…' },
+      { short: '50+', age: 'Desde los 50', track: 'Sin antecedentes familiares', title: 'Chequeos o controles anuales', text: '…y desde esa edad seguir con chequeos o controles anuales.' },
+      { short: '45+', age: 'Desde los 45', track: 'Con antecedentes familiares', title: 'Controles anuales', text: 'Pero si la persona tiene antecedentes familiares, la recomendación es realizar controles anuales desde los 45 años.' }
+    ];
+    const step = this.state.step;
+    const eps = [
+      { id: 'j04aO3iD9BE', img: '/assets/img/4ed0d43b9b91629a03fd054cd960f5d6.webp', title: 'No Te Prospongas / Hablemos de Próstata: simple, claro y sin estrés', short: 'Hablemos de Próstata: simple, claro y sin estrés', dur: '52:49', guest: 'Dr. Juan Andrés Fullá', ep: 'Episodio más reciente' },
+      { id: 'JUYkWr8kUSo', img: '/assets/img/1fa6c3142ff766ecd6610595ae10688b.webp', title: 'No Te Prospongas / Compadre Moncho y su misión con la próstata', short: 'Compadre Moncho y su misión con la próstata', dur: '54:07', guest: 'Adriano Castillo', ep: 'Episodio' },
+      { id: '5aYrv2mmX-A', img: '/assets/img/8a412721049a5bfe409159d9f103e104.webp', title: 'No Te Prospongas / Tabú con humor: la próstata al desnudo', short: 'Tabú con humor: la próstata al desnudo', dur: '41:27', guest: 'Chico Muñoz', ep: 'Episodio' }
+    ];
+    const f = eps[this.state.ep];
+    const lbi = this.state.lb;
+    // ACTIVACIONES: datos (agregar fotos aquí; cada año + lugar crea su pestaña)
+    const ACT_CAMPAIGN = '#Atrévete';
+    const actPhotos = [
+      { year: '2024', place: 'Lugar por confirmar (27 jun.)', src: '/assets/img/5800f0e054a22cc86f53d8f31c7e121c.webp', alt: '' },
+      { year: '2024', place: 'Lugar por confirmar (27 jun.)', src: '/assets/img/81f520ca79d8c5343bf0079f26824d68.webp', alt: '' },
+      { year: '2024', place: 'Lugar por confirmar (11 jun.)', src: '/assets/img/e1f9ec6d69a85df20239c09c3d14e545.webp', alt: '' },
+      { year: '2024', place: 'Lugar por confirmar (11 jun.)', src: '/assets/img/6fba397491386145d88b17c8c17b3f0b.webp', alt: '' },
+      { year: '2024', place: 'Lugar por confirmar (11 jun.)', src: '/assets/img/a90c38257abe07f6d4cc5899eced801a.webp', alt: '' }
+    ];
+    const groups = [];
+    const byKey = {};
+    actPhotos.forEach((ph) => {
+      const key = ph.year + '|' + ph.place;
+      if (!byKey[key]) { byKey[key] = { year: ph.year, place: ph.place, label: ph.year + ' · ' + ph.place, photos: [] }; groups.push(byKey[key]); }
+      byKey[key].photos.push(ph);
+    });
+    groups.forEach((g, gi) => { g.order = gi; });
+    groups.sort((a, b) => (parseInt(b.year, 10) - parseInt(a.year, 10)) || (a.order - b.order));
+    groups.forEach((g, gi) => {
+      g.tabId = 'act-tab-' + gi;
+      g.photos = g.photos.map((ph, i) => ({
+        src: ph.src || '',
+        alt: ph.alt || ('Activación ' + ACT_CAMPAIGN + ' en ' + g.place + ', ' + g.year + ' (fotografía ' + (i + 1) + ')'),
+        ph: 'Foto ' + (i + 1) + ' · ' + g.place,
+        has: !!ph.src,
+        none: !ph.src
+      }));
+    });
+    const actIdx = Math.min(this.state.act, Math.max(groups.length - 1, 0));
+    const actCur = groups[actIdx] || { label: '', tabId: '', photos: [] };
+    const actTotal = actCur.photos.length;
+    const actPages = Math.max(1, Math.ceil(actTotal / 5));
+    const apage = this.state.apage % actPages;
+    const actVisRaw = actCur.photos.slice(apage * 5, apage * 5 + 5);
+    const nVis = actVisRaw.length;
+    const actVis = actVisRaw.map((ph, i) => {
+      const gidx = apage * 5 + i;
+      return { ...ph, cls: 'ci p' + (i + 1), open: () => { try { self._albOpener = document.activeElement; } catch (e) {} self.setState({ alb: gidx }); } };
+    });
+    const albI = this.state.alb;
+    const albPh = albI >= 0 ? actCur.photos[albI] : null;
+    const albGo = (d) => () => self.setState({ alb: (self.state.alb + d + actTotal) % actTotal });
+    const vals = {
+      acts: groups.map((g, gi) => ({ label: g.label, tabId: g.tabId, selected: gi === actIdx, pick: () => this.setState({ act: gi, apage: 0, alb: -1 }) })),
+      actCur: actCur,
+      actGridCls: 'cg cg-' + Math.min(nVis, 5),
+      actVis: actVis,
+      actMore: actTotal > 5,
+      actPrev: () => this.setState({ apage: (this.state.apage - 1 + actPages) % actPages }),
+      actNext: () => this.setState({ apage: (this.state.apage + 1) % actPages }),
+      albOpen: !!albPh,
+      alb: albPh ? { ...albPh, cap: actCur.label + ' · ' + (albI + 1) + ' de ' + actTotal } : { src: '', alt: '', ph: '', has: false, none: false, cap: '' },
+      albLabel: 'Vista ampliada: ' + actCur.label,
+      albClose: () => this.setState({ alb: -1 }),
+      albPrev: albGo(-1),
+      albNext: albGo(1),
+      albKey: (e) => {
+        if (e.key === 'Escape') { e.preventDefault(); self.setState({ alb: -1 }); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); albGo(1)(); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); albGo(-1)(); }
+      },
+      albCloseRef: (el) => { self._albClose = el; },
+      marks: this.props.showMarks ?? true,
+      aOpen: this.state.aOpen,
+      bOpen: this.state.bOpen,
+      aLabel: this.state.aOpen ? 'Ocultar detalle' : 'Ver cómo funciona',
+      bLabel: this.state.bOpen ? 'Ocultar detalle' : 'Ver cómo funciona',
+      toggleA: () => this.setState({ aOpen: !this.state.aOpen }),
+      toggleB: () => this.setState({ bOpen: !this.state.bOpen }),
+      steps: steps.map((s, i) => ({ ...s, pressed: step === i, pick: () => this.setState({ step: i }) })),
+      cur: steps[step],
+      eps: eps.map((e, i) => ({ ...e, pressed: this.state.ep === i, pick: () => this.setState({ ep: i }) })),
+      feat: { ...f, url: 'https://www.youtube.com/watch?v=' + f.id + '&list=PLnKLEvv5-P_4-Pn7G5we4vVaS907bIYcx', people: 'Con Rossy Rossy y Javiera del Real · Invitado: ' + f.guest },
+      lbOpen: lbi >= 0,
+      lb: lbi >= 0 ? { src: '/_blob/' + photos[lbi][0], alt: photos[lbi][1], pos: (lbi + 1) + ' de ' + n } : { src: '', alt: '', pos: '' },
+      lbClose: () => this.setState({ lb: -1 }),
+      lbPrev: go(-1),
+      lbNext: go(1),
+      lbKey: (e) => {
+        if (e.key === 'Escape') { e.preventDefault(); self.setState({ lb: -1 }); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); go(1)(); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1)(); }
+      },
+      closeRef: (el) => { self._close = el; }
+    };
+    for (let i = 0; i < 5; i++) {
+      vals['s' + i] = () => this.setState({ step: i });
+      vals['p' + i] = step === i;
+    }
+    for (let i = 0; i < n; i++) vals['o' + i] = open(i);
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

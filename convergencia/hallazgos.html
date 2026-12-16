@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CONVERGENCIA – Radiografía digital</title>
+<script src="/assets/runtime.js"></script>
+<link rel="stylesheet" href="/assets/ds/tokens.css">
+<link rel="stylesheet" href="/assets/ds/bundle.css">
+<script src="/assets/ds/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#221b4a}a:hover{color:#1e183f}
+.convergencia{--fs-h1:50px;--fs-h2:48px;--fs-h3:36px;--fs-h4:28px;--fs-body-lg:18px;--fs-body:16px;--fs-btn:16px;--fs-small:14px;font-family:"Manrope",var(--font-sans),sans-serif}
+@media (max-width:767px){.convergencia{--fs-h1:36px;--fs-h2:28px;--fs-h3:24px;--fs-h4:20px;--fs-body-lg:18px;--fs-body:16px;--fs-btn:16px;--fs-small:15px}}
+.convergencia .odc-btn a,.convergencia .odc-btn button{font-size:var(--fs-btn) !important;padding:14px 32px !important;gap:0 !important;line-height:1.2 !important}
+/* Responsive: tablet (≤1199px / ≤1023px) y móvil (≤767px) */
+@media (max-width:1199px){
+.convergencia .cv-w{width:auto !important;max-width:100% !important}
+.convergencia .cv-auto-h{height:auto !important}
+.convergencia .cv-static{position:static !important;left:auto !important;top:auto !important;width:auto !important;max-width:100% !important}
+.convergencia .cv-hero-media{flex:1 1 100% !important;width:100% !important;min-height:400px !important}
+.convergencia .cv-hero-logo{position:static !important;width:min(320px,70%) !important;max-width:320px !important}
+}
+@media (max-width:1023px){
+.convergencia .cv-mainnav{order:3;flex:1 1 100%;justify-content:center !important}
+.convergencia .cv-steps{min-width:0 !important}
+.convergencia .cv-steps > li > span:first-child{width:56px !important;height:56px !important;font-size:20px !important}
+.convergencia .cv-steps > li[aria-hidden]{top:28px !important}
+.convergencia .cv-steps > li > span:last-child{font-size:15px !important}
+}
+@media (max-width:767px){
+.convergencia header{position:relative !important}
+.convergencia .cv-header{padding-top:16px !important;padding-bottom:12px !important;gap:12px !important}
+.convergencia .cv-header > a > img{height:44px !important}
+.convergencia .cv-contact{padding:0 20px !important}
+.convergencia .cv-mainnav{flex-wrap:nowrap !important;overflow-x:auto;justify-content:flex-start !important;margin:0 -24px !important;padding:0 16px !important;width:calc(100% + 48px)}
+.convergencia .cv-mainnav a{white-space:nowrap;padding:10px 8px !important}
+.convergencia .cv-subnav{flex-wrap:nowrap !important;overflow-x:auto;justify-content:flex-start !important;width:100%;gap:0 24px !important}
+.convergencia .cv-subnav a{white-space:nowrap}
+.convergencia .cv-hero-media{min-height:280px !important}
+.convergencia .cv-steps{grid-template-columns:1fr !important;gap:20px !important}
+.convergencia .cv-steps > li{flex-direction:row !important;text-align:left !important}
+.convergencia .cv-steps > li > span:first-child{flex:none}
+.convergencia .cv-steps > li[aria-hidden]{top:28px !important;bottom:28px;left:27px !important;right:auto !important;width:2px !important;height:auto !important}
+.convergencia .cv-grid-1{grid-template-columns:1fr !important}
+}
+
+</style>
+</helmet>
+<div class="theme-mama convergencia" style="width: 100%; background: var(--surface-page); font-family: var(--font-sans); color: var(--ink-body);">
+
+<!-- ============ HEADER SITIO ODC ============ -->
+<header style="position: sticky; top: 0; z-index: 10; background: var(--surface-page);">
+<div class="cv-header" style="max-width: 1440px; margin: 0 auto; padding: var(--space-6) clamp(24px, 4.6vw, 66px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-8);">
+<a href="https://www.observatoriodelcancer.cl" style="display: flex; align-items: center; text-decoration: none;">
+<img src="/assets/ds/logos/logo-horizontal-navy.png" alt="Observatorio del Cáncer" style="height: 56px; width: auto;">
+</a>
+<nav class="cv-mainnav" aria-label="Menú principal" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-1) var(--space-4);">
+<a href="https://www.observatoriodelcancer.cl/base-sobrecancer" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Sobre cáncer</a>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Nosotros</a>
+<a href="https://www.observatoriodelcancer.cl/iniciativas" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Iniciativas</a>
+<a href="https://www.observatoriodelcancer.cl/centrodecomunicacionesencancer" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Centro de comunicaciones</a>
+<a href="https://www.observatoriodelcancer.cl/mediciones" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Mediciones</a>
+<a href="https://www.observatoriodelcancer.cl/blog" style="color: var(--ink-heading); text-decoration: none; font-size: var(--fs-body); font-weight: 400; padding: var(--space-2) var(--space-2);">Blog</a>
+</nav>
+<a class="cv-contact" href="https://www.observatoriodelcancer.cl/contacto1" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 var(--space-10); border: 1px solid #c4c4c4; border-radius: var(--radius-full); color: var(--ink-heading); text-decoration: none; font-size: var(--fs-btn); font-weight: 400;">Contacto</a>
+</div>
+</header>
+
+<!-- ============ SUBMENÚ CONVERGENCIA ============ -->
+<div style="background: var(--surface-inverse);">
+<div style="max-width: var(--container); margin: 0 auto; padding: 0 clamp(24px, 5.5vw, 80px); display: flex; flex-wrap: wrap; align-items: center; justify-content: center;">
+<nav class="cv-subnav" aria-label="Submenú CONVERGENCIA" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 var(--space-8); font-size: var(--fs-small); font-weight: 600;">
+<a href="/convergencia/" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0 calc(var(--space-4) - 3px); border-bottom: 3px solid transparent;">El proyecto</a>
+<a href="/convergencia/sesion-fundacional" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0 calc(var(--space-4) - 3px); border-bottom: 3px solid transparent;">Sesión fundacional</a>
+<a href="/convergencia/evidencia" aria-current="page" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0 calc(var(--space-4) - 3px); border-bottom: 3px solid var(--accent);">Evidencia</a>
+<a href="/convergencia/mesas-de-trabajo" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0 calc(var(--space-4) - 3px); border-bottom: 3px solid transparent;">Mesas de trabajo</a>
+<a href="#agenda" hidden="" style="display: none; color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0 calc(var(--space-4) - 3px); border-bottom: 3px solid transparent;">Agenda 2027</a>
+<a href="/convergencia/#blog" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0 calc(var(--space-4) - 3px); border-bottom: 3px solid transparent;">Blog</a>
+<a href="/convergencia/#alianzas" style="color: var(--ink-invert); text-decoration: none; padding: var(--space-4) 0 calc(var(--space-4) - 3px); border-bottom: 3px solid transparent;">Alianzas</a>
+</nav>
+</div>
+</div>
+
+<!-- ============ ENCABEZADO DE PÁGINA ============ -->
+<section style="background: var(--accent-soft);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-16) clamp(24px, 5.5vw, 80px) var(--space-20); display: flex; flex-direction: column; gap: var(--space-6);">
+<nav aria-label="Ruta" style="display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: var(--fs-small); color: var(--ink-body);"><a href="/convergencia/" style="color: var(--ink-heading); font-weight: 600; text-decoration: underline; text-underline-offset: 3px;">CONVERGENCIA</a><span aria-hidden="true">›</span><span>Evidencia › Radiografía digital</span></nav>
+<div style="display: flex; flex-direction: column; gap: var(--space-5); max-width: 920px;">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="250px,20px">Mujer y Cáncer en Chile</x-import>
+<h1 style="margin: 0; font-size: var(--fs-h1); font-weight: 800; line-height: 1.1; letter-spacing: var(--tracking-tight); color: var(--ink-heading);">Escuchar para comprender las brechas</h1>
+
+</div>
+</div>
+</section>
+
+<section style="background: var(--surface-page);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-20) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; gap: var(--space-10);">
+<div style="display: flex; flex-wrap: wrap; gap: var(--space-10) var(--space-16); align-items: flex-start;">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-4); position: relative">
+<h2 style="margin: 0; font-size: 24px; font-weight: 800; line-height: 1.15; color: var(--ink-heading); letter-spacing: 0px; font-style: normal; font-family: &quot;Manrope&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Mujer y Cáncer en Chile: Radiografía digital de temas, conversaciones y actores</h2>
+<div class="cv-static" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--space-3); position: absolute; left: 0px; top: 132px; width: 379.2px; margin: 0px">
+<div style="background: var(--accent-soft); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-4);">
+<p style="margin: 0; font-size: var(--fs-h2); font-weight: 800; line-height: 1; color: var(--ink-heading);">2.305</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-normal); font-weight: 600; color: var(--ink-heading);">mensajes en redes sociales</p>
+</div>
+<div style="background: var(--accent-soft); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-4);">
+<p style="margin: 0; font-size: var(--fs-h2); font-weight: 800; line-height: 1; color: var(--ink-heading);">451</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-normal); font-weight: 600; color: var(--ink-heading);">publicaciones de prensa digital</p>
+</div>
+<div style="background: var(--accent-soft); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-4);">
+<p style="margin: 0; font-size: var(--fs-h2); font-weight: 800; line-height: 1; color: var(--ink-heading);">285</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-normal); font-weight: 600; color: var(--ink-heading);">consultas en Google</p>
+</div>
+<div style="background: var(--accent-soft); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-4);">
+<p style="margin: 0; font-size: var(--fs-h2); font-weight: 800; line-height: 1; color: var(--ink-heading);">90</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-normal); font-weight: 600; color: var(--ink-heading);">actores identificados</p>
+</div>
+</div>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-5);">
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">Desarrollada por el Observatorio del Cáncer en alianza con Monitor Social (www.monitorsocial.cl), empresa tecnológica especializada en inteligencia social que integra metodologías de las ciencias sociales computacionales y herramientas de inteligencia artificial, esta investigación pionera en Chile explora cómo se aborda el cáncer en las mujeres en el espacio público digital.</p>
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">El estudio Mujer y Cáncer en Chile: Radiografía digital de temas, conversaciones y actores integra la revisión de literatura especializada, el análisis del interés público, la conversación en redes sociales, la cobertura de la prensa digital y el mapeo de actores. Sus resultados permiten conocer los temas que concentran la atención pública, identificar necesidades de información y orientación, y reconocer dimensiones de la enfermedad que tienen menor presencia en la conversación social.</p>
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">La investigación revela una realidad que trasciende el diagnóstico y el tratamiento. Las experiencias compartidas, las búsquedas de información y las preocupaciones expresadas en el entorno digital permiten comprender cómo el cáncer impacta la vida familiar, laboral, económica, afectiva y social de las mujeres, así como las desigualdades que pueden condicionar su trayectoria frente a la enfermedad.</p>
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">Esta perspectiva aporta nuevos elementos para el diálogo multisectorial y la construcción de una agenda compartida que incorpore la diversidad de experiencias y necesidades de las mujeres. A continuación, presentamos los principales hallazgos de la investigación, organizados en doce dimensiones que permiten comprender el cáncer desde una perspectiva sanitaria, social, de género y equidad.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: var(--surface-canvas);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-20) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; gap: var(--space-10);">
+<div style="display: flex; flex-direction: column; gap: var(--space-4); max-width: 860px; ">
+<x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Eyebrow" hint-size="180px,20px">Doce dimensiones</x-import>
+<h2 style="margin: 0; font-size: var(--fs-h3); font-weight: 800; line-height: var(--leading-tight); color: var(--ink-heading);">Los principales hallazgos</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: var(--space-6);">
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">01</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Cuidado</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">El diagnóstico de cáncer altera profundamente la organización familiar, especialmente cuando la mujer es la principal responsable de los cuidados o del sustento económico del hogar. La investigación recoge testimonios de hijos que postergan sus estudios para cuidar a sus madres, mujeres que enfrentan tratamientos sin una red de apoyo y familias que reorganizan sus vidas para acompañar la enfermedad.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Junto con estas experiencias, emerge el valor de las redes comunitarias, las organizaciones de pacientes y las iniciativas solidarias. La conversación revela hasta qué punto las condiciones en que una mujer enfrenta el cáncer están relacionadas con la disponibilidad de apoyo familiar, económico y social, así como con la tradicional distribución de las responsabilidades de cuidado entre hombres y mujeres.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">02</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Trato y lenguaje</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Mientras expresiones asociadas a la “batalla”, la “lucha” y la figura de la “mujer guerrera” continúan teniendo una fuerte presencia en las campañas, los medios de comunicación y las redes sociales, en los espacios donde las pacientes comparten sus experiencias personales emerge un relato diferente, en el que tienen cabida el miedo, el agotamiento, la incertidumbre, la tristeza y la necesidad de sentirse comprendidas.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La investigación identifica una tensión entre la imagen pública de la mujer que enfrenta el cáncer con fortaleza permanente y la diversidad de emociones que acompañan la enfermedad. También aparecen experiencias relacionadas con la comunicación de los equipos médicos, la comprensión del diagnóstico y la posibilidad de conversar abiertamente sobre temas sensibles. Surge así una valoración creciente de un lenguaje más humano, respetuoso de la autonomía y de las distintas maneras de vivir el cáncer.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">03</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Discriminación laboral</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La estabilidad laboral aparece como una preocupación que acompaña al diagnóstico. Los testimonios recogidos dan cuenta del temor a comunicar la enfermedad en el lugar de trabajo, las dificultades para compatibilizar los tratamientos con las responsabilidades laborales, la interrupción de trayectorias profesionales y la incertidumbre frente a la reincorporación.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Aunque Chile cuenta con disposiciones legales que protegen a las personas frente a la discriminación laboral por cáncer, la conversación digital muestra un interés por conocer el alcance de estos derechos y los mecanismos disponibles para ejercerlos. El empleo adquiere una dimensión que excede la generación de ingresos, representando también autonomía, identidad profesional, seguridad económica y continuidad de los proyectos de vida.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">04</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Toxicidad financiera</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">El impacto económico de la enfermedad ocupa un lugar especialmente significativo en la evidencia analizada. A los gastos asociados a medicamentos, exámenes y tratamientos se suman los costos de traslado, alojamiento y cuidados, además de la disminución o pérdida de ingresos de las pacientes y de quienes las acompañan.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La investigación recoge relatos de endeudamiento, venta de bienes, emprendimientos iniciados durante el tratamiento y actividades solidarias destinadas a financiar prestaciones o desplazamientos hacia centros oncológicos.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Las consecuencias económicas del cáncer pueden prolongarse más allá de las terapias activas y comprometer la estabilidad de todo el hogar en el tiempo. Esta realidad adquiere especial relevancia entre las trabajadoras independientes, las mujeres que encabezan hogares monoparentales y quienes deben desplazarse fuera de su territorio para recibir atención especializada.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">05</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Institucionalidad: comprender y transitar por el sistema de salud</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La organización de la red oncológica tiene una presencia reducida como tema explícito en la conversación digital. Sin embargo, adquiere relevancia cuando las personas buscan comprender cómo acceder a un especialista, dónde realizarse un examen, cómo activar una garantía de salud o qué institución puede orientarlas durante el proceso de atención.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Las experiencias recogidas muestran la importancia que las pacientes atribuyen a la coordinación entre los distintos niveles asistenciales, la continuidad de los controles, la disponibilidad de información y el acompañamiento durante las derivaciones. Paralelamente, la conversación reconoce iniciativas territoriales, como los operativos móviles de mamografía y la incorporación de nuevas unidades de atención oncológica, que acercan las prestaciones a las comunidades.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La investigación revela que, para las personas, la institucionalidad adquiere sentido en la experiencia concreta de acceder, comprender y transitar por el sistema de salud.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">06</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Financiamiento público: del tratamiento a la continuidad de la atención</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La conversación digital muestra una valoración de los mecanismos de protección financiera existentes en Chile, particularmente las garantías GES, el Copago Cero, la Ley Ricarte Soto y los programas de acceso a medicamentos de alto costo.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">El interés por estos instrumentos convive con preguntas sobre sus alcances, los tratamientos que cubren y las condiciones para acceder a nuevas alternativas terapéuticas. Uno de los aspectos más relevantes que emerge de los testimonios es la preocupación por la continuidad de la atención una vez superadas las etapas más intensivas del tratamiento.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La disponibilidad de medicamentos, los controles posteriores, la rehabilitación y el seguimiento de largo plazo forman parte de una conversación en la que el financiamiento sanitario se relaciona directamente con la seguridad y la calidad de vida de las pacientes.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">07</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Diferencias previsionales</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">El sistema de aseguramiento en salud ocupa un lugar relevante en las conversación pública sobre cáncer. Las experiencias compartidas relacionan la pertenencia a Fonasa o Isapres con los tiempos de atención, la elección de prestadores, las posibilidades de acceder a determinadas terapias y los costos que deben asumir las familias.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">En la conversación se reconoce el valor de la protección financiera del sistema público, al mismo tiempo que aparecen muchas inquietudes sobre las demoras y la continuidad asistencial. En relación con el sistema privado, la posibilidad de acceder con mayor rapidez a determinadas prestaciones convive con preocupaciones por los copagos, deducibles y límites de cobertura.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Las búsquedas y testimonios analizados reflejan una aspiración compartida: acceder oportunamente a la atención que la enfermedad requiere, con independencia de la previsión, el lugar de residencia y la capacidad económica.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">08</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Riesgo juvenil</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La prevención del cáncer en mujeres jóvenes concentra una parte importante de la atención digital. Las campañas de vacunación contra el Virus del Papiloma Humano, la prevención del cáncer cervicouterino, la educación sexual y las nuevas herramientas de detección han contribuido a instalar estos temas en la conversación pública.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">En el ámbito del cáncer de mama, la investigación identifica inquietudes relacionadas con los antecedentes familiares, las mutaciones genéticas hereditarias, el acceso a pruebas diagnósticas y las decisiones preventivas que enfrentan las mujeres con alto riesgo.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">También emergen preguntas sobre las consecuencias de enfermar en etapas tempranas de la vida, cuando se están desarrollando proyectos educativos, laborales, afectivos y familiares. La visibilidad digital de estos temas refleja un creciente interés por la prevención y el conocimiento del riesgo.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">09</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Identidad femenina: habitar un cuerpo transformado por la enfermedad</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La mastectomía, la pérdida del cabello, las cicatrices y otros cambios físicos asociados a los tratamientos aparecen en la conversación digital como experiencias que pueden modificar la relación de las mujeres con su cuerpo, su autoestima, su sexualidad y su identidad.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La investigación observa una creciente visibilidad de las secuelas físicas del cáncer de mama. Mujeres que comparten sus cicatrices, emprendimientos de vestuario inclusivo, comunidades deportivas y testimonios sobre los cambios corporales amplían las formas de representar públicamente la enfermedad.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La reconstrucción mamaria también ocupa un lugar significativo, tanto por su dimensión física y emocional como por las inquietudes relacionadas con su acceso y financiamiento. Junto con ello, emerge una reflexión sobre las expectativas sociales de belleza, feminidad y recuperación, reconociendo que cada mujer construye su propia relación con el cuerpo después del cáncer.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">10</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Bienestar psicosocial: la vida emocional, afectiva y sexual</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La conversación digital abre espacios para abordar experiencias que habitualmente tienen menor presencia en el relato público del cáncer: la soledad, el miedo a la recurrencia, las transformaciones en la vida de pareja, los cambios en la sexualidad y las consecuencias emocionales de los tratamientos.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Los testimonios incluyen experiencias de distanciamiento y ruptura de vínculos afectivos, pero también historias de acompañamiento, amistad y construcción de nuevas redes de apoyo. Las comunidades de pacientes adquieren especial relevancia como espacios donde compartir experiencias, expresar emociones y encontrar comprensión entre personas que han atravesado situaciones similares.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Estos relatos amplían la mirada sobre la recuperación y la supervivencia, mostrando que las necesidades emocionales, afectivas y sociales pueden permanecer mucho después de haber finalizado los tratamientos activos.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">11</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Innovaciones médicas: la esperanza de la ciencia y las expectativas de acceso</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Los avances en medicina de precisión, inmunoterapia, terapias dirigidas, diagnóstico molecular e inteligencia artificial generan interés y esperanza en la conversación digital. La incorporación de nuevas alternativas terapéuticas, las investigaciones científicas y los desarrollos tecnológicos chilenos despiertan una valoración positiva entre las comunidades.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Al mismo tiempo, las personas buscan información sobre la disponibilidad de estas tecnologías, sus indicaciones clínicas, las posibilidades de financiamiento y las condiciones de acceso en los distintos territorios.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">Uno de los hallazgos más significativos es que el interés ciudadano por la innovación no se limita al descubrimiento científico. Las expectativas se concentran en las posibilidades concretas de que estos avances formen parte de la atención que reciben las pacientes.</p>
+</div>
+<div style="background: var(--surface-card); border: 1px solid var(--border-default); border-radius: var(--radius-card); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; align-items: center; gap: var(--space-3);"><span style="display: flex; flex: none; width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--surface-inverse); color: var(--ink-invert); align-items: center; justify-content: center; font-weight: 800; font-size: var(--fs-body);">12</span><h3 style="margin: 0; font-size: var(--fs-h4); font-weight: 800; line-height: var(--leading-snug); color: var(--ink-heading);">Orfandad</h3></div>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La orfandad es una de las dimensiones menos presentes en la conversación pública, pese a las profundas consecuencias que puede tener la enfermedad y el fallecimiento de una madre en la vida de sus hijos.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">La investigación recoge testimonios de jóvenes que interrumpen sus estudios para asumir responsabilidades de cuidado, que se incorporan anticipadamente al mundo laboral para sostener económicamente a sus familias o que deben enfrentar complejos trámites previsionales y patrimoniales después de la muerte de uno de sus progenitores.</p>
+<p style="margin: 0; font-size: var(--fs-body); line-height: var(--leading-relaxed); color: var(--ink-body);">También aparecen necesidades de orientación sobre cómo comunicar un diagnóstico oncológico a niños y adolescentes, acompañar sus temores y abordar el duelo. Estos relatos revelan la dimensión intergeneracional del cáncer y sus posibles consecuencias sobre la estabilidad económica, la continuidad educativa, la salud emocional y los proyectos de vida de quienes permanecen.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: var(--surface-page);">
+<div style="max-width: var(--container); margin: 0 auto; padding: var(--space-20) clamp(24px, 5.5vw, 80px); display: flex; flex-direction: column; gap: var(--space-10);">
+<div style="display: flex; flex-wrap: wrap; gap: var(--space-10) var(--space-16); align-items: flex-start;">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; flex-direction: column; gap: var(--space-4); max-width: 860px; ">
+<h2 style="margin: 0; font-size: var(--fs-h3); font-weight: 800; line-height: var(--leading-tight); color: var(--ink-heading);">Una mirada integral a la experiencia del cáncer</h2>
+</div>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-5);">
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">Leídos en conjunto, los doce hallazgos muestran que el impacto del cáncer en las mujeres está estrechamente relacionado con las condiciones en que viven, trabajan, cuidan, construyen sus vínculos y acceden a la atención sanitaria.</p>
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">La investigación revela, además, una diferencia significativa entre los temas que concentran la atención pública, especialmente aquellos vinculados a la prevención, y la menor visibilidad de dimensiones como la protección laboral, las consecuencias económicas, la institucionalidad y la orfandad.</p>
+<p style="margin: 0; font-size: var(--fs-body-lg); line-height: var(--leading-relaxed); color: var(--ink-body);">Escuchar y comprender estas experiencias amplía el conocimiento disponible sobre la enfermedad y aporta una perspectiva complementaria a la evidencia clínica, epidemiológica y asistencial. Para CONVERGENCIA, estos hallazgos constituyen una base para enriquecer el diálogo multisectorial e incorporar la dimensión social y humana del cáncer en la construcción de una agenda compartida.</p>
+<p style="margin: 0; font-size: var(--fs-small); line-height: var(--leading-normal); color: var(--ink-body);">Fuente: Monitor Social. Mujer y Cáncer en Chile. Radiografía digital de temas, conversaciones y actores. Autores: Pablo Beytía, Lucas Barravecchia y Tomás Barrientos.</p><div style="display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-2);"><span class="odc-btn" style="display: inline-flex;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="primary" href="https://d6f78aac-3e8f-47a7-9157-922737b9f4a3.filesusr.com/ugd/e527c0_9427b6ed47cc4fc8a8c07d56cbbc6187.pdf" hint-size="556px,46px">Descarga Radiografía Digital Mujer y Cáncer en Chile →</x-import></span><span class="odc-btn" style="display: inline-flex;"><x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Button" variant="outline" href="/convergencia/evidencia" hint-size="259px,46px">Volver a la evidencia</x-import></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ FOOTER SITIO ODC ============ -->
+<footer style="background: var(--surface-inverse); border-top: 32px solid var(--surface-page);">
+<div style="max-width: 1440px; margin: 0 auto; padding: var(--space-16) clamp(24px, 7.5vw, 108px) var(--space-12); display: flex; flex-direction: column; gap: var(--space-10);">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-10) var(--space-16);">
+<div style="flex: 1 1 280px; max-width: 360px; display: flex; flex-direction: column; gap: var(--space-6);">
+<a href="https://www.observatoriodelcancer.cl" style="display: inline-flex; align-self: flex-start;"><img src="/assets/ds/logos/logo-horizontal-white.png" alt="Observatorio del Cáncer" style="height: 50px; width: auto;"></a>
+<p style="margin: var(--space-4) 0 0; font-size: var(--fs-small); line-height: 1.5; color: #ffffff; max-width: 260px;">Información sobre prevención, datos y acceso a tratamiento del cáncer en Chile.</p>
+<div style="display: flex; gap: var(--space-3);">
+<a href="https://www.instagram.com/observatoriodelcancer/" target="_blank" rel="noopener" aria-label="Instagram" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/54ab8c121c81a46e466143fc5720f6ec.png" alt="" style="width: 28px; height: 28px;"></a>
+<a href="https://www.linkedin.com/company/observatorio-del-c%C3%A1ncer/" target="_blank" rel="noopener" aria-label="LinkedIn" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/b04a6f3e4bd6cbe7635599862b5cc3e4.png" alt="" style="width: 28px; height: 28px;"></a>
+<a href="https://www.facebook.com/observatoriodelcancer/" target="_blank" rel="noopener" aria-label="Facebook" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/decd0b0798827491ea1c7195dd2caf7d.png" alt="" style="width: 28px; height: 28px;"></a>
+<a href="https://www.youtube.com/@observatoriodelcancer" target="_blank" rel="noopener" aria-label="YouTube" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/d634e94d4f33f674a76735205a3e155a.png" alt="" style="width: 28px; height: 28px;"></a>
+<a href="https://open.spotify.com/show/2mK0H8lXlchiZ3tMxQDGEA" target="_blank" rel="noopener" aria-label="Spotify" style="display: flex; width: 28px; height: 28px; align-items: center; justify-content: center;"><img src="/assets/img/036c91da2d40efd6fe89efcc073f7777.png" alt="" style="width: 28px; height: 28px;"></a>
+</div>
+</div>
+<div style="flex: 2 1 560px; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-8);">
+<div style="display: flex; flex-direction: column;">
+<h2 style="margin: 0 0 var(--space-2); font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: #de9f6a;">Institucional</h2>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Quiénes somos</a>
+<a href="https://www.observatoriodelcancer.cl/gobernanza" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Equipo y consejo asesor</a>
+<a href="https://www.observatoriodelcancer.cl/alianzas" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Alianzas y colaboración</a>
+<a href="https://www.observatoriodelcancer.cl/memorias" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Transparencia</a>
+</div>
+<div style="display: flex; flex-direction: column;">
+<h2 style="margin: 0 0 var(--space-2); font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: #de9f6a;">Sobre cáncer</h2>
+<a href="https://atlas.observatoriodelcancer.cl/" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Atlas del cáncer</a>
+</div>
+<div style="display: flex; flex-direction: column;">
+<h2 style="margin: 0 0 var(--space-2); font-size: var(--fs-small); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: #de9f6a;">Contacto</h2>
+<a href="https://wa.me/message/2U4ZQN5ROZ6SG1" style="display: flex; align-items: center; gap: var(--space-2); color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;"><img src="/assets/img/f569b06c473847a89b9c8c7087b92c21.png" alt="" style="width: 22px; height: 22px;">Teléfono</a>
+<a href="mailto:contacto@observatoriodelcancer.cl" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">contacto@observatoriodelcancer.cl</a>
+<a href="https://observatoriodelcancer.cl/registro" style="color: #ffffff; text-decoration: none; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Formulario de consultas</a>
+<span style="color: #ffffff; font-size: var(--fs-small); line-height: 1.4; padding: var(--space-1) 0;">Santiago, Chile</span>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4);">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-3) var(--space-8);">
+<p style="margin: 0; font-size: var(--fs-small); color: #a39cc6;">© 2026 Observatorio del Cáncer. Todos los derechos reservados.</p>
+<nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-10);">
+<a href="#" style="color: #a39cc6; text-decoration: none; font-size: var(--fs-small);">Aviso legal</a>
+<a href="#" style="color: #a39cc6; text-decoration: none; font-size: var(--fs-small);">Política de privacidad</a>
+<a href="#" style="color: #a39cc6; text-decoration: none; font-size: var(--fs-small);">Política de cookies</a>
+</nav>
+</div>
+<p style="margin: 0; max-width: 620px; font-size: var(--fs-small); line-height: 1.6; color: #a39cc6;">El contenido de este portal tiene fines informativos y educativos, y no reemplaza la consulta con un profesional de la salud ni constituye asesoría legal.</p>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7400}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

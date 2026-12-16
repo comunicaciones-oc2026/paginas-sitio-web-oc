@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Páginas sitio web · Observatorio del Cáncer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+<style>
+  :root{--navy:#221b4a;--ink:#3b3660;--muted:#6e6a85;--line:#e4e1ef;--bg:#faf9fc;--accent:#d9824a}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+  header{padding:40px 24px 8px;max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+  header img{height:44px}
+  main{max-width:1080px;margin:0 auto;padding:24px}
+  h1{font-size:clamp(28px,4vw,40px);color:var(--navy);margin:16px 0 8px}
+  p.lead{margin:0 0 32px;color:var(--muted);font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  a.card{display:flex;flex-direction:column;gap:10px;padding:28px;border:1px solid var(--line);border-radius:20px;background:#fff;text-decoration:none;color:inherit;min-height:170px;transition:border-color .2s,transform .2s}
+  a.card:hover{border-color:var(--navy);transform:translateY(-2px)}
+  a.card:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  .card h2{margin:0;font-size:22px;color:var(--navy)}
+  .card p{margin:0;color:var(--muted);font-size:15px;line-height:1.5}
+  footer{max-width:1080px;margin:48px auto 32px;padding:0 24px;color:var(--muted);font-size:13px}
+  @media (prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><img src="/assets/ds/logos/logo-horizontal-navy.png" alt="Observatorio del Cáncer"></header>
+<main>
+  <h1>Páginas sitio web OC</h1>
+  <p class="lead">Rediseños de campañas y proyectos del Observatorio del Cáncer.</p>
+  <div class="grid">
+    <a class="card" href="/esperanza-rosa/"><span class="tag">Campaña</span><h2>Esperanza Rosa</h2><p>Cáncer de mama: encuentro, testimonios y comunidad.</p></a>
+    <a class="card" href="/usafiltro/"><span class="tag">Campaña</span><h2>#UsaFiltro</h2><p>Prevención del cáncer de piel y protección solar.</p></a>
+    <a class="card" href="/atrevete/"><span class="tag">Campaña</span><h2>#Atrévete</h2><p>Contra el cáncer de próstata.</p></a>
+    <a class="card" href="/convergencia/"><span class="tag">Proyecto</span><h2>Convergencia</h2><p>Landing etapa 1, evidencia, mesas de trabajo y blog.</p></a>
+  </div>
+</main>
+<footer>Observatorio del Cáncer</footer>
+</body>
+</html>
