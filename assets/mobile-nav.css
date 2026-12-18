@@ -1,0 +1,70 @@
+/* Menú hamburguesa para tablet y celular (≤ 1024 px) */
+.mnav-btn, .mnav-panel, .mnav-backdrop { display: none; }
+
+@media (max-width: 1024px) {
+  /* Ocultar los menús de escritorio: sus enlaces pasan al panel */
+  header nav[aria-label="Navegación principal"],
+  header nav.cv-mainnav,
+  header .cv-contact,
+  .mnav-hide,
+  div:has(> div > nav.cv-subnav) { display: none !important; }
+  header { position: sticky !important; top: 0 !important; z-index: 40 !important; }
+
+  .mnav-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    position: fixed; right: 16px; top: 16px; z-index: 1001;
+    width: 48px; height: 48px; padding: 0; margin: 0;
+    border: 1px solid #d6d3e3; border-radius: 999px; background: #fff; color: #221b4a;
+    cursor: pointer; box-shadow: 0 2px 8px rgba(34, 27, 74, .08);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .mnav-btn:focus-visible { outline: 3px solid #e0955b; outline-offset: 2px; }
+  .mnav-btn svg { width: 22px; height: 22px; display: block; }
+  .mnav-btn .mnav-x { display: none; }
+  .mnav-open .mnav-btn .mnav-bars { display: none; }
+  .mnav-open .mnav-btn .mnav-x { display: block; }
+
+  .mnav-backdrop {
+    display: block; position: fixed; inset: 0; z-index: 999;
+    background: rgba(20, 16, 46, .45); opacity: 0; pointer-events: none; transition: opacity .2s ease;
+  }
+  .mnav-panel {
+    display: flex; flex-direction: column; position: fixed; top: 0; right: 0; bottom: 0; z-index: 1000;
+    width: min(400px, 100vw); background: #fff; color: #221b4a;
+    box-shadow: -8px 0 32px rgba(20, 16, 46, .18);
+    transform: translateX(100%); visibility: hidden; transition: transform .25s ease, visibility 0s linear .25s;
+    overflow-y: auto; overscroll-behavior: contain;
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    padding: 88px 28px 40px; box-sizing: border-box;
+  }
+  .mnav-open .mnav-backdrop { opacity: 1; pointer-events: auto; }
+  .mnav-open .mnav-panel { transform: translateX(0); visibility: visible; transition: transform .25s ease; }
+  .mnav-open, .mnav-open body { overflow: hidden; }
+
+  .mnav-group + .mnav-group { margin-top: 28px; padding-top: 24px; border-top: 1px solid #ebe9f3; }
+  .mnav-title {
+    margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #b0662f;
+  }
+  .mnav-list { list-style: none; margin: 0; padding: 0; }
+  .mnav-list a {
+    display: flex; align-items: center; min-height: 48px; padding: 4px 0;
+    font-size: 18px; font-weight: 600; line-height: 1.3; color: #221b4a; text-decoration: none;
+  }
+  .mnav-list a:hover { color: #9e5e2e; }
+  .mnav-list a:focus-visible { outline: 3px solid #e0955b; outline-offset: 2px; border-radius: 6px; }
+  .mnav-list a[aria-current="page"] { color: #9e5e2e; }
+  .mnav-list a .mnav-ext { margin-left: 6px; font-size: 14px; opacity: .55; }
+}
+
+/* Botones con texto largo: que bajen de línea en vez de ensanchar la página */
+@media (max-width: 1024px) {
+  .odc-btn { max-width: 100%; }
+  .odc-btn > a, .odc-btn > button, .odc-btn a {
+    max-width: 100%; white-space: normal !important; height: auto !important;
+    text-align: center; box-sizing: border-box;
+  }
+}
+
+@media (max-width: 1024px) and (prefers-reduced-motion: reduce) {
+  .mnav-backdrop, .mnav-panel, .mnav-open .mnav-panel { transition: none; }
+}
