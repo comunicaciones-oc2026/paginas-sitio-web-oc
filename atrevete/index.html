@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="/assets/ds/bundle.css">
 <script src="/assets/ds/bundle.js"></script>
 <link rel="stylesheet" href="/assets/mobile-nav.css">
-<script src="/assets/mobile-nav.js" defer></script>
+<script src="/assets/mobile-nav.js" defer></script><script src="/assets/lightbox.js" defer></script>
 </head>
 <body>
 <x-dc>
@@ -813,7 +813,7 @@ class Component extends DCLogic {
       eps: eps.map((e, i) => ({ ...e, pressed: this.state.ep === i, pick: () => this.setState({ ep: i }) })),
       feat: { ...f, url: 'https://www.youtube.com/watch?v=' + f.id + '&list=PLnKLEvv5-P_4-Pn7G5we4vVaS907bIYcx', people: 'Con Rossy Rossy y Javiera del Real · Invitado: ' + f.guest },
       lbOpen: lbi >= 0,
-      lb: lbi >= 0 ? { src: '/_blob/' + photos[lbi][0], alt: photos[lbi][1], pos: (lbi + 1) + ' de ' + n } : { src: '', alt: '', pos: '' },
+      lb: lbi >= 0 ? { src: '/assets/img/' + photos[lbi][0] + '.webp', alt: photos[lbi][1], pos: (lbi + 1) + ' de ' + n } : { src: '', alt: '', pos: '' },
       lbClose: () => this.setState({ lb: -1 }),
       lbPrev: go(-1),
       lbNext: go(1),
