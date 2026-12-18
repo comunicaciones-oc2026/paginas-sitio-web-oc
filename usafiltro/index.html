@@ -102,13 +102,13 @@ html{scroll-behavior:smooth}
 <img src="/assets/ds/logos/logo-horizontal-navy.png" alt="Observatorio del Cáncer" style="height: 36px; width: auto;">
 </a>
 <nav aria-label="Navegación principal" class="nav-d" style="margin-left: auto; align-items: center; gap: 32px;">
-<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Sobre cáncer</a>
-<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Nosotros</a>
-<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Iniciativas</a>
-<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Centro de comunicaciones</a>
-<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Mediciones</a>
-<a href="#" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Blog</a>
-<a href="#" class="mainlink" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 24px; border: 1px solid var(--navy-200); border-radius: 999px; font-size: var(--fs-btn); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Contacto</a>
+<a href="https://www.observatoriodelcancer.cl/base-sobrecancer" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Sobre cáncer</a>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Nosotros</a>
+<a href="https://www.observatoriodelcancer.cl/iniciativas" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Iniciativas</a>
+<a href="https://www.observatoriodelcancer.cl/centrodecomunicacionesencancer" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Centro de comunicaciones</a>
+<a href="https://www.observatoriodelcancer.cl/mediciones" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Mediciones</a>
+<a href="https://www.observatoriodelcancer.cl/blog" class="mainlink" style="padding: 10px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Blog</a>
+<a href="https://www.observatoriodelcancer.cl/contacto1" class="mainlink" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 24px; border: 1px solid var(--navy-200); border-radius: 999px; font-size: var(--fs-btn); font-weight: 500; color: var(--ink-heading); text-decoration: none; white-space: nowrap;">Contacto</a>
 </nav>
 <button type="button" class="nav-m" onClick="{{ toggleMenu }}" aria-expanded="{{ menuOpenStr }}" aria-label="Abrir menú" style="margin-left: auto; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border-default); background: #ffffff; color: var(--ink-heading); align-items: center; justify-content: center; cursor: pointer;">
 <x-import component-from-global-scope="ObservatorioDelCNcerDesignSystem_6e7a7b.Icon" name="{{ menuIcon }}" size="{{ n22 }}"></x-import>
@@ -116,13 +116,13 @@ html{scroll-behavior:smooth}
 </div>
 <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
 <nav aria-label="Navegación principal móvil" style="border-top: 1px solid var(--border-default); background: #ffffff; padding: 8px 24px 20px; display: flex; flex-direction: column;">
-<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Sobre cáncer</a>
-<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Nosotros</a>
-<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 600; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Iniciativas</a>
-<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Centro de comunicaciones</a>
-<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Mediciones</a>
-<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Blog</a>
-<a href="#" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none;">Contacto</a>
+<a href="https://www.observatoriodelcancer.cl/base-sobrecancer" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Sobre cáncer</a>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Nosotros</a>
+<a href="https://www.observatoriodelcancer.cl/iniciativas" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 600; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Iniciativas</a>
+<a href="https://www.observatoriodelcancer.cl/centrodecomunicacionesencancer" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Centro de comunicaciones</a>
+<a href="https://www.observatoriodelcancer.cl/mediciones" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Mediciones</a>
+<a href="https://www.observatoriodelcancer.cl/blog" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); border-bottom: 1px solid var(--border-muted); text-decoration: none;">Blog</a>
+<a href="https://www.observatoriodelcancer.cl/contacto1" style="padding: 14px 0; font-size: var(--fs-b); font-weight: 500; color: var(--ink-heading); text-decoration: none;">Contacto</a>
 </nav>
 </sc-if>
 </header>
@@ -580,29 +580,29 @@ html{scroll-behavior:smooth}
 <img src="/assets/ds/logos/logo-horizontal-white.png" alt="Observatorio del Cáncer" loading="lazy" style="height: 44px; width: auto; align-self: flex-start;">
 <p style="margin: 0; font-size: var(--fs-b); line-height: 1.5; color: #ffffff; max-width: 320px;">Información sobre prevención, datos y acceso a tratamiento del cáncer en Chile.</p>
 <div style="display: flex; gap: 16px; flex-wrap: wrap; padding-left: 7px;">
-<a href="#" aria-label="Instagram" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/55806dee8bb75da4045171bcc8cf5f7a.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
-<a href="#" aria-label="LinkedIn" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/d9b0d554b8f6b0087b242fe7b01f96ed.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
-<a href="#" aria-label="Facebook" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/9673e6c0c27bc4f56f4071612deaee5f.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
-<a href="#" aria-label="YouTube" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/15d542369de24a8a1ceecadebac43f8c.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
-<a href="#" aria-label="Spotify" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/7fae7ad3faa7435caad835f8ebe6f463.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="https://www.instagram.com/observatoriodelcancer/" aria-label="Instagram" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/55806dee8bb75da4045171bcc8cf5f7a.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="https://www.linkedin.com/company/observatorio-del-c%C3%A1ncer/" aria-label="LinkedIn" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/d9b0d554b8f6b0087b242fe7b01f96ed.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="https://www.facebook.com/observatoriodelcancer/" aria-label="Facebook" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/9673e6c0c27bc4f56f4071612deaee5f.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="https://www.youtube.com/@observatoriodelcancer" aria-label="YouTube" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/15d542369de24a8a1ceecadebac43f8c.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
+<a href="https://open.spotify.com/show/2mK0H8lXlchiZ3tMxQDGEA" aria-label="Spotify" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; margin: -7px;"><img src="/assets/img/7fae7ad3faa7435caad835f8ebe6f463.png" alt="" aria-hidden="true" loading="lazy" style="width: 30px; height: 30px; display: block;"></a>
 </div>
 </div>
 <nav aria-label="Institucional" style="display: flex; flex-direction: column; gap: 14px;">
 <p style="margin: 0 0 8px; font-size: var(--fs-bl); font-weight: 700; color: var(--peach-500);">INSTITUCIONAL</p>
-<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Quiénes somos</a>
-<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Equipo y consejo asesor</a>
-<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Alianzas y colaboración</a>
-<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Transparencia</a>
+<a href="https://www.observatoriodelcancer.cl/base-nosotros" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Quiénes somos</a>
+<a href="https://www.observatoriodelcancer.cl/gobernanza" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Equipo y consejo asesor</a>
+<a href="https://www.observatoriodelcancer.cl/alianzas" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Alianzas y colaboración</a>
+<a href="https://www.observatoriodelcancer.cl/memorias" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Transparencia</a>
 </nav>
 <nav aria-label="Sobre cáncer" style="display: flex; flex-direction: column; gap: 14px;">
 <p style="margin: 0 0 8px; font-size: var(--fs-bl); font-weight: 700; color: var(--peach-500);">SOBRE CÁNCER</p>
-<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Atlas del cáncer</a>
+<a href="https://atlas.observatoriodelcancer.cl/" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Atlas del cáncer</a>
 </nav>
 <div style="display: flex; flex-direction: column; gap: 14px;">
 <p style="margin: 0 0 8px; font-size: var(--fs-bl); font-weight: 700; color: var(--peach-500);">CONTACTO</p>
-<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none; display: flex; align-items: center; gap: 14px;"><img src="/assets/img/e31566090b4803bc4d10db179fd3c2ce.png" alt="" aria-hidden="true" style="width: 30px; height: 30px; display: block;">Teléfono</a>
+<a href="https://wa.me/message/2U4ZQN5ROZ6SG1" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none; display: flex; align-items: center; gap: 14px;"><img src="/assets/img/e31566090b4803bc4d10db179fd3c2ce.png" alt="" aria-hidden="true" style="width: 30px; height: 30px; display: block;">Teléfono</a>
 <a href="mailto:contacto@observatoriodelcancer.cl" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">contacto@observatoriodelcancer.cl</a>
-<a href="#" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Formulario de consultas</a>
+<a href="https://www.observatoriodelcancer.cl/registro" style="font-size: var(--fs-b); color: #ffffff; text-decoration: none;">Formulario de consultas</a>
 <span style="font-size: var(--fs-b); color: #ffffff;">Santiago, Chile</span>
 </div>
 </div>
