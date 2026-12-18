@@ -208,11 +208,11 @@ a{color:inherit}a:hover{opacity:.8}
 <div class="reveal" style="display: flex; flex-direction: column; gap: 24px;">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; border-top: 1px solid #E5E5E7; padding-top: 20px;">
 <h3 class="t-h3">2024</h3>
-<span class="car-count">11 fotografías · usa las flechas para ver más</span>
+<span class="car-count" aria-live="polite">{{carRange}}</span>
 
 </div>
 <div class="car-wrap">
-<div class="carousel" id="er-gal-2024" ref="{{carRef}}" role="region" aria-label="Galería Esperanza Rosa 2024, desplázate para ver más" tabindex="0">
+<div class="carousel" id="er-gal-2024" ref="{{carRef}}" onScroll="{{carScroll}}" role="region" aria-label="Galería Esperanza Rosa 2024, desplázate para ver más" tabindex="0">
 <button type="button" class="mi" onClick="{{o1}}" aria-label="Ampliar fotografía 1 de 11"><img src="/assets/img/eac0f5e776efbadc725e7a15123a87e8.webp" alt="Escenario de Esperanza Rosa con la expositora en el podio, las letras ER, la flor gigante y el telón de auspiciadores." loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
 <button type="button" class="mi" onClick="{{o2}}" aria-label="Ampliar fotografía 2 de 11"><img src="/assets/img/355c4db17186032ae861186afef12837.webp" alt="Expositora con micrófono en el escenario de Esperanza Rosa, junto a las letras ER." loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
 <button type="button" class="mi" onClick="{{o3}}" aria-label="Ampliar fotografía 3 de 11"><img src="/assets/img/9d89627394a1664a347f98f82086d1fa.webp" alt="Dos asistentes con chaquetas rosadas siguen atentas una presentación de Esperanza Rosa." loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
@@ -225,8 +225,8 @@ a{color:inherit}a:hover{opacity:.8}
 <button type="button" class="mi" onClick="{{o10}}" aria-label="Ampliar fotografía 10 de 11"><img src="/assets/img/c2eee592d5afae21e74ca394ad74e2b7.webp" alt="Expositora con chaqueta rosada habla desde el podio." loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
 <button type="button" class="mi" onClick="{{o11}}" aria-label="Ampliar fotografía 11 de 11"><img src="/assets/img/31992b772523651d2f453744448f26c3.webp" alt="Expositora habla desde el podio junto a la flor gigante de Esperanza Rosa." loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;"><span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" style="width: 16px; height: 16px;"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></span></button>
 </div>
-<button type="button" class="car-arrow car-prev" aria-label="Fotografías anteriores" aria-controls="er-gal-2024" onClick="{{carPrev}}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px;"><path d="m15 18-6-6 6-6"></path></svg></button>
-<button type="button" class="car-arrow car-next" aria-label="Más fotografías" aria-controls="er-gal-2024" onClick="{{carNext}}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px;"><path d="m9 18 6-6-6-6"></path></svg></button>
+<button type="button" class="{{carPrevCls}}" aria-label="Fotografías anteriores" aria-controls="er-gal-2024" onClick="{{carPrev}}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px;"><path d="m15 18-6-6 6-6"></path></svg></button>
+<button type="button" class="{{carNextCls}}" aria-label="Más fotografías" aria-controls="er-gal-2024" onClick="{{carNext}}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px;"><path d="m9 18 6-6-6-6"></path></svg></button>
 </div>
 </div>
 </div>
@@ -367,7 +367,31 @@ class Component extends DCLogic {
     vals.eps = EPS.map(function (x, i) { return { n: i + 1, name: x[1], talk: x[2], dur: x[3], pressed: i === epI ? 'true' : 'false', pick: function () { self.setState({ ep: i }); } }; });
     var fx = EPS[epI];
     vals.feat = { n: epI + 1, name: fx[1], talk: fx[2], dur: fx[3], img: fx[4] || '/assets/img/eac0f5e776efbadc725e7a15123a87e8.webp', shade: !fx[4], playStyle: fx[4] ? 'left: auto; top: auto; right: 24px; bottom: 24px; margin: 0;' : '', url: 'https://www.youtube.com/watch?v=' + fx[0] + '&list=PLnKLEvv5-P_5pXjSFmwjCZtX2UJEPYpQN' };
-    vals.carRef = function (el) { self._car = el; };
+    var cs = this.state.car || { a: 1, b: 1, s: true, e: false };
+    var carCalc = function () {
+      var el = self._car; if (!el) return;
+      var r = el.getBoundingClientRect(), items = el.children, a = 0, b = 0;
+      for (var k = 0; k < items.length; k++) {
+        var q = items[k].getBoundingClientRect(), vis = Math.min(q.right, r.right) - Math.max(q.left, r.left);
+        if (vis > q.width * 0.5) { if (!a) a = k + 1; b = k + 1; }
+      }
+      if (!a) { a = 1; b = 1; }
+      var st = { a: a, b: b, s: el.scrollLeft <= 4, e: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4 };
+      var o = self.state.car;
+      if (!o || o.a !== st.a || o.b !== st.b || o.s !== st.s || o.e !== st.e) {
+        var ae = document.activeElement, w = el.parentNode;
+        var lost = ae && ((st.s && ae.classList.contains('car-prev')) || (st.e && ae.classList.contains('car-next')));
+        self.setState({ car: st }, function () { if (lost) { var other = w.querySelector(st.s ? '.car-next' : '.car-prev'); if (other) other.focus(); } });
+      }
+    };
+    vals.carRef = function (el) {
+      self._car = el;
+      if (el && !self._carInit) { self._carInit = true; setTimeout(carCalc, 50); setTimeout(carCalc, 800); window.addEventListener('resize', carCalc); }
+    };
+    vals.carScroll = function () { if (self._carT) return; self._carT = setTimeout(function () { self._carT = 0; carCalc(); }, 60); };
+    vals.carRange = (cs.a === cs.b ? cs.a : cs.a + '–' + cs.b) + ' de ' + n;
+    vals.carPrevCls = 'car-arrow car-prev' + (cs.s ? ' is-off' : '');
+    vals.carNextCls = 'car-arrow car-next' + (cs.e ? ' is-off' : '');
     var carGo = function (d) { return function () { var el = self._car; if (!el) return; var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; el.scrollBy({ left: d * Math.max(240, el.clientWidth * 0.8), behavior: reduce ? 'auto' : 'smooth' }); }; };
     vals.carPrev = carGo(-1);
     vals.carNext = carGo(1);

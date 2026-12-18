@@ -225,10 +225,12 @@ img.ph { display: block; padding: 0; background: none; object-fit: cover; }
 .carousel::-webkit-scrollbar { display: none; }
 .carousel .mi { flex: none; height: 440px; aspect-ratio: 3 / 2; scroll-snap-align: start; }
 .carousel .mi.mi-v { aspect-ratio: 9 / 16; }
+.carousel .mi:last-child { scroll-snap-align: end; }
 .car-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 56px; height: 56px; border-radius: 999px; border: 0; background: #ffffff; color: #221B4A; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 20px rgba(10, 8, 22, .25); transition: background-color .2s, color .2s; }
 .car-arrow:hover { background: #D33F87; color: #ffffff; }
-.car-prev { left: -28px; }
-.car-next { right: -28px; }
+.car-prev { left: 16px; }
+.car-next { right: 16px; }
+.car-arrow.is-off { display: none; }
 .car-count { font-size: 14px; font-weight: 600; color: #6E6A85; }
-@container er (max-width: 820px) { .carousel .mi { height: 320px; } .car-prev { left: 8px; } .car-next { right: 8px; } .car-arrow { width: 48px; height: 48px; } }
+@container er (max-width: 820px) { .carousel .mi { height: 320px; } .car-prev { left: 8px; } .car-next { right: 8px; } .car-arrow { width: 44px; height: 44px; } }
 @container er (max-width: 560px) { .carousel .mi { height: 260px; } }

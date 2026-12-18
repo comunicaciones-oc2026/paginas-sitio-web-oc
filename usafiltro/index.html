@@ -37,6 +37,7 @@ html{scroll-behavior:smooth}
 .g-gal{display:flex;flex-wrap:wrap;gap:16px}
 .gi{flex:1 1 340px;height:260px}
 .collage{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(2,clamp(200px,24vw,360px));gap:0;border-radius:24px;overflow:hidden}
+.cg-count{margin:0 0 12px;text-align:right;font-size:14px;font-weight:600;color:#6E6A85}
 .cg-big{grid-column:1;grid-row:1 / span 2}
 .collage.c4 .cg-sm:nth-child(2){grid-column:2 / span 2}
 .collage.c3{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
@@ -87,7 +88,7 @@ html{scroll-behavior:smooth}
 .collage.c2,.collage.c1{grid-template-rows:240px}
 .collage.c2 .cg-big,.collage.c1 .cg-big{grid-column:auto}
 .collage.c1{grid-template-columns:minmax(0,1fr)}
-.cg-nav{width:44px!important;height:44px!important;top:120px!important}
+.cg-nav{width:44px!important;height:44px!important}.cg-prev{left:8px!important}.cg-next{right:8px!important}
 .lname{display:none!important}
 .letter{min-height:88px!important;padding:12px 4px!important}
 }
@@ -516,6 +517,7 @@ html{scroll-behavior:smooth}
 <button type="button" role="tab" class="fbtn" aria-selected="{{ t.sel }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
 </sc-for>
 </div>
+<p class="cg-count" aria-live="polite">{{ g.range }}</p>
 <div style="position: relative;">
 <div class="{{ g.collageCls }}">
 <sc-for list="{{ g.tiles }}" as="p" hint-placeholder-count="5">
@@ -529,9 +531,11 @@ html{scroll-behavior:smooth}
 </button>
 </sc-for>
 </div>
-<sc-if value="{{ g.hasMore }}" hint-placeholder-val="{{ true }}">
-<button type="button" onClick="{{ g.prev }}" aria-label="{{ g.prevLabel }}" class="cg-nav" style="width: 56px; height: 56px; border-radius: 999px; border: 0; background: #ffffff; color: var(--navy-500); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 20px rgba(10,8,22,0.25); position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; left: 16px;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg></button>
-<button type="button" onClick="{{ g.next }}" aria-label="{{ g.nextLabel }}" class="cg-nav" style="width: 56px; height: 56px; border-radius: 999px; border: 0; background: #ffffff; color: var(--navy-500); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 20px rgba(10,8,22,0.25); position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; right: 16px;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></button>
+<sc-if value="{{ g.hasPrev }}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{ g.prev }}" aria-label="{{ g.prevLabel }}" class="cg-nav cg-prev" style="width: 56px; height: 56px; border-radius: 999px; border: 0; background: #ffffff; color: var(--navy-500); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 20px rgba(10,8,22,0.25); position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; left: 16px;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg></button>
+</sc-if>
+<sc-if value="{{ g.hasNext }}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{ g.next }}" aria-label="{{ g.nextLabel }}" class="cg-nav cg-next" style="width: 56px; height: 56px; border-radius: 999px; border: 0; background: #ffffff; color: var(--navy-500); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 20px rgba(10,8,22,0.25); position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; right: 16px;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></button>
 </sc-if>
 </div>
 </div>
@@ -708,17 +712,26 @@ class Component extends DCLogic {
       };
     });
     var g = (function (gk) {
-      var list = byYear[gk] || [], len = list.length, off = (s.page[gk] || 0) % Math.max(len, 1);
+      var list = byYear[gk] || [], len = list.length, maxOff = Math.max(0, len - 5);
+      var off = Math.min(Math.max(s.page[gk] || 0, 0), maxOff);
       var count = Math.min(len, 5), tiles = [];
       for (var k = 0; k < count; k++) {
         (function (i, kk) {
           tiles.push(Object.assign({}, list[i], { cls: kk === 0 ? 'cg-big' : 'cg-sm', aria: 'Ampliar: ' + list[i].alt,
             open: function () { self.setState({ lbYear: gk, lb: i }); } }));
-        })(len > 5 ? (off + k) % len : k, k);
+        })(off + k, k);
       }
-      var setOff = function (d) { var pg = Object.assign({}, s.page); pg[gk] = ((off + d) % len + len) % len; self.setState({ page: pg }); };
+      var setOff = function (d) {
+        var pg = Object.assign({}, s.page); pg[gk] = Math.min(Math.max(off + d, 0), maxOff);
+        var ae = document.activeElement, wasPrev = ae && ae.classList && ae.classList.contains('cg-prev'), wasNext = ae && ae.classList && ae.classList.contains('cg-next');
+        self.setState({ page: pg }, function () {
+          if ((wasNext && pg[gk] >= maxOff) || (wasPrev && pg[gk] <= 0)) { var o = document.querySelector(wasNext ? '.cg-prev' : '.cg-next'); if (o) o.focus(); }
+        });
+      };
       return {
-        tiles: tiles, collageCls: 'collage c' + count, hasMore: len > 5,
+        tiles: tiles, collageCls: 'collage c' + count,
+        hasPrev: off > 0, hasNext: off < maxOff,
+        range: (count > 1 ? (off + 1) + '–' + (off + count) : (off + 1)) + ' de ' + len,
         next: function () { setOff(5); }, prev: function () { setOff(-5); },
         nextLabel: 'Ver más fotos de ' + gk, prevLabel: 'Ver fotos anteriores de ' + gk
       };
