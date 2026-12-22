@@ -7,6 +7,7 @@ Sitio estático que reúne los rediseños web del Observatorio del Cáncer:
 | `/esperanza-rosa/` | Rediseño web — Esperanza Rosa |
 | `/usafiltro/` | Rediseño web — Campaña #UsaFiltro |
 | `/atrevete/` | Rediseño web — Atrévete |
+| `/escritura-colectiva/` | Escritura Colectiva 2025 — Sesiones Yara Yara |
 | `/convergencia/` | CONVERGENCIA — Landing etapa 1 (+ subpáginas) |
 
 - `assets/runtime.js`: motor que renderiza las páginas exportadas desde Claude Design.
